@@ -2,7 +2,7 @@
   "schema": 2,
   "repository_id": "noobgonewild-mudlet-scripts",
   "mcheck": {
-    "version": "0.7.4"
+    "version": "0.7.5"
   },
   "bundles": [
     {
@@ -487,11 +487,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.4.33",
+      "version": "1.4.34",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "198e7e51774c6e1d381f5aee5e3b282c3d5a2e6e2a460d616c6dc1022024a5fe",
+      "sha256": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -540,7 +540,8 @@
         "1.4.30": "469835982c6b4b3623c8873a572c8882fd996db6963767ff0631ae3523d3e1de",
         "1.4.31": "7c88f9586905f2019d09ed2cde775f575902c6fc08be3680f9b3536b939f0752",
         "1.4.32": "b0ce457fa92f3ac90d6e5884ab5f50f59c0937afb912c9144e920ac11aa2377f",
-        "1.4.33": "198e7e51774c6e1d381f5aee5e3b282c3d5a2e6e2a460d616c6dc1022024a5fe"
+        "1.4.33": "198e7e51774c6e1d381f5aee5e3b282c3d5a2e6e2a460d616c6dc1022024a5fe",
+        "1.4.34": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",

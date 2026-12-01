@@ -304,11 +304,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.16",
+      "version": "1.1.17",
       "description": "Tabbed channel history with bubbles, Stream cards, and Lanes with pinned tells.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "85158c57ca363549fa3f9fa59ce4f30bc1599fd9be20a8ed8d842acba3229feb",
+      "sha256": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -346,7 +346,8 @@
         "1.1.13": "a682257339f76915ef272fd51e9a8d434dec846838f4d65790a0527fbfadad3e",
         "1.1.14": "0ac407b8c143ca35a401a68fe8191358c18b4ff26a4882b9933a69e86fe6fa83",
         "1.1.15": "76b28ba879707c54f5d6591ab36cc3b1d961489be76d8c525efdd681666a21c2",
-        "1.1.16": "85158c57ca363549fa3f9fa59ce4f30bc1599fd9be20a8ed8d842acba3229feb"
+        "1.1.16": "85158c57ca363549fa3f9fa59ce4f30bc1599fd9be20a8ed8d842acba3229feb",
+        "1.1.17": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -465,11 +466,11 @@
       "id": "g_keydedup",
       "package_name": "g_keydedup",
       "filename": "g_keydedup.mpackage",
-      "version": "3.10.0",
+      "version": "3.11.0",
       "description": "Consolidates duplicate keys onto the keyring and destroys extra copies.",
       "help": "kdedup help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_keydedup.mpackage",
-      "sha256": "2f0a541a78b51d55d51a86bf4748305ec56f3310ab43a2c6219589dfea074b9d",
+      "sha256": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3",
       "known_hashes": {
         "3.7.1": "04d938ba7eecdb911c14d15e0d6fc85b65c94b0874805bf13bf04c538435b2aa",
         "3.7.2": "2e361949979e0cf19a15d67ba0ac3dc85d1410a402d22ab37bb43dae33ec9f75",
@@ -477,7 +478,8 @@
         "3.8.0": "a86e92683e572968709bc6b1d5fbcf0afc0d4f511a26eb2bd06279b2dff43b03",
         "3.8.1": "546a7ecf3d1685ef0f97e5330af097c23993be1b10dd934642d16a8cd0d1a0bf",
         "3.9.0": "b3ccc48ac2c1b144315f35194f5f6752dfed9c378fe6f7810fbe3f1050f58455",
-        "3.10.0": "2f0a541a78b51d55d51a86bf4748305ec56f3310ab43a2c6219589dfea074b9d"
+        "3.10.0": "2f0a541a78b51d55d51a86bf4748305ec56f3310ab43a2c6219589dfea074b9d",
+        "3.11.0": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_keydedup.xml",
@@ -487,11 +489,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.4.34",
+      "version": "1.6.2",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd",
+      "sha256": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -541,7 +543,8 @@
         "1.4.31": "7c88f9586905f2019d09ed2cde775f575902c6fc08be3680f9b3536b939f0752",
         "1.4.32": "b0ce457fa92f3ac90d6e5884ab5f50f59c0937afb912c9144e920ac11aa2377f",
         "1.4.33": "198e7e51774c6e1d381f5aee5e3b282c3d5a2e6e2a460d616c6dc1022024a5fe",
-        "1.4.34": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd"
+        "1.4.34": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd",
+        "1.6.2": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",
@@ -862,11 +865,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.20.1",
+      "version": "1.20.4",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "e4dc74c3fda2263d9d638f9af48c10aa737651cfef192c2816639fd48ab5166f",
+      "sha256": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -938,7 +941,10 @@
         "1.19.5": "f1e7541c646f1d6c3cd49e9a2643e0d695e05e5924b64d88bb8b88eb50fd6f08",
         "1.19.6": "6a5eb44a1214456e4a49fb8437b4a167774e696203e361adfe132e2cb18d7068",
         "1.19.7": "cba6b133d54ecd349287e98cfd12b618d62ed3ba4e39288721d9916168b05761",
-        "1.20.1": "e4dc74c3fda2263d9d638f9af48c10aa737651cfef192c2816639fd48ab5166f"
+        "1.20.1": "e4dc74c3fda2263d9d638f9af48c10aa737651cfef192c2816639fd48ab5166f",
+        "1.20.2": "16ce259bc6fa20a9bc9468cbcd549aba2cae4e7c695593d2b31c157506bff481",
+        "1.20.3": "fbd870d24db3233279d2f0c72c8de821208bc52fad1d7da8b3016645f9087aca",
+        "1.20.4": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -966,15 +972,16 @@
       "id": "m_spamreduce",
       "package_name": "m_spamreduce",
       "filename": "m_spamreduce.mpackage",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "description": "Combines kill rewards, combat, equip, lotus and where output into short summary lines.",
       "help": "sreduce help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_spamreduce.mpackage",
-      "sha256": "d902f20b594025c3c30c26c3e2cf811005b62a2e3e471b2e19399f1661b984d9",
+      "sha256": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263",
       "known_hashes": {
         "1.0.7": "b9c8d8be44f54f8d1f3a67b7ec56ea9f1b0c605def656a7e833de3521260493e",
         "1.0.8": "2a47ebd87752464de61760d84b947279c84b6a2937df36b6a6133cec2399594d",
-        "1.0.9": "d902f20b594025c3c30c26c3e2cf811005b62a2e3e471b2e19399f1661b984d9"
+        "1.0.9": "d902f20b594025c3c30c26c3e2cf811005b62a2e3e471b2e19399f1661b984d9",
+        "1.0.10": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_spamreduce.xml",

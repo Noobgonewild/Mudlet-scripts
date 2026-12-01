@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.182.0",
-      "description": "Tracks and scores gear; inventory window to move items or whole analysis sets between inventory and bags.",
+      "version": "2.193.0",
+      "description": "Tracks and scores gear; inventory window to move items or whole analysis sets between inventory and bags; click items in search results, inventory, eq, bag or keyring listings for their identify card.",
       "help": "dinv window, dinv help window, dinv help unused, dinv unused store abort, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "9792141ce00bb04496939d02b5d34a4dd5e04601a65d5018be2be055fd5f8ba1",
+      "sha256": "796270b5009f2082fe030a1e9d3e090d54e642b604754c8d4d8450e538482f35",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -206,7 +206,18 @@
         "2.179.0": "ee9fe4627541b9b577563044153f739c69bc46fc26fb39b37cdf9f339755997a",
         "2.180.0": "ed05247097cfebf48b3dee3cd207e501a078a00225ac9a9809644dc3acad37aa",
         "2.181.0": "9dd990041290c82ec8332234b88c37cd2bc870642f594030a9bde417cd2de1ba",
-        "2.182.0": "9792141ce00bb04496939d02b5d34a4dd5e04601a65d5018be2be055fd5f8ba1"
+        "2.182.0": "9792141ce00bb04496939d02b5d34a4dd5e04601a65d5018be2be055fd5f8ba1",
+        "2.183.0": "a145f9ef81dd636ce21655934795ff66d75f7784c541497c7ffa728c2cda2241",
+        "2.184.0": "173b104695878211087d50bd8a77f59b82564f10e12ad7a0909f80412f09f18e",
+        "2.185.0": "2f686ed31ef38e3988c5f751dcd2b8677857324e532f812774744f455caf494d",
+        "2.186.0": "f3f5d28cdfd5b480619db83488e920bd51d096f8be96b31162733c2bc2704ba5",
+        "2.187.0": "12982b26c67c495a1d1e4a7a2543cad3679fcd9a6255cd62f37c509d8ba813b4",
+        "2.188.0": "107c45cb9677596d8158ea639198234ba7fc22b29e8ea3a8eebdbdc734fd7429",
+        "2.189.0": "92622f247aaefd024df8f0907e44e8890fe954fa4c04474d13d13013ff19f214",
+        "2.190.0": "90b9ff1ebee15788e64a34a664acc28afcfc76a6e240443e1cae887e372098e3",
+        "2.191.0": "14eedfd9ffd5276a23290c2d83f1873533cc8b69dd580a0d8eb9993c3c3bc24d",
+        "2.192.0": "886fa0e4cc9f47bf2f05c9b570e7bf43dafea4c11a322435c0662b4948a622fd",
+        "2.193.0": "796270b5009f2082fe030a1e9d3e090d54e642b604754c8d4d8450e538482f35"
       },
       "category": "Core"
     },
@@ -993,11 +1004,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.113",
-      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools and maze entrances.",
+      "version": "1.0.115",
+      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools, auto-learned maze entrances and cexit key reminders.",
       "help": "mapper help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "e19015b790561c0560f4b60263e6de49996e464496a4d4e9e996d4a5155c8ef6",
+      "sha256": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1088,7 +1099,9 @@
         "1.0.109": "01c952404a2c0b620bd332a3ccdda810dcff79639c9c5e2e1826ec58bda94b2c",
         "1.0.111": "e6555c66e4fc2b2bc862586710b0518a21618f8cf6697d48a9bef288711dc198",
         "1.0.112": "0f813d677a4a6c22a7ca9d5b0b4a13ea5d601a9487283df1b48422b55ba4b80b",
-        "1.0.113": "e19015b790561c0560f4b60263e6de49996e464496a4d4e9e996d4a5155c8ef6"
+        "1.0.113": "e19015b790561c0560f4b60263e6de49996e464496a4d4e9e996d4a5155c8ef6",
+        "1.0.114": "30d911168157a3739ae8e3b2ea1574fca74eeabf3b65cf878f9d9afa4f4712dc",
+        "1.0.115": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60"
       },
       "category": "Core"
     },
@@ -1156,11 +1169,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.131",
-      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging (uses mmapper).",
-      "help": "snd help (topics), snd help search <term>; snd conwin help",
+      "version": "7.1.137",
+      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs (uses mmapper).",
+      "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "ab6cd7249c244b8f409ae2b0999690a3300af4f1a0ca5e026fa9a9a2502e2dee",
+      "sha256": "4a635efaed0fff84598412840d27d64cb14816d726773e451188a486ffda61d7",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1254,7 +1267,9 @@
         "7.1.127": "a0e8ffc333415600d19693cf718a76e3382cc88ceba57755345bbd91dfbc3945",
         "7.1.129": "6a4026b399edeabe3c9802be4aa1573721097f24111f0956b3a69e4aa812a582",
         "7.1.130": "5eb2be01a3597dd759801cbaca374a7051145afbdbd917d9092a32981b702c07",
-        "7.1.131": "ab6cd7249c244b8f409ae2b0999690a3300af4f1a0ca5e026fa9a9a2502e2dee"
+        "7.1.131": "ab6cd7249c244b8f409ae2b0999690a3300af4f1a0ca5e026fa9a9a2502e2dee",
+        "7.1.133": "902c6c0310141208f99adc527dcd8f9693bed7a7a9f6271d0ef004fac5ef443c",
+        "7.1.137": "4a635efaed0fff84598412840d27d64cb14816d726773e451188a486ffda61d7"
       },
       "category": "Core",
       "requires": [

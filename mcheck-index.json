@@ -316,11 +316,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.17",
+      "version": "1.1.18",
       "description": "Tabbed channel history with bubbles, Stream cards, and Lanes with pinned tells.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd",
+      "sha256": "b3a1b7175ff2d39b0a17d120722ea7e749357451e414f7ddf810e1a7464f674b",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -359,7 +359,8 @@
         "1.1.14": "0ac407b8c143ca35a401a68fe8191358c18b4ff26a4882b9933a69e86fe6fa83",
         "1.1.15": "76b28ba879707c54f5d6591ab36cc3b1d961489be76d8c525efdd681666a21c2",
         "1.1.16": "85158c57ca363549fa3f9fa59ce4f30bc1599fd9be20a8ed8d842acba3229feb",
-        "1.1.17": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd"
+        "1.1.17": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd",
+        "1.1.18": "b3a1b7175ff2d39b0a17d120722ea7e749357451e414f7ddf810e1a7464f674b"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -369,11 +370,11 @@
       "id": "g_character",
       "package_name": "g_character",
       "filename": "g_character.mpackage",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "description": "Character-stats window, status bars, a draggable stats pill and stat ribbon, plus mastery/instinct/resist reports.",
       "help": "gstats help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_character.mpackage",
-      "sha256": "32cb9a2bed2a943df853b476c019eeb09bb8d62471813786a17cfed1a2106023",
+      "sha256": "819ae3c0d761ffba61f4e8eb62a275aacfed91a51c10f989a91027b7ac6f8002",
       "known_hashes": {
         "1.0.1": "6db7ff0022adc78dc7e9b62478e4233a7df62bfe5f1c375040af7b6b8c609c61",
         "1.0.2": "ab19e35feb9da7c85544f339dae7fc03a1b9dd9f62e3935c450ff29dca764edf",
@@ -402,7 +403,8 @@
         "1.0.40": "de307dc8bf124373def90fc8e41db912af4eeb4cd31be1dece9d247aa1ff3ce0",
         "1.0.41": "0d486be7e13da39b0a76c3f37632472802475d319473caea92619892ad20ae5d",
         "1.0.42": "c6ea9e83002c32cb8289ec172b502952832d0834550ebb4f664f1f20f79d8a0e",
-        "1.0.43": "32cb9a2bed2a943df853b476c019eeb09bb8d62471813786a17cfed1a2106023"
+        "1.0.43": "32cb9a2bed2a943df853b476c019eeb09bb8d62471813786a17cfed1a2106023",
+        "1.0.44": "819ae3c0d761ffba61f4e8eb62a275aacfed91a51c10f989a91027b7ac6f8002"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_character.xml",
@@ -1005,11 +1007,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.115",
+      "version": "1.0.116",
       "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools, auto-learned maze entrances and cexit key reminders.",
       "help": "mapper help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60",
+      "sha256": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1102,7 +1104,8 @@
         "1.0.112": "0f813d677a4a6c22a7ca9d5b0b4a13ea5d601a9487283df1b48422b55ba4b80b",
         "1.0.113": "e19015b790561c0560f4b60263e6de49996e464496a4d4e9e996d4a5155c8ef6",
         "1.0.114": "30d911168157a3739ae8e3b2ea1574fca74eeabf3b65cf878f9d9afa4f4712dc",
-        "1.0.115": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60"
+        "1.0.115": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60",
+        "1.0.116": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf"
       },
       "category": "Core"
     },

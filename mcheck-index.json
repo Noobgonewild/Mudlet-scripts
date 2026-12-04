@@ -478,6 +478,22 @@
       "category": "Interface"
     },
     {
+      "id": "g_jokes",
+      "package_name": "g_jokes",
+      "filename": "g_jokes.mpackage",
+      "version": "1.0.4",
+      "description": "Shows a clean JokeAPI joke on the idle Search and Destroy q/cp/gq page after each level or 15 idle minutes.",
+      "help": "snd joke on|off",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_jokes.mpackage",
+      "sha256": "bdbc77c90c966e60360daa414b188c2a4f9acaa61aa1f9c34ae15e4ae1e7a7d0",
+      "known_hashes": {
+        "1.0.4": "bdbc77c90c966e60360daa414b188c2a4f9acaa61aa1f9c34ae15e4ae1e7a7d0"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "g_jokes.xml",
+      "category": "Extras"
+    },
+    {
       "id": "g_keydedup",
       "package_name": "g_keydedup",
       "filename": "g_keydedup.mpackage",
@@ -504,11 +520,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.6.2",
+      "version": "1.6.4",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38",
+      "sha256": "1ba79f182410ce7d415222809cf7490c7b4325bd725e50749c14219f80e1fcf9",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -559,7 +575,9 @@
         "1.4.32": "b0ce457fa92f3ac90d6e5884ab5f50f59c0937afb912c9144e920ac11aa2377f",
         "1.4.33": "198e7e51774c6e1d381f5aee5e3b282c3d5a2e6e2a460d616c6dc1022024a5fe",
         "1.4.34": "9bf5f8fabacea0dee44c0d8a355ec6d5feffdc939e98dd623fc4f391e6757bfd",
-        "1.6.2": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38"
+        "1.6.2": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38",
+        "1.6.3": "9842adf069fc537e3bd9ca991ac60498f352c0730e2386918e37c48fb153b27b",
+        "1.6.4": "1ba79f182410ce7d415222809cf7490c7b4325bd725e50749c14219f80e1fcf9"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",
@@ -1174,11 +1192,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.138",
+      "version": "7.1.141",
       "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs (uses mmapper).",
       "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "59d8f73a5d4d8948743e445070c751557091395d19da0a3be3713956ea26583d",
+      "sha256": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1275,7 +1293,8 @@
         "7.1.131": "ab6cd7249c244b8f409ae2b0999690a3300af4f1a0ca5e026fa9a9a2502e2dee",
         "7.1.133": "902c6c0310141208f99adc527dcd8f9693bed7a7a9f6271d0ef004fac5ef443c",
         "7.1.137": "4a635efaed0fff84598412840d27d64cb14816d726773e451188a486ffda61d7",
-        "7.1.138": "59d8f73a5d4d8948743e445070c751557091395d19da0a3be3713956ea26583d"
+        "7.1.138": "59d8f73a5d4d8948743e445070c751557091395d19da0a3be3713956ea26583d",
+        "7.1.141": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7"
       },
       "category": "Core",
       "requires": [

@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.194.0",
+      "version": "2.195.0",
       "description": "Tracks and scores gear; inventory window to move items or whole analysis sets between inventory and bags; click items in search results, inventory, eq, bag or keyring listings for their identify card.",
       "help": "dinv window, dinv help window, dinv help unused, dinv unused store abort, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "4ef8792d145b4c07866012fc48d29074b05a7eae6553cdbc40aa764f563633f8",
+      "sha256": "d8e95cd0555fe1a56a7185b86a0f1021ea28af0f72de2ae816aa1023b6784f4a",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -218,7 +218,8 @@
         "2.191.0": "14eedfd9ffd5276a23290c2d83f1873533cc8b69dd580a0d8eb9993c3c3bc24d",
         "2.192.0": "886fa0e4cc9f47bf2f05c9b570e7bf43dafea4c11a322435c0662b4948a622fd",
         "2.193.0": "796270b5009f2082fe030a1e9d3e090d54e642b604754c8d4d8450e538482f35",
-        "2.194.0": "4ef8792d145b4c07866012fc48d29074b05a7eae6553cdbc40aa764f563633f8"
+        "2.194.0": "4ef8792d145b4c07866012fc48d29074b05a7eae6553cdbc40aa764f563633f8",
+        "2.195.0": "d8e95cd0555fe1a56a7185b86a0f1021ea28af0f72de2ae816aa1023b6784f4a"
       },
       "category": "Core"
     },

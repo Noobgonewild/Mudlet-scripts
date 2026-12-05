@@ -481,14 +481,15 @@
       "id": "g_jokes",
       "package_name": "g_jokes",
       "filename": "g_jokes.mpackage",
-      "version": "1.0.5",
-      "description": "Shows a JokeAPI or Mudlet-themed joke on the idle Search and Destroy q/cp/gq page after each level or 15 idle minutes.",
+      "version": "1.0.6",
+      "description": "Shows a joke on the idle Search and Destroy q/cp/gq page after each level or 15 idle minutes, kept until you click haha.",
       "help": "snd joke on|off",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_jokes.mpackage",
-      "sha256": "c76e7ae264dab0ddd8468046a2f6fe3ba5d541edc50b9ac5b4397f9d01367206",
+      "sha256": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a",
       "known_hashes": {
         "1.0.4": "bdbc77c90c966e60360daa414b188c2a4f9acaa61aa1f9c34ae15e4ae1e7a7d0",
-        "1.0.5": "c76e7ae264dab0ddd8468046a2f6fe3ba5d541edc50b9ac5b4397f9d01367206"
+        "1.0.5": "c76e7ae264dab0ddd8468046a2f6fe3ba5d541edc50b9ac5b4397f9d01367206",
+        "1.0.6": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_jokes.xml",

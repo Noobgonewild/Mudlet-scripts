@@ -1006,16 +1006,17 @@
       "id": "m_spamreduce",
       "package_name": "m_spamreduce",
       "filename": "m_spamreduce.mpackage",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "Combines kill rewards, combat, equip, lotus and where output into short summary lines.",
       "help": "sreduce help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_spamreduce.mpackage",
-      "sha256": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263",
+      "sha256": "0681b56f300e8c38f097b86a01277d89b502aeb2ca01b32b2fbd50af29d71ccd",
       "known_hashes": {
         "1.0.7": "b9c8d8be44f54f8d1f3a67b7ec56ea9f1b0c605def656a7e833de3521260493e",
         "1.0.8": "2a47ebd87752464de61760d84b947279c84b6a2937df36b6a6133cec2399594d",
         "1.0.9": "d902f20b594025c3c30c26c3e2cf811005b62a2e3e471b2e19399f1661b984d9",
-        "1.0.10": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263"
+        "1.0.10": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263",
+        "1.0.11": "0681b56f300e8c38f097b86a01277d89b502aeb2ca01b32b2fbd50af29d71ccd"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_spamreduce.xml",
@@ -1193,11 +1194,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.141",
+      "version": "7.1.142",
       "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs (uses mmapper).",
       "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7",
+      "sha256": "aae661f28533b26ed60a0753e069a664f7a03dc37878ea57a0a327d70e4b3485",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1295,7 +1296,8 @@
         "7.1.133": "902c6c0310141208f99adc527dcd8f9693bed7a7a9f6271d0ef004fac5ef443c",
         "7.1.137": "4a635efaed0fff84598412840d27d64cb14816d726773e451188a486ffda61d7",
         "7.1.138": "59d8f73a5d4d8948743e445070c751557091395d19da0a3be3713956ea26583d",
-        "7.1.141": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7"
+        "7.1.141": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7",
+        "7.1.142": "aae661f28533b26ed60a0753e069a664f7a03dc37878ea57a0a327d70e4b3485"
       },
       "category": "Core",
       "requires": [

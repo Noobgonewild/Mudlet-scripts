@@ -693,15 +693,16 @@
       "id": "g_shinykeep",
       "package_name": "g_shinykeep",
       "filename": "g_shinykeep.mpackage",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Picks up shiny items of selected tiers from the ground and keeps them via DINV.",
       "help": "shinykeep help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_shinykeep.mpackage",
-      "sha256": "b4c95bfc708cd19af9935b4f7f0800a9bb0743e2b0b987581dcf8114645b2522",
+      "sha256": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451",
       "known_hashes": {
         "1.0.1": "589629b0a97881ac7475c223a7d4b5daf73e1196362378eb43e67c3b407b8e33",
         "1.0.2": "38bdf925d1e8f335b7f58d5c6a83b0a9c3be3aff4e7b4f54841c9737d1def733",
-        "1.1.0": "b4c95bfc708cd19af9935b4f7f0800a9bb0743e2b0b987581dcf8114645b2522"
+        "1.1.0": "b4c95bfc708cd19af9935b4f7f0800a9bb0743e2b0b987581dcf8114645b2522",
+        "1.1.1": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_shinykeep.xml",
@@ -714,11 +715,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.22",
+      "version": "1.0.24",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "7bef4ab35d42a377ef7389b2720683b2cd4b78dee614d3a84da9b762f2316d55",
+      "sha256": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -727,7 +728,9 @@
         "1.0.19": "eff7c70018242df097bf1dfc564970666b2d37a036e81f7804aafcbf9646c00a",
         "1.0.20": "a98f03f074d2aa4deb692c85a4cbd3f36d82359a20032326446dfcd2bcbc899f",
         "1.0.21": "1fe94d3a8eca4d8ff508b43166103c3486063aa2872f8553f4cf7118da371f43",
-        "1.0.22": "7bef4ab35d42a377ef7389b2720683b2cd4b78dee614d3a84da9b762f2316d55"
+        "1.0.22": "7bef4ab35d42a377ef7389b2720683b2cd4b78dee614d3a84da9b762f2316d55",
+        "1.0.23": "0865cc5b3e536e40a075086818b01948b612edb8122b268aba6e1d05487d3261",
+        "1.0.24": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -879,6 +882,24 @@
       ]
     },
     {
+      "id": "m_fractal",
+      "package_name": "m_Fractal",
+      "filename": "m_Fractal.mpackage",
+      "version": "1.0.2",
+      "description": "Fractals of the Weave helper: phase-by-phase directions, arena map with safe rooms, auto turn-in, run reports.",
+      "help": "fractal help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_Fractal.mpackage",
+      "sha256": "32daf1463aff2afdd8c121335af23f159e3cbf70cd7dcbc76a3897a0203b3d67",
+      "known_hashes": {
+        "1.0.0": "b0c51f86e3e0d410aa2aca4352688cff707af7f49c3e4c24d9b45d49ef99ad4d",
+        "1.0.1": "1dcbf43ed7b1fdf264513741def7baa1f1a9c8f9eb3025fc14a0aa5f734d5b1a",
+        "1.0.2": "32daf1463aff2afdd8c121335af23f159e3cbf70cd7dcbc76a3897a0203b3d67"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "m_Fractal.xml",
+      "category": "Collections & epics"
+    },
+    {
       "id": "m_loqui_practice",
       "package_name": "m_Loqui practice",
       "filename": "m_Loqui practice.mpackage",
@@ -1007,11 +1028,11 @@
       "id": "m_spamreduce",
       "package_name": "m_spamreduce",
       "filename": "m_spamreduce.mpackage",
-      "version": "1.0.13",
-      "description": "Combines kill rewards, combat, equip, lotus and where output into short summary lines.",
+      "version": "1.0.14",
+      "description": "Combines kill rewards, combat, equip, lotus, shop sales and where output into short summary lines.",
       "help": "sreduce help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_spamreduce.mpackage",
-      "sha256": "db6a4894622b0aecece158cf536dbb9f795916b237b2d0ba6053891fc30603c0",
+      "sha256": "55da4d8013d8f885f6ff188fadc1d99c5358a8d58bac020e9f0b7055904343cd",
       "known_hashes": {
         "1.0.7": "b9c8d8be44f54f8d1f3a67b7ec56ea9f1b0c605def656a7e833de3521260493e",
         "1.0.8": "2a47ebd87752464de61760d84b947279c84b6a2937df36b6a6133cec2399594d",
@@ -1019,7 +1040,8 @@
         "1.0.10": "eef4d5536ed3c17341027643d33cdbaf3689c786a46b866ea85d3e2457191263",
         "1.0.11": "0681b56f300e8c38f097b86a01277d89b502aeb2ca01b32b2fbd50af29d71ccd",
         "1.0.12": "785479b662b8fe6cbdca6ef72eec949fbceb77b48bb6a1432e01cbd2747019b9",
-        "1.0.13": "db6a4894622b0aecece158cf536dbb9f795916b237b2d0ba6053891fc30603c0"
+        "1.0.13": "db6a4894622b0aecece158cf536dbb9f795916b237b2d0ba6053891fc30603c0",
+        "1.0.14": "55da4d8013d8f885f6ff188fadc1d99c5358a8d58bac020e9f0b7055904343cd"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_spamreduce.xml",
@@ -1031,11 +1053,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.116",
+      "version": "1.0.119",
       "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools, auto-learned maze entrances and cexit key reminders.",
       "help": "mapper help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf",
+      "sha256": "534772db2f9728c640600d5b4ef6195f8c9f1acc2a75245a4295899be7a4e053",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1129,7 +1151,8 @@
         "1.0.113": "e19015b790561c0560f4b60263e6de49996e464496a4d4e9e996d4a5155c8ef6",
         "1.0.114": "30d911168157a3739ae8e3b2ea1574fca74eeabf3b65cf878f9d9afa4f4712dc",
         "1.0.115": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60",
-        "1.0.116": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf"
+        "1.0.116": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf",
+        "1.0.119": "534772db2f9728c640600d5b4ef6195f8c9f1acc2a75245a4295899be7a4e053"
       },
       "category": "Core"
     },
@@ -1198,11 +1221,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.143",
-      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs (uses mmapper).",
-      "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode",
+      "version": "7.1.147",
+      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs, optional CP/quest/GQ session recordings (uses mmapper).",
+      "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode; snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "c09844cffed9e379c880edc59820ecd13bc3b2ac5f7b73a877ab23cf743c88e0",
+      "sha256": "0d69b73add5840172830b9d63eb0e2980f692de179420aba87b3a79d3c73d4f3",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1302,7 +1325,10 @@
         "7.1.138": "59d8f73a5d4d8948743e445070c751557091395d19da0a3be3713956ea26583d",
         "7.1.141": "4c040f3338192b1ca63400bde02aa80b7d351340585e76740659082e880d9fd7",
         "7.1.142": "aae661f28533b26ed60a0753e069a664f7a03dc37878ea57a0a327d70e4b3485",
-        "7.1.143": "c09844cffed9e379c880edc59820ecd13bc3b2ac5f7b73a877ab23cf743c88e0"
+        "7.1.143": "c09844cffed9e379c880edc59820ecd13bc3b2ac5f7b73a877ab23cf743c88e0",
+        "7.1.144": "fd1def2cc3ae7d2245cd749f663899f6c54b3ee63691d0d3beae984512c2fca4",
+        "7.1.145": "a11d32ca8818e31dc41849de2867935d718a754a47acfeaaad5099aaebdf4e69",
+        "7.1.147": "0d69b73add5840172830b9d63eb0e2980f692de179420aba87b3a79d3c73d4f3"
       },
       "category": "Core",
       "requires": [

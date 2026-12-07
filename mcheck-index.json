@@ -715,11 +715,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.24",
+      "version": "1.0.26",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a",
+      "sha256": "98d53d023620f9ac9d664b4b754c478397ad8c2f69fa42bb017ccc2605462188",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -730,7 +730,9 @@
         "1.0.21": "1fe94d3a8eca4d8ff508b43166103c3486063aa2872f8553f4cf7118da371f43",
         "1.0.22": "7bef4ab35d42a377ef7389b2720683b2cd4b78dee614d3a84da9b762f2316d55",
         "1.0.23": "0865cc5b3e536e40a075086818b01948b612edb8122b268aba6e1d05487d3261",
-        "1.0.24": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a"
+        "1.0.24": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a",
+        "1.0.25": "ecfd703231ba76d12b4a7cb4a79e15c1f03ade20c67ca47a423fc74d39914b36",
+        "1.0.26": "98d53d023620f9ac9d664b4b754c478397ad8c2f69fa42bb017ccc2605462188"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -829,11 +831,11 @@
       "id": "m_dulltracker",
       "package_name": "m_dulltracker",
       "filename": "m_dulltracker.mpackage",
-      "version": "1.4.13",
-      "description": "Tracks sessions, activity timers, XP, gold, combat, areas, milestones, and analytics in SQLite, with a 5-tab GUI.",
+      "version": "1.4.14",
+      "description": "Tracks sessions, activity timers, XP, gold, combat, areas, milestones, and analytics in SQLite, with a 5-tab GUI; feeds kills, XP and loot to SnD's last-run stats.",
       "help": "dull help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_dulltracker.mpackage",
-      "sha256": "58e427e06a15f27702fd1e136f8d854f10641a40468ceb492523f7464fd54b58",
+      "sha256": "1df21d0e6d1a284769c94055798e6e28934d64765e41f40afaa74ce9cf0e467b",
       "known_hashes": {
         "1.3.4": "4f9dd8e9797aaad38947d778ce2bba9ef2a8904ae80f27599ea1f932bee94455",
         "1.3.5": "36b8e12cb591d0ff0ec174a7bab0b66d40aa8a9992c7fce37d4ba4c8f261499f",
@@ -851,7 +853,8 @@
         "1.4.9": "dd1523dc41d69de2d0b41e8f72d21aaea777bacf9934aefb2ddb9c5721e6da2b",
         "1.4.10": "0d882405f76227fab65245b97e03dfa5eb2ea05209656dcec363b57d735363a1",
         "1.4.12": "7326a2ba9087926a8a7806d178c58c256b267e07be0c37d16b7762fae331d2c0",
-        "1.4.13": "58e427e06a15f27702fd1e136f8d854f10641a40468ceb492523f7464fd54b58"
+        "1.4.13": "58e427e06a15f27702fd1e136f8d854f10641a40468ceb492523f7464fd54b58",
+        "1.4.14": "1df21d0e6d1a284769c94055798e6e28934d64765e41f40afaa74ce9cf0e467b"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_dulltracker.xml",
@@ -1053,11 +1056,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.119",
-      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools, auto-learned maze entrances and cexit key reminders.",
+      "version": "1.0.124",
+      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools with DINV portal migration, auto-learned maze entrances and cexit key reminders.",
       "help": "mapper help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "534772db2f9728c640600d5b4ef6195f8c9f1acc2a75245a4295899be7a4e053",
+      "sha256": "a203cba52e5e558170df222dc7f5c5dfca589185819660049f1d0a2df3d08c9d",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1152,7 +1155,12 @@
         "1.0.114": "30d911168157a3739ae8e3b2ea1574fca74eeabf3b65cf878f9d9afa4f4712dc",
         "1.0.115": "307d1a645eccebdbd5cce30a1f3ec308278031586e929dfe79d4bb8876a0ec60",
         "1.0.116": "2292cc35fe9820cd893356dec77c31f71033a64489bc530943da9254865b48bf",
-        "1.0.119": "534772db2f9728c640600d5b4ef6195f8c9f1acc2a75245a4295899be7a4e053"
+        "1.0.119": "534772db2f9728c640600d5b4ef6195f8c9f1acc2a75245a4295899be7a4e053",
+        "1.0.120": "ee9e2e5f276e5109108815b5d738b32ac5916bad8c908addbc52f794ade4d324",
+        "1.0.121": "491a7d63c43a1aead30aacac7e11b9bad7d176d2adb111d4c4f4965b823f8050",
+        "1.0.122": "5a41337e57a861788ea11fc89466814860fa337454c7bab3e7ad305dde0bd6e1",
+        "1.0.123": "def34002311321ce1845870c960d5af65d3857ad24e9c1c6a3c242aa5f63dad5",
+        "1.0.124": "a203cba52e5e558170df222dc7f5c5dfca589185819660049f1d0a2df3d08c9d"
       },
       "category": "Core"
     },
@@ -1221,11 +1229,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.147",
-      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages on idle tabs, optional CP/quest/GQ session recordings (uses mmapper).",
+      "version": "7.1.149",
+      "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages with the last run on idle tabs, optional CP/quest/GQ session recordings (uses mmapper).",
       "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode; snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "0d69b73add5840172830b9d63eb0e2980f692de179420aba87b3a79d3c73d4f3",
+      "sha256": "4eb0317cbdf8186b4f64d9cf470240825dc324aea38b4a34fdf5088b511f72a7",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1328,7 +1336,9 @@
         "7.1.143": "c09844cffed9e379c880edc59820ecd13bc3b2ac5f7b73a877ab23cf743c88e0",
         "7.1.144": "fd1def2cc3ae7d2245cd749f663899f6c54b3ee63691d0d3beae984512c2fca4",
         "7.1.145": "a11d32ca8818e31dc41849de2867935d718a754a47acfeaaad5099aaebdf4e69",
-        "7.1.147": "0d69b73add5840172830b9d63eb0e2980f692de179420aba87b3a79d3c73d4f3"
+        "7.1.147": "0d69b73add5840172830b9d63eb0e2980f692de179420aba87b3a79d3c73d4f3",
+        "7.1.148": "f15967df0ca4b7105f678d1bee6f3410f0997dc554278f0b567722dce290e5e1",
+        "7.1.149": "4eb0317cbdf8186b4f64d9cf470240825dc324aea38b4a34fdf5088b511f72a7"
       },
       "category": "Core",
       "requires": [

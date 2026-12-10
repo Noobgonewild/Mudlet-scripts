@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.198.0",
+      "version": "2.201.0",
       "description": "Tracks and scores gear; inventory window to move items or whole analysis sets between inventory and bags; click items in search results, inventory, eq, bag or keyring listings for their identify card; dinv locate shows where matching items are.",
       "help": "dinv locate <query>, dinv query, dinv window, dinv help window, dinv help unused, dinv unused store abort, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "9a2ec0c656790487d80ef247843717ea5a96b6c7ef4a650b2f8c7e1881937c3e",
+      "sha256": "776f7b6875d42ef41003738230e308f183e591f6652ea2a2e573208e77c3849c",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -222,7 +222,10 @@
         "2.195.0": "d8e95cd0555fe1a56a7185b86a0f1021ea28af0f72de2ae816aa1023b6784f4a",
         "2.196.0": "8d6f17e4c8dade140ac2d7ef12fe2dd14c135e7ec6560a51eccf1dfbcddb1ac3",
         "2.197.0": "1332327d1eb1f978517cd2121d8313200a249331ce6076176d10efa9d3139c52",
-        "2.198.0": "9a2ec0c656790487d80ef247843717ea5a96b6c7ef4a650b2f8c7e1881937c3e"
+        "2.198.0": "9a2ec0c656790487d80ef247843717ea5a96b6c7ef4a650b2f8c7e1881937c3e",
+        "2.199.0": "b7aab2120a0bdc58104b7b36872ff7d4476dc182d746502ce7186170170d45f8",
+        "2.200.0": "a21f158c14b6d952edf8c9ef1425ca3b95913f62748c99480d4cd4d949bde550",
+        "2.201.0": "776f7b6875d42ef41003738230e308f183e591f6652ea2a2e573208e77c3849c"
       },
       "category": "Core"
     },
@@ -742,11 +745,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "98d53d023620f9ac9d664b4b754c478397ad8c2f69fa42bb017ccc2605462188",
+      "sha256": "60ff12e18967124d3346697096261b3935ae78f221f7eeebaec1d97757156266",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -759,7 +762,8 @@
         "1.0.23": "0865cc5b3e536e40a075086818b01948b612edb8122b268aba6e1d05487d3261",
         "1.0.24": "cae83ca114ff666bf72f29d8c4ea80118afa824416bcce80639ffed6a20e901a",
         "1.0.25": "ecfd703231ba76d12b4a7cb4a79e15c1f03ade20c67ca47a423fc74d39914b36",
-        "1.0.26": "98d53d023620f9ac9d664b4b754c478397ad8c2f69fa42bb017ccc2605462188"
+        "1.0.26": "98d53d023620f9ac9d664b4b754c478397ad8c2f69fa42bb017ccc2605462188",
+        "1.0.27": "60ff12e18967124d3346697096261b3935ae78f221f7eeebaec1d97757156266"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -1086,11 +1090,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.128",
-      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal) and migration, xrt to bookmarks by name, auto-learned maze entrances and cexit key reminders.",
-      "help": "mapper help",
+      "version": "1.0.135",
+      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances and cexit key reminders.",
+      "help": "mapper help, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "a30d478beff5b192f8da128e73986eeaaf9f5eaddf8e637175bf79c7c4a47d3f",
+      "sha256": "dc7cd263ed21198100cfde4e49b5aef074f238d5fb50beed167629a663538c13",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1194,7 +1198,14 @@
         "1.0.125": "051561b04071809eb1ffb0c8be5b9620fc39a05ec9b5c189dea36ccf416871c6",
         "1.0.126": "e9cc7abf7fd0cb5e65706bc3ef08213496e7758a774668d012fd3a986881e147",
         "1.0.127": "0f68a9cbb01af9a7796c0f8ce3f8ba9f2945a40e4e3d302d6ce24cfa3feb1a66",
-        "1.0.128": "a30d478beff5b192f8da128e73986eeaaf9f5eaddf8e637175bf79c7c4a47d3f"
+        "1.0.128": "a30d478beff5b192f8da128e73986eeaaf9f5eaddf8e637175bf79c7c4a47d3f",
+        "1.0.129": "016a202cd37b1e13235c9a1ad2c2583a452ccc99ae990e9d1b896d40f3a86037",
+        "1.0.130": "734c17709cfedfd2b061a51a063646ff61c681f0ef5fdfaf02539f060d9634d5",
+        "1.0.131": "2d0ba53069b28bed4bd829a99500b7656ca0224316b575eebb44c58739900d30",
+        "1.0.132": "acb8aba954992eb0d843e1f2d15728ede52eecb4de158fa95dc3582c0235a7d8",
+        "1.0.133": "5028bef4b8beba164d4b3b6c540e072d97a946d6e72c40e83dab97de013ef746",
+        "1.0.134": "aa1037f756b06c4876c0051881b4d9bac319279fdc55d426998d34cf3258ac8c",
+        "1.0.135": "dc7cd263ed21198100cfde4e49b5aef074f238d5fb50beed167629a663538c13"
       },
       "category": "Core"
     },

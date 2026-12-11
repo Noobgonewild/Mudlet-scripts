@@ -323,11 +323,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.18",
-      "description": "Tabbed channel history with bubbles, Stream cards, and Lanes with pinned tells.",
+      "version": "1.1.22",
+      "description": "Tabbed channel history with bubbles, Stream cards, Lanes with pinned tells, and an Info tab.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "b3a1b7175ff2d39b0a17d120722ea7e749357451e414f7ddf810e1a7464f674b",
+      "sha256": "24840f2484d1d5a9efdabf865f60b3a0cdfb5877b5d4a8b9dfecce2d1ce5318a",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -367,7 +367,11 @@
         "1.1.15": "76b28ba879707c54f5d6591ab36cc3b1d961489be76d8c525efdd681666a21c2",
         "1.1.16": "85158c57ca363549fa3f9fa59ce4f30bc1599fd9be20a8ed8d842acba3229feb",
         "1.1.17": "48dee199b98971a160cd3292c5c771875bd23246b5c43a5f14365a2dd736dcdd",
-        "1.1.18": "b3a1b7175ff2d39b0a17d120722ea7e749357451e414f7ddf810e1a7464f674b"
+        "1.1.18": "b3a1b7175ff2d39b0a17d120722ea7e749357451e414f7ddf810e1a7464f674b",
+        "1.1.19": "623e09950b99aeea983632d41440a3bc92cecea8e2d90c716f5d1d8e1c29537b",
+        "1.1.20": "571cc2b53cdd62f62dd0d5857a2dbb44d7505c89c90a5b412fa20076d7da7229",
+        "1.1.21": "103898d2cfe652924ecbb8876dd147815edd216f6198956888ee94a89b900a6d",
+        "1.1.22": "24840f2484d1d5a9efdabf865f60b3a0cdfb5877b5d4a8b9dfecce2d1ce5318a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -377,11 +381,11 @@
       "id": "g_character",
       "package_name": "g_character",
       "filename": "g_character.mpackage",
-      "version": "1.0.44",
-      "description": "Character-stats window, status bars, a draggable stats pill and stat ribbon, plus mastery/instinct/resist reports.",
+      "version": "1.0.47",
+      "description": "Stats window in three styles (xstats) with right-click reports, status bars, stats pill and ribbon, instinct reports.",
       "help": "gstats help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_character.mpackage",
-      "sha256": "819ae3c0d761ffba61f4e8eb62a275aacfed91a51c10f989a91027b7ac6f8002",
+      "sha256": "024312b8d5fd4d3c8124bc25c311272e862af99461ae168480b61a0ad874f110",
       "known_hashes": {
         "1.0.1": "6db7ff0022adc78dc7e9b62478e4233a7df62bfe5f1c375040af7b6b8c609c61",
         "1.0.2": "ab19e35feb9da7c85544f339dae7fc03a1b9dd9f62e3935c450ff29dca764edf",
@@ -411,7 +415,10 @@
         "1.0.41": "0d486be7e13da39b0a76c3f37632472802475d319473caea92619892ad20ae5d",
         "1.0.42": "c6ea9e83002c32cb8289ec172b502952832d0834550ebb4f664f1f20f79d8a0e",
         "1.0.43": "32cb9a2bed2a943df853b476c019eeb09bb8d62471813786a17cfed1a2106023",
-        "1.0.44": "819ae3c0d761ffba61f4e8eb62a275aacfed91a51c10f989a91027b7ac6f8002"
+        "1.0.44": "819ae3c0d761ffba61f4e8eb62a275aacfed91a51c10f989a91027b7ac6f8002",
+        "1.0.45": "bca573b07bb2acab6ef25152da516d22e943c966d75c7301b7e831450aa22620",
+        "1.0.46": "dbbc5fc7ae7c742bf98a2669378f2e0f81a16b6a8184e11fa26756aa07f760c8",
+        "1.0.47": "024312b8d5fd4d3c8124bc25c311272e862af99461ae168480b61a0ad874f110"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_character.xml",
@@ -443,16 +450,17 @@
       "id": "g_fantasy_cards_mudlet",
       "package_name": "g_Fantasy_Cards_Mudlet",
       "filename": "g_Fantasy_Cards_Mudlet.mpackage",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Tracks Fantasy Card sets, owned and missing cards, scans, summaries, and optional market costs.",
       "help": "lft help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_Fantasy_Cards_Mudlet.mpackage",
-      "sha256": "970598ae9a6093550a56a664136ecc6fde4958b6d9b093360ff9f0cb76e96912",
+      "sha256": "1f04a65e3f41a72419930604aca60546055a17fcf635b0b65ca8150e79b59162",
       "known_hashes": {
         "1.0.1": "1a6f995543f98eb003f809254260b5ee109b6e1ddc54a60074f363299f41477a",
         "1.0.2": "0508409e488ce49ed173b8d48ea48ee04cd71cb40ff74d7dd4712ba22d3857d2",
         "1.0.3": "5e6a628c2f0ab1c28bec874b02a566fa7d02eafafc2c4660065f31cd4a55b96c",
-        "1.0.4": "970598ae9a6093550a56a664136ecc6fde4958b6d9b093360ff9f0cb76e96912"
+        "1.0.4": "970598ae9a6093550a56a664136ecc6fde4958b6d9b093360ff9f0cb76e96912",
+        "1.0.5": "1f04a65e3f41a72419930604aca60546055a17fcf635b0b65ca8150e79b59162"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_Fantasy_Cards_Mudlet.xml",
@@ -618,12 +626,13 @@
       "id": "g_maze_solver",
       "package_name": "g_maze solver",
       "filename": "g_maze solver.mpackage",
-      "version": "2.0.49",
+      "version": "2.0.50",
       "description": "Maze helper driven by room GMCP: finds mobs and rooms, plus Deathtrap master chains (mm dt).",
       "help": "#maze_help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_maze%20solver.mpackage",
-      "sha256": "66b4e1d47f2330786b5660b14af357614f07809ce31908bf7502a731e54756c3",
+      "sha256": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
       "known_hashes": {
+        "2.0.50": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
         "2.0.49": "66b4e1d47f2330786b5660b14af357614f07809ce31908bf7502a731e54756c3",
         "1.1.1": "467f196ec76ccae5527fea834e433572894824c2942c4bb3ab90968e4e5d2a79",
         "1.1.2": "e59f1491ff9233f7d1d54ae9ec54db9b3bdb77f1a69352d46a9b481e3c2972b8",
@@ -815,11 +824,11 @@
       "id": "m_aarchaeology",
       "package_name": "m_aarchaeology",
       "filename": "m_aarchaeology.mpackage",
-      "version": "1.6.10",
+      "version": "1.6.12",
       "description": "Tracks archaeology collections, bags, reports, sounds, and optional market costs.",
       "help": "arch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_aarchaeology.mpackage",
-      "sha256": "27f265b66babb1d49c2d98cf119cf6289f5848dd96b050b0db231e1e1c5aee37",
+      "sha256": "a9a86aa284f284be3fc45a5d20c61bc2c62e7a86c447bb1728dca4315084b38a",
       "known_hashes": {
         "1.4.3": "4cc30316753f487403952be751395ad629b32cf74c8de695d99cede00f6cbfc0",
         "1.4.4": "a7debe20b85f6e9736f1fdbdb01b63e464d0f955aad14b4fac67a5002fbb88ea",
@@ -834,7 +843,9 @@
         "1.6.7": "878dc5d4724d0050a8b2e5738516e2fe54628023ca2c0baf2b12e71f90e2dae1",
         "1.6.8": "f1e9917e273df4011ee264b0a6c6da47e4c622aafe6fd129c35f09ea3f70da84",
         "1.6.9": "c024e179a4c3d812f3b22c29327b21191fc3cbd29538f7d7f66fd6b5347187ba",
-        "1.6.10": "27f265b66babb1d49c2d98cf119cf6289f5848dd96b050b0db231e1e1c5aee37"
+        "1.6.10": "27f265b66babb1d49c2d98cf119cf6289f5848dd96b050b0db231e1e1c5aee37",
+        "1.6.11": "6a1d026624f3a6f2e78d8d801206aff96e00d2b7c8a8d147e6573c0d03bb4e90",
+        "1.6.12": "a9a86aa284f284be3fc45a5d20c61bc2c62e7a86c447bb1728dca4315084b38a"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_aarchaeology.xml",
@@ -956,11 +967,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.20.4",
+      "version": "1.20.5",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64",
+      "sha256": "466391518ca15800bbeed98aa5f5eac8b8772784d0aec0474414ef3a4243b656",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1035,7 +1046,8 @@
         "1.20.1": "e4dc74c3fda2263d9d638f9af48c10aa737651cfef192c2816639fd48ab5166f",
         "1.20.2": "16ce259bc6fa20a9bc9468cbcd549aba2cae4e7c695593d2b31c157506bff481",
         "1.20.3": "fbd870d24db3233279d2f0c72c8de821208bc52fad1d7da8b3016645f9087aca",
-        "1.20.4": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64"
+        "1.20.4": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64",
+        "1.20.5": "466391518ca15800bbeed98aa5f5eac8b8772784d0aec0474414ef3a4243b656"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1090,11 +1102,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.135",
-      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances and cexit key reminders.",
+      "version": "1.0.138",
+      "description": "Aardwolf mapper: SVG bigmap with room marks, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances, cexit key reminders and Aardwolf automap turned on at login while the minimap is shown.",
       "help": "mapper help, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "dc7cd263ed21198100cfde4e49b5aef074f238d5fb50beed167629a663538c13",
+      "sha256": "d9d91e10976f9a73e3c63c6915d136482a1616d5f5ca292f7ed499878f97969f",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1205,7 +1217,10 @@
         "1.0.132": "acb8aba954992eb0d843e1f2d15728ede52eecb4de158fa95dc3582c0235a7d8",
         "1.0.133": "5028bef4b8beba164d4b3b6c540e072d97a946d6e72c40e83dab97de013ef746",
         "1.0.134": "aa1037f756b06c4876c0051881b4d9bac319279fdc55d426998d34cf3258ac8c",
-        "1.0.135": "dc7cd263ed21198100cfde4e49b5aef074f238d5fb50beed167629a663538c13"
+        "1.0.135": "dc7cd263ed21198100cfde4e49b5aef074f238d5fb50beed167629a663538c13",
+        "1.0.136": "a3ced6fa9cd686933f89663c021eb910f7b050610148ff0ff5c20bdf7c328213",
+        "1.0.137": "8f3ceb1886c07aef1cf1777e4491caf270fad4ce8147f5bf1541db457f2f4da4",
+        "1.0.138": "d9d91e10976f9a73e3c63c6915d136482a1616d5f5ca292f7ed499878f97969f"
       },
       "category": "Core"
     },

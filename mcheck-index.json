@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.201.0",
+      "version": "2.202.0",
       "description": "Tracks and scores gear; inventory window to move items or whole analysis sets between inventory and bags; click items in search results, inventory, eq, bag or keyring listings for their identify card; dinv locate shows where matching items are.",
       "help": "dinv locate <query>, dinv query, dinv window, dinv help window, dinv help unused, dinv unused store abort, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "776f7b6875d42ef41003738230e308f183e591f6652ea2a2e573208e77c3849c",
+      "sha256": "ee36a8d7966c9efb490cbbc884eedf5e39f229ca294a495a315a2e4c6a582654",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -225,7 +225,8 @@
         "2.198.0": "9a2ec0c656790487d80ef247843717ea5a96b6c7ef4a650b2f8c7e1881937c3e",
         "2.199.0": "b7aab2120a0bdc58104b7b36872ff7d4476dc182d746502ce7186170170d45f8",
         "2.200.0": "a21f158c14b6d952edf8c9ef1425ca3b95913f62748c99480d4cd4d949bde550",
-        "2.201.0": "776f7b6875d42ef41003738230e308f183e591f6652ea2a2e573208e77c3849c"
+        "2.201.0": "776f7b6875d42ef41003738230e308f183e591f6652ea2a2e573208e77c3849c",
+        "2.202.0": "ee36a8d7966c9efb490cbbc884eedf5e39f229ca294a495a315a2e4c6a582654"
       },
       "category": "Core"
     },
@@ -1409,6 +1410,24 @@
       "requires": [
         "mmapper"
       ]
+    },
+    {
+      "id": "g_atlas",
+      "package_name": "g_atlas",
+      "filename": "g_atlas.mpackage",
+      "version": "1.0.4",
+      "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
+      "help": "atlas help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
+      "sha256": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
+      "known_hashes": {
+        "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
+        "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "g_atlas.xml",
+      "extra_dir": "g_atlas/data",
+      "category": "Interface"
     }
   ]
 }

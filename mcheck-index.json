@@ -306,16 +306,17 @@
       "id": "g_brandish",
       "package_name": "g_Brandish",
       "filename": "g_Brandish.mpackage",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "Uses DINV to manage and brandish charge-safe staves automatically. Disabled until configured.",
       "help": "gbr help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_Brandish.mpackage",
-      "sha256": "745dc52cd07db03239b60683340ac2f0aab4f0d9f32621779404562e48e94f20",
+      "sha256": "6b191618d001f782e673d7d2cdb66a074a20e6957471a84f8c74f0c9f78443fc",
       "known_hashes": {
         "1.0.3": "4745e7e63b6ed175e6134ce81927d317df9a4419c0b7025769d1567ffcf76398",
         "1.0.4": "a86d44f1980f1c30737598a6c6ae022e15eb3b791ce76c28c03d934baf4139c8",
         "1.0.5": "ad0738f6d520093ffd02315f6d3fea132918ddd260464f4c32132c13801c03b1",
-        "1.0.6": "745dc52cd07db03239b60683340ac2f0aab4f0d9f32621779404562e48e94f20"
+        "1.0.6": "745dc52cd07db03239b60683340ac2f0aab4f0d9f32621779404562e48e94f20",
+        "1.0.7": "6b191618d001f782e673d7d2cdb66a074a20e6957471a84f8c74f0c9f78443fc"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_Brandish.xml",
@@ -502,11 +503,11 @@
       "id": "g_itrain",
       "package_name": "g_itrain",
       "filename": "g_itrain.mpackage",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "Plans instinct training: best goals for your trains and gold, a pup forecast, and buys the plan without overspending.",
       "help": "itrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_itrain.mpackage",
-      "sha256": "2761e375737b2e192490faf432552056ececdd6eaa53c7dfb1344d779ee454b5",
+      "sha256": "06bd5940c4f298fe03b2eda9db8adf1eaf4be2d8038fb1b324660c01dc7b6088",
       "known_hashes": {
         "1.0.0": "76b65d379bfd6f0cf93df9bd1489a5dfa4f1fd9cb632f119f40635229998e21a",
         "1.0.1": "8198bb52f68827c45cecefbf56a4dffa7b4e90aef5abec15c5bae5c8ae67fe57",
@@ -514,7 +515,8 @@
         "1.0.3": "75987e5ec31ce68d1bfba419db4462cc3881173532ec79bd74e36edf2ceaf57d",
         "1.0.4": "5598227a09d855b6694f9040d2886a4fc23b6bc2492be13a5ecf54950a12c3ee",
         "1.0.5": "5e84c46e947be55ba02a9563814e5dae74f01c904b68ddfab540797e81ff951a",
-        "1.0.6": "2761e375737b2e192490faf432552056ececdd6eaa53c7dfb1344d779ee454b5"
+        "1.0.6": "2761e375737b2e192490faf432552056ececdd6eaa53c7dfb1344d779ee454b5",
+        "1.0.7": "06bd5940c4f298fe03b2eda9db8adf1eaf4be2d8038fb1b324660c01dc7b6088"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_itrain.xml",
@@ -633,11 +635,11 @@
       "id": "g_maze_solver",
       "package_name": "g_maze solver",
       "filename": "g_maze solver.mpackage",
-      "version": "2.0.50",
+      "version": "2.0.51",
       "description": "Maze helper driven by room GMCP: finds mobs and rooms, plus Deathtrap master chains (mm dt).",
       "help": "#maze_help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_maze%20solver.mpackage",
-      "sha256": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
+      "sha256": "64460c5c9d30b7057d0ca5954c15c76533151638ebe93ecbec83442120f70ba1",
       "known_hashes": {
         "2.0.50": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
         "2.0.49": "66b4e1d47f2330786b5660b14af357614f07809ce31908bf7502a731e54756c3",
@@ -660,7 +662,8 @@
         "2.0.45": "59624fcac71f1651782e251235f5c1e08dac3d8fc22908a78ecaf96e411a87d5",
         "2.0.46": "d8a9e657da1fe0866ff0998898852716641e6d2de4b2d516c789be97f4eee994",
         "2.0.47": "0017111041d9c6bdd3c5c41ca329b2ca4cd5506ede292df8471b5a4e1eb57134",
-        "2.0.48": "1a03c45eae362cc281371e9b361a68792e004f13d1918567a651395ef2157d69"
+        "2.0.48": "1a03c45eae362cc281371e9b361a68792e004f13d1918567a651395ef2157d69",
+        "2.0.51": "64460c5c9d30b7057d0ca5954c15c76533151638ebe93ecbec83442120f70ba1"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_maze_solver/g_maze solver.xml",
@@ -739,16 +742,17 @@
       "id": "g_shinykeep",
       "package_name": "g_shinykeep",
       "filename": "g_shinykeep.mpackage",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Picks up shiny items of selected tiers from the ground and keeps them via DINV.",
       "help": "shinykeep help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_shinykeep.mpackage",
-      "sha256": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451",
+      "sha256": "e2002596e06a1adbcd871b7155d0727688dd72005560fd4218f6866dac9d8f01",
       "known_hashes": {
         "1.0.1": "589629b0a97881ac7475c223a7d4b5daf73e1196362378eb43e67c3b407b8e33",
         "1.0.2": "38bdf925d1e8f335b7f58d5c6a83b0a9c3be3aff4e7b4f54841c9737d1def733",
         "1.1.0": "b4c95bfc708cd19af9935b4f7f0800a9bb0743e2b0b987581dcf8114645b2522",
-        "1.1.1": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451"
+        "1.1.1": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451",
+        "1.1.2": "e2002596e06a1adbcd871b7155d0727688dd72005560fd4218f6866dac9d8f01"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_shinykeep.xml",
@@ -761,11 +765,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "414ccdc056a98d72b95e3a0b5f46b5cbf7d482887032e259832f660953f027a6",
+      "sha256": "e7b03073c086ccafefcabacb5b59c204c46470457d15da32c470edbd041fb6c9",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -782,7 +786,8 @@
         "1.0.27": "60ff12e18967124d3346697096261b3935ae78f221f7eeebaec1d97757156266",
         "1.0.28": "b272918b96e69d903b3d66bd4ac1ba7eb3d191eab2c624796a203011b7732572",
         "1.0.29": "717d1251a9fd50c0edf37fa704d4767bc9d7c0506c408ac964d94a7168ccadac",
-        "1.0.30": "414ccdc056a98d72b95e3a0b5f46b5cbf7d482887032e259832f660953f027a6"
+        "1.0.30": "414ccdc056a98d72b95e3a0b5f46b5cbf7d482887032e259832f660953f027a6",
+        "1.0.31": "e7b03073c086ccafefcabacb5b59c204c46470457d15da32c470edbd041fb6c9"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -1148,11 +1153,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.143",
+      "version": "1.0.144",
       "description": "Aardwolf mapper: SVG bigmap with room marks and Vidblain x,y coordinates, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances, cexit key reminders and Aardwolf automap turned on at login while the minimap is shown.",
       "help": "mapper help, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "d24f3e6c738e5c928391a2e3d2e1095a6042f13f3538b4ec0e05e15b4d01388a",
+      "sha256": "9085397dafcb223eeef155260ae240a1062896835cd6b08163f0c0c5d01b025f",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1270,7 +1275,8 @@
         "1.0.139": "4785fe1796e11ce53c80ac12ccfb800c5a668e9ad99c796c9a2c27740358767a",
         "1.0.141": "a97a634a3226e66d35513962ba389ac5ade71e6f06544963b85fae0b950cc83a",
         "1.0.142": "46b9ec425dfc61d8c6bca429de23d682536548581e7546d0d6ed4e006c8418f2",
-        "1.0.143": "d24f3e6c738e5c928391a2e3d2e1095a6042f13f3538b4ec0e05e15b4d01388a"
+        "1.0.143": "d24f3e6c738e5c928391a2e3d2e1095a6042f13f3538b4ec0e05e15b4d01388a",
+        "1.0.144": "9085397dafcb223eeef155260ae240a1062896835cd6b08163f0c0c5d01b025f"
       },
       "category": "Core"
     },
@@ -1344,11 +1350,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.154",
+      "version": "7.1.156",
       "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages with the last run on idle tabs, optional CP/quest/GQ session recordings (uses mmapper).",
       "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode; snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "632d75b66ee8f936075a0e5344492580d43158544a2135772e5970512d33ee6e",
+      "sha256": "34974d440c744b6a321a6859cd8b1b9552457e98fe9fbe945f4ef3a7971efae5",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1458,7 +1464,8 @@
         "7.1.151": "139811a354e249c7fbc3ce414c0690586f98c85fc6e4178480adf9d3c91690e0",
         "7.1.152": "f2b8c250c779b19735e786df8bfa2507bede7b935a218dfd95208280b9181bbb",
         "7.1.153": "a2e92bf9d9ad396c6b5bd8449371837d94271584053a11712dc3be168ac5aad1",
-        "7.1.154": "632d75b66ee8f936075a0e5344492580d43158544a2135772e5970512d33ee6e"
+        "7.1.154": "632d75b66ee8f936075a0e5344492580d43158544a2135772e5970512d33ee6e",
+        "7.1.156": "34974d440c744b6a321a6859cd8b1b9552457e98fe9fbe945f4ef3a7971efae5"
       },
       "category": "Core",
       "requires": [
@@ -1487,16 +1494,17 @@
       "id": "g_perfmon",
       "package_name": "g_perfmon",
       "filename": "g_perfmon.mpackage",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Finds what freezes Mudlet (typing lag, slow maps): names the script that ran and posts it to the Channels Info tab.",
       "help": "perf help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_perfmon.mpackage",
-      "sha256": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd",
+      "sha256": "95b71e2defea00ef02aa0feb4c0c769f4a8892205b39fa9b5707118b91e2e62d",
       "known_hashes": {
         "1.0.0": "5675d442dbf28fdf617ae31552f36e7906a652b2ba5eda6168f1eb098d1a3f89",
         "1.0.1": "96056c30a76755f5d495d7726e3f7ff27659a397d2b9a8089c69d789b6744466",
         "1.0.2": "1bc84fca208d53c471162a5e6ff15a068262838e3fd524ebaa85710a0ff1b80f",
-        "1.0.3": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd"
+        "1.0.3": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd",
+        "1.0.4": "95b71e2defea00ef02aa0feb4c0c769f4a8892205b39fa9b5707118b91e2e62d"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_perfmon.xml",

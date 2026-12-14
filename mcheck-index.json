@@ -257,11 +257,11 @@
       "id": "g_autotrain",
       "package_name": "g_autotrain",
       "filename": "g_autotrain.mpackage",
-      "version": "6.9.4",
+      "version": "6.9.5",
       "description": "Weighted stat training (max 395), template caps from level 1, tier/wish checks, and a desktop template creator.",
       "help": "autotrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_autotrain.mpackage",
-      "sha256": "4a6fbd728eb5db3153f21b8b32a64f807df0dfad6e365d454c485ad7238576d6",
+      "sha256": "1a530cefef483a33b632bb2dbec4e0e306cd92a1699f48318172cabfa00af797",
       "known_hashes": {
         "6.8.1": "43bf032933f3133cb9cb655b02598ef8f258a587d79cd08c833ca39ddd4d482c",
         "6.8.2": "9295e7f84fd0e5f4c670f9c4db62ee98d72b1ab75d3f07d665008cd61f2b4783",
@@ -271,7 +271,8 @@
         "6.9.1": "95f8535ceba2585012e8eee533416381d85324eb9e1fb246426c5f4c3ecf5e19",
         "6.9.2": "8c30ebb891bbf7ecb37ee48fbc2bf4afafdc2f728153607dd4194f361227da62",
         "6.9.3": "4bc4a5a1b0ab7257f2d063be747175d190a8e0c29f7818c423b23754c536dac2",
-        "6.9.4": "4a6fbd728eb5db3153f21b8b32a64f807df0dfad6e365d454c485ad7238576d6"
+        "6.9.4": "4a6fbd728eb5db3153f21b8b32a64f807df0dfad6e365d454c485ad7238576d6",
+        "6.9.5": "1a530cefef483a33b632bb2dbec4e0e306cd92a1699f48318172cabfa00af797"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_autotrain.xml",
@@ -1010,11 +1011,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.20.5",
+      "version": "1.20.7",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "466391518ca15800bbeed98aa5f5eac8b8772784d0aec0474414ef3a4243b656",
+      "sha256": "7391268646f85c63ad52b28ec6f0d9f06c23f71119a408b929ed547fbfbd131c",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1090,7 +1091,9 @@
         "1.20.2": "16ce259bc6fa20a9bc9468cbcd549aba2cae4e7c695593d2b31c157506bff481",
         "1.20.3": "fbd870d24db3233279d2f0c72c8de821208bc52fad1d7da8b3016645f9087aca",
         "1.20.4": "1379c0d64944160a1623cb7a43cc9cf80a2f2691f59fda80acfc510516f4ee64",
-        "1.20.5": "466391518ca15800bbeed98aa5f5eac8b8772784d0aec0474414ef3a4243b656"
+        "1.20.5": "466391518ca15800bbeed98aa5f5eac8b8772784d0aec0474414ef3a4243b656",
+        "1.20.6": "28e9d7010cb788ad73ad8d99f3c0850cb07182379f09d6686ba0db1f58710d5a",
+        "1.20.7": "7391268646f85c63ad52b28ec6f0d9f06c23f71119a408b929ed547fbfbd131c"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1145,11 +1148,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.141",
+      "version": "1.0.143",
       "description": "Aardwolf mapper: SVG bigmap with room marks and Vidblain x,y coordinates, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances, cexit key reminders and Aardwolf automap turned on at login while the minimap is shown.",
       "help": "mapper help, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "a97a634a3226e66d35513962ba389ac5ade71e6f06544963b85fae0b950cc83a",
+      "sha256": "d24f3e6c738e5c928391a2e3d2e1095a6042f13f3538b4ec0e05e15b4d01388a",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1265,7 +1268,9 @@
         "1.0.137": "8f3ceb1886c07aef1cf1777e4491caf270fad4ce8147f5bf1541db457f2f4da4",
         "1.0.138": "d9d91e10976f9a73e3c63c6915d136482a1616d5f5ca292f7ed499878f97969f",
         "1.0.139": "4785fe1796e11ce53c80ac12ccfb800c5a668e9ad99c796c9a2c27740358767a",
-        "1.0.141": "a97a634a3226e66d35513962ba389ac5ade71e6f06544963b85fae0b950cc83a"
+        "1.0.141": "a97a634a3226e66d35513962ba389ac5ade71e6f06544963b85fae0b950cc83a",
+        "1.0.142": "46b9ec425dfc61d8c6bca429de23d682536548581e7546d0d6ed4e006c8418f2",
+        "1.0.143": "d24f3e6c738e5c928391a2e3d2e1095a6042f13f3538b4ec0e05e15b4d01388a"
       },
       "category": "Core"
     },
@@ -1317,16 +1322,17 @@
       "id": "mudbin",
       "package_name": "mudbin",
       "filename": "mudbin.mpackage",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "description": "Uploads selected game text or the clipboard to mudbin with colors, keeps a history, and lets other add-ons upload.",
       "help": "mudbin help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mudbin.mpackage",
-      "sha256": "b7209f00aa5319d61f38a1b7d884f8eed2e06f3d1e640a1cf4bce44a43a9f3e9",
+      "sha256": "5463fc97361719252cb5a55bca1c2be48262fd7d1e4e2b8e39b6bf2151ad16b6",
       "known_hashes": {
         "1.2.2": "a5d75ad9a68e479796e5fa5dbdedba4cae7590e34daae14f2a5256d73d367ec4",
         "1.2.3": "ed04f9de16ddb3aea9d2a2ec4ff68fcfad1b557d87fb86ef4514d03df6e13ad2",
         "1.2.4": "a909ccb22e8f5e4397336b1be6cd453c73fa1b8ed931443b446d48a25bf91168",
-        "1.2.5": "b7209f00aa5319d61f38a1b7d884f8eed2e06f3d1e640a1cf4bce44a43a9f3e9"
+        "1.2.5": "b7209f00aa5319d61f38a1b7d884f8eed2e06f3d1e640a1cf4bce44a43a9f3e9",
+        "1.2.6": "5463fc97361719252cb5a55bca1c2be48262fd7d1e4e2b8e39b6bf2151ad16b6"
       },
       "artifact_type": "mpackage",
       "source_xml": "mudbin.xml",
@@ -1338,11 +1344,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.152",
+      "version": "7.1.154",
       "description": "Target tracking, CP hunting, Smart NX, ConWin with number keys and player warnings, aggro tagging, quest/CP/GQ stats pages with the last run on idle tabs, optional CP/quest/GQ session recordings (uses mmapper).",
       "help": "snd help (topics), snd help search <term>; snd conwin help; snd stats mode; snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "f2b8c250c779b19735e786df8bfa2507bede7b935a218dfd95208280b9181bbb",
+      "sha256": "632d75b66ee8f936075a0e5344492580d43158544a2135772e5970512d33ee6e",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1450,7 +1456,9 @@
         "7.1.149": "4eb0317cbdf8186b4f64d9cf470240825dc324aea38b4a34fdf5088b511f72a7",
         "7.1.150": "a6344424783fb1d6cd428173b0c690c742aeba50ce4069bce44479aa05b5d081",
         "7.1.151": "139811a354e249c7fbc3ce414c0690586f98c85fc6e4178480adf9d3c91690e0",
-        "7.1.152": "f2b8c250c779b19735e786df8bfa2507bede7b935a218dfd95208280b9181bbb"
+        "7.1.152": "f2b8c250c779b19735e786df8bfa2507bede7b935a218dfd95208280b9181bbb",
+        "7.1.153": "a2e92bf9d9ad396c6b5bd8449371837d94271584053a11712dc3be168ac5aad1",
+        "7.1.154": "632d75b66ee8f936075a0e5344492580d43158544a2135772e5970512d33ee6e"
       },
       "category": "Core",
       "requires": [
@@ -1474,6 +1482,25 @@
       "source_xml": "g_atlas.xml",
       "extra_dir": "g_atlas/data",
       "category": "Interface"
+    },
+    {
+      "id": "g_perfmon",
+      "package_name": "g_perfmon",
+      "filename": "g_perfmon.mpackage",
+      "version": "1.0.3",
+      "description": "Finds what freezes Mudlet (typing lag, slow maps): names the script that ran and posts it to the Channels Info tab.",
+      "help": "perf help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_perfmon.mpackage",
+      "sha256": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd",
+      "known_hashes": {
+        "1.0.0": "5675d442dbf28fdf617ae31552f36e7906a652b2ba5eda6168f1eb098d1a3f89",
+        "1.0.1": "96056c30a76755f5d495d7726e3f7ff27659a397d2b9a8089c69d789b6744466",
+        "1.0.2": "1bc84fca208d53c471162a5e6ff15a068262838e3fd524ebaa85710a0ff1b80f",
+        "1.0.3": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "g_perfmon.xml",
+      "category": "Utility"
     }
   ]
 }

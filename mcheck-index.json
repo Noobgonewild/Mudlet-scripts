@@ -2,7 +2,7 @@
   "schema": 2,
   "repository_id": "noobgonewild-mudlet-scripts",
   "mcheck": {
-    "version": "0.7.6"
+    "version": "0.7.7"
   },
   "bundles": [
     {
@@ -882,15 +882,16 @@
       "id": "m_bcc",
       "package_name": "m_BCC",
       "filename": "m_BCC.mpackage",
-      "version": "1.2.1",
-      "description": "Black Claw Crag solo-epic helper: breath grid with your position, mist finder, run timer, cooldown, loot stats.",
+      "version": "1.3.0",
+      "description": "Black Claw Crag solo epic with clickable breath grid, private warnings, mist search, cooldown and loot stats.",
       "help": "bcc help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_BCC.mpackage",
-      "sha256": "f318363baa9b5922716143e984d81299f1280db3691da74030864233ac19b0f0",
+      "sha256": "630ad0bb496567930230e53b81fd4352b819199af4ddbd10c56e20500a046057",
       "known_hashes": {
         "1.1.0": "d3b4fed246639a91d2f77e8a99331028972c0285c601970c4b16d51478e41fb0",
         "1.2.0": "4a7685198eebcae7edcbaddb941bf46b6a4f6aeaf84cfd25030ac8b92c2ca44e",
-        "1.2.1": "f318363baa9b5922716143e984d81299f1280db3691da74030864233ac19b0f0"
+        "1.2.1": "f318363baa9b5922716143e984d81299f1280db3691da74030864233ac19b0f0",
+        "1.3.0": "630ad0bb496567930230e53b81fd4352b819199af4ddbd10c56e20500a046057"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_BCC.xml",
@@ -1176,11 +1177,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.150",
+      "version": "1.0.151",
       "description": "Aardwolf mapper: SVG bigmap with room marks and Vidblain x,y coordinates, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances, random exits (Chasm Twister) learned by landing and retry, cexit key reminders and Aardwolf automap turned on at login while the minimap is shown.",
       "help": "mapper help, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "48e6090742a48507919acef2597cb59773294d71163294c7f2ba3b95494bfe82",
+      "sha256": "c386a45fbd85c12ac905be88b89df221b1080b5a959eec8db4e42f17f8601a3f",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1305,7 +1306,8 @@
         "1.0.147": "0fa82c0ae4fe0e06eff1701c5274010b77a7c007784b4fcbdbfa3a12b67f6b92",
         "1.0.148": "c3adf0cc81c167bb177173205626a4999839025052173a9c0e052c5d0dbad50d",
         "1.0.149": "930100a82e783c3b3394335a48e69479be684d2ebfa9deb05a4f9edad1609859",
-        "1.0.150": "48e6090742a48507919acef2597cb59773294d71163294c7f2ba3b95494bfe82"
+        "1.0.150": "48e6090742a48507919acef2597cb59773294d71163294c7f2ba3b95494bfe82",
+        "1.0.151": "c386a45fbd85c12ac905be88b89df221b1080b5a959eec8db4e42f17f8601a3f"
       },
       "category": "Core"
     },

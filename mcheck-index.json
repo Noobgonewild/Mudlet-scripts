@@ -808,14 +808,15 @@
       "id": "g_winds",
       "package_name": "g_winds",
       "filename": "g_winds.mpackage",
-      "version": "1.0.2",
-      "description": "Winds of Fate epic helper: obelisk sides, pedestal steps, group commands, cooldowns, and card dupes.",
+      "version": "1.1.0",
+      "description": "Winds of Fate private obelisk board, manual pedestal steps, encounter warnings, cooldown and card summaries.",
       "help": "winds help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_winds.mpackage",
-      "sha256": "23fe9f3f8daa1f4e47e074e23bd5eda3dfa34ef2f311f4b2d1a413d7ac3c33e2",
+      "sha256": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292",
       "known_hashes": {
         "1.0.0": "0dd9a2b605b25f18097b22fe3ca2349ecfffdf8a5350ee92f13a7709f49d4cd4",
-        "1.0.2": "23fe9f3f8daa1f4e47e074e23bd5eda3dfa34ef2f311f4b2d1a413d7ac3c33e2"
+        "1.0.2": "23fe9f3f8daa1f4e47e074e23bd5eda3dfa34ef2f311f4b2d1a413d7ac3c33e2",
+        "1.1.0": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_winds.xml",

@@ -238,6 +238,106 @@
       "category": "Core"
     },
     {
+      "id": "e_genie",
+      "package_name": "e_genie",
+      "filename": "e_genie.mpackage",
+      "version": "1.0.1",
+      "description": "A Genie's Last Wish private maze board, Golden Sand reminders, aura counts, wave warnings and recovery guide.",
+      "help": "genie help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_genie.mpackage",
+      "sha256": "8d02557f65fea5657f67840bec15c144dea6a6e9c611f5583c88a1735f53b369",
+      "known_hashes": {
+        "1.0.0": "611d1addf9ca91429d159743668d394d70552746cb4892a05ae062499aa39931",
+        "1.0.1": "8d02557f65fea5657f67840bec15c144dea6a6e9c611f5583c88a1735f53b369"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_genie.xml",
+      "category": "epic"
+    },
+    {
+      "id": "e_icefall",
+      "package_name": "e_icefall",
+      "filename": "e_icefall.mpackage",
+      "version": "1.0.1",
+      "description": "Icefall private rat maze and fragment boards with guarded steps, wing reminders and Talon wave cues.",
+      "help": "icefall help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_icefall.mpackage",
+      "sha256": "cabe71a50358cbf083df4f3fe22ea4cd5ae0dbe3515775090bc31a51590bd687",
+      "known_hashes": {
+        "1.0.0": "3d14fca0cfa98ac4dbb25898f6cb76bb8fe726574f7a4808e15d2d4671b93461",
+        "1.0.1": "cabe71a50358cbf083df4f3fe22ea4cd5ae0dbe3515775090bc31a51590bd687"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_icefall.xml",
+      "category": "epic"
+    },
+    {
+      "id": "e_oc",
+      "package_name": "e_OC",
+      "filename": "e_OC.mpackage",
+      "version": "1.0.1",
+      "description": "Oradrin's Chosen private gate and gem board, warhorse hunt clues, finish reference and storyteller checklist.",
+      "help": "oc help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_OC.mpackage",
+      "sha256": "4896420ade0eb891db33624671efa0a80cd1937ae56f73c877f83044b391fdf5",
+      "known_hashes": {
+        "1.0.0": "87e5f16a834533b6b6eec8891989d5085b10652e23dfb6ecb2721f47f1b6156e",
+        "1.0.1": "4896420ade0eb891db33624671efa0a80cd1937ae56f73c877f83044b391fdf5"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_OC.xml",
+      "category": "epic"
+    },
+    {
+      "id": "e_titan",
+      "package_name": "e_titan",
+      "filename": "e_titan.mpackage",
+      "version": "1.0.0",
+      "description": "The Titans' Keep private Morgak rune warnings, Grakkr immunity display, boss cards and manual hand-in tracker.",
+      "help": "titan help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_titan.mpackage",
+      "sha256": "5e3e1e350a3f5f8a166627151cf0e96478ddad98263db1ce66168b2fd4e11524",
+      "known_hashes": {
+        "1.0.0": "5e3e1e350a3f5f8a166627151cf0e96478ddad98263db1ce66168b2fd4e11524"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_titan.xml",
+      "category": "epic"
+    },
+    {
+      "id": "e_wcc",
+      "package_name": "e_WCC",
+      "filename": "e_WCC.mpackage",
+      "version": "1.0.0",
+      "description": "White Claw Cavern private hazard alerts, breath protection, yeti search, fissure travel and cooldown.",
+      "help": "wcc help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_WCC.mpackage",
+      "sha256": "5d1355dc61e2134c081ab486b36afe95b606811a3f5a3ddde7fdcf5b53ea6172",
+      "known_hashes": {
+        "1.0.0": "5d1355dc61e2134c081ab486b36afe95b606811a3f5a3ddde7fdcf5b53ea6172"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_WCC.xml",
+      "category": "epic"
+    },
+    {
+      "id": "e_transcendence",
+      "package_name": "e_transcendence",
+      "filename": "e_transcendence.mpackage",
+      "version": "1.0.1",
+      "description": "Private Transcendence alerts for Aion, minigames, conduits, Guardians and siege lanes.",
+      "help": "etrans help",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_transcendence.mpackage",
+      "sha256": "06ed4002b556a62b49742d9b28bc6d13ad6dd278405ec0de1a8994e2408d13f2",
+      "known_hashes": {
+        "1.0.0": "2b4a9d6cf87509dfa128bd1fcc407cbbac9a8d1275164473be49cc0ecc65ae8e",
+        "1.0.1": "06ed4002b556a62b49742d9b28bc6d13ad6dd278405ec0de1a8994e2408d13f2"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "e_transcendence.xml",
+      "category": "epic"
+    },
+    {
       "id": "g_areapicker",
       "package_name": "g_areapicker",
       "filename": "g_areapicker.mpackage",
@@ -481,7 +581,7 @@
       },
       "artifact_type": "mpackage",
       "source_xml": "g_Fantasy_Cards_Mudlet.xml",
-      "category": "Collections & epics"
+      "category": "Collections"
     },
     {
       "id": "g_group_monitor",
@@ -645,11 +745,11 @@
       "id": "g_maze_solver",
       "package_name": "g_maze solver",
       "filename": "g_maze solver.mpackage",
-      "version": "2.1.0",
+      "version": "2.2.1",
       "description": "Maze helper driven by room GMCP: finds mobs and rooms, plus Deathtrap master chains (mm dt).",
       "help": "#maze_help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_maze%20solver.mpackage",
-      "sha256": "aac49df70512b7159218f07925eb9e47fba0bf04371ea142106029ef1333261c",
+      "sha256": "2b0ef08f560e4224f0d55a22a125b7b59224e2ed623850aeac0f345bc114b1e6",
       "known_hashes": {
         "2.0.50": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
         "2.0.49": "66b4e1d47f2330786b5660b14af357614f07809ce31908bf7502a731e54756c3",
@@ -674,7 +774,9 @@
         "2.0.47": "0017111041d9c6bdd3c5c41ca329b2ca4cd5506ede292df8471b5a4e1eb57134",
         "2.0.48": "1a03c45eae362cc281371e9b361a68792e004f13d1918567a651395ef2157d69",
         "2.0.51": "64460c5c9d30b7057d0ca5954c15c76533151638ebe93ecbec83442120f70ba1",
-        "2.1.0": "aac49df70512b7159218f07925eb9e47fba0bf04371ea142106029ef1333261c"
+        "2.1.0": "aac49df70512b7159218f07925eb9e47fba0bf04371ea142106029ef1333261c",
+        "2.2.0": "bb7b9fc7cab0c00e608d5979bac3277899cff56624bee270daf4a85214edcc66",
+        "2.2.1": "2b0ef08f560e4224f0d55a22a125b7b59224e2ed623850aeac0f345bc114b1e6"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_maze_solver/g_maze solver.xml",
@@ -776,11 +878,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.31",
+      "version": "1.0.41",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "e7b03073c086ccafefcabacb5b59c204c46470457d15da32c470edbd041fb6c9",
+      "sha256": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -798,7 +900,17 @@
         "1.0.28": "b272918b96e69d903b3d66bd4ac1ba7eb3d191eab2c624796a203011b7732572",
         "1.0.29": "717d1251a9fd50c0edf37fa704d4767bc9d7c0506c408ac964d94a7168ccadac",
         "1.0.30": "414ccdc056a98d72b95e3a0b5f46b5cbf7d482887032e259832f660953f027a6",
-        "1.0.31": "e7b03073c086ccafefcabacb5b59c204c46470457d15da32c470edbd041fb6c9"
+        "1.0.31": "e7b03073c086ccafefcabacb5b59c204c46470457d15da32c470edbd041fb6c9",
+        "1.0.32": "dc7e2f1b270f88b5abbab0a7236bf9b1e672a84a7f9c63f28bad85f2d8395f50",
+        "1.0.33": "9daf23a2cbb6334a269b67806e3cd47c0a53f4c4c6fa0686a9440907e33594e3",
+        "1.0.34": "df71787487e796862a6fe375736ab303e2ccb7e64c51f35eb9aafb50870905c1",
+        "1.0.35": "ebf02870d62ad947ebaab50f4540ca664cd7240b6abe4db895394bdf9b54a54d",
+        "1.0.36": "fe4bfe48830cf754c74e14b007ba05e95de9dd27426c0bff3784227d3d1e33a5",
+        "1.0.37": "94400f01c049e97f1280b6684c72099eb58e30119968a8be4cc9e75a7202e0c3",
+        "1.0.38": "eac5018c489fd8b0308a234b37f54897c695c4ac947a64802034e3226322915c",
+        "1.0.39": "4fcaafc00e0ba5b16241e6af995fda5261d20290cc411d76b69bdb0f83d83ab4",
+        "1.0.40": "14f60ad9135cc3c61be05414b9c6f783621a72c9263f55ec78d86ef4f300415e",
+        "1.0.41": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -808,19 +920,20 @@
       "id": "g_winds",
       "package_name": "g_winds",
       "filename": "g_winds.mpackage",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Winds of Fate private obelisk board, manual pedestal steps, encounter warnings, cooldown and card summaries.",
       "help": "winds help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_winds.mpackage",
-      "sha256": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292",
+      "sha256": "0a87cc2e0a4920ec75b55e608e6faec23038418a7d2f94e08fbed2a556ce0438",
       "known_hashes": {
         "1.0.0": "0dd9a2b605b25f18097b22fe3ca2349ecfffdf8a5350ee92f13a7709f49d4cd4",
         "1.0.2": "23fe9f3f8daa1f4e47e074e23bd5eda3dfa34ef2f311f4b2d1a413d7ac3c33e2",
-        "1.1.0": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292"
+        "1.1.0": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292",
+        "1.1.1": "0a87cc2e0a4920ec75b55e608e6faec23038418a7d2f94e08fbed2a556ce0438"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_winds.xml",
-      "category": "Collections & epics"
+      "category": "epic"
     },
     {
       "id": "hadar_spellup_caster",
@@ -877,7 +990,7 @@
       },
       "artifact_type": "mpackage",
       "source_xml": "m_aarchaeology.xml",
-      "category": "Collections & epics"
+      "category": "Collections"
     },
     {
       "id": "m_bcc",
@@ -896,7 +1009,7 @@
       },
       "artifact_type": "mpackage",
       "source_xml": "m_BCC.xml",
-      "category": "Collections & epics"
+      "category": "epic"
     },
     {
       "id": "m_dulltracker",
@@ -1000,20 +1113,22 @@
       "id": "m_fractal",
       "package_name": "m_Fractal",
       "filename": "m_Fractal.mpackage",
-      "version": "1.0.3",
-      "description": "Fractals of the Weave helper: phase-by-phase directions, arena map with safe rooms, auto turn-in, run reports.",
+      "version": "1.1.0",
+      "description": "Fractals of the Weave maps, hazard alerts, recovery, auto turn-in, run reports and minigame statistics.",
       "help": "fractal help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_Fractal.mpackage",
-      "sha256": "c9cb7f238c555eef28125f7eddce99e662c18d60794469598df04ea9516b2729",
+      "sha256": "ab03fc13ad676890cb612a27c03b58843e94238a094daa2e2133de088d12c074",
       "known_hashes": {
         "1.0.0": "b0c51f86e3e0d410aa2aca4352688cff707af7f49c3e4c24d9b45d49ef99ad4d",
         "1.0.1": "1dcbf43ed7b1fdf264513741def7baa1f1a9c8f9eb3025fc14a0aa5f734d5b1a",
         "1.0.2": "32daf1463aff2afdd8c121335af23f159e3cbf70cd7dcbc76a3897a0203b3d67",
-        "1.0.3": "c9cb7f238c555eef28125f7eddce99e662c18d60794469598df04ea9516b2729"
+        "1.0.3": "c9cb7f238c555eef28125f7eddce99e662c18d60794469598df04ea9516b2729",
+        "1.0.4": "746f26938da5e2fd2c7eb839777674e4f4c444dfd113447abeabc205845f9f90",
+        "1.1.0": "ab03fc13ad676890cb612a27c03b58843e94238a094daa2e2133de088d12c074"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_Fractal.xml",
-      "category": "Collections & epics"
+      "category": "epic"
     },
     {
       "id": "m_loqui_practice",
@@ -1178,11 +1293,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.151",
-      "description": "Aardwolf mapper: SVG bigmap with room marks and Vidblain x,y coordinates, minimap views, quiet pathing, portal tools with DINV portal families (any carried copy, lowest level first, expiry read from DINV, duplicate-aware addportal, portal manager window that adds known portals without travelling, queues the rest and cleans up old IDs) and migration, xrt to bookmarks by name, auto-learned maze entrances, random exits (Chasm Twister) learned by landing and retry, cexit key reminders and Aardwolf automap turned on at login while the minimap is shown.",
-      "help": "mapper help, mapper portalmanager",
+      "version": "1.0.175",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset.",
+      "help": "mapper help, mapper help maze, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "c386a45fbd85c12ac905be88b89df221b1080b5a959eec8db4e42f17f8601a3f",
+      "sha256": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1308,7 +1423,31 @@
         "1.0.148": "c3adf0cc81c167bb177173205626a4999839025052173a9c0e052c5d0dbad50d",
         "1.0.149": "930100a82e783c3b3394335a48e69479be684d2ebfa9deb05a4f9edad1609859",
         "1.0.150": "48e6090742a48507919acef2597cb59773294d71163294c7f2ba3b95494bfe82",
-        "1.0.151": "c386a45fbd85c12ac905be88b89df221b1080b5a959eec8db4e42f17f8601a3f"
+        "1.0.151": "c386a45fbd85c12ac905be88b89df221b1080b5a959eec8db4e42f17f8601a3f",
+        "1.0.152": "2460cff7235af68fccc26a1b28ff3a51273565a1bd64ec14d66bc82dbdce8640",
+        "1.0.153": "bc72d1aed009801d491bc2b296cf2aa93db6102d7e3cebccd6182f9884776315",
+        "1.0.154": "541cea4952f0e1931a92ccb7351d5a14c958036edebfca13501b29f3cc3281d6",
+        "1.0.155": "8b93e221935fc9554ce79157f2fa6367ad7652062c2c77d3a34c4373d8e99960",
+        "1.0.156": "1739f0417d1ec3e48c269d9d24b9f0f4e358917b41868c32627c971e0fdbc1df",
+        "1.0.157": "66dcbd509e2ae7f784740ed22702b5c07b6e3e61b01ce81cf55557c08e41494d",
+        "1.0.158": "6b1d40ae6e03877cafd2788accd2de5401961c5a4a43708247735f175e8fea40",
+        "1.0.159": "32825f00086f7d019e63566e24c18fec16795c212ed031b9fd562bf5a519a14d",
+        "1.0.160": "0960a657bb40a7113ac893839f27d56d08f66ddcba005cf54986690a9803d1ec",
+        "1.0.161": "1359eaa79363a522d8ed6fc665d96d9ca2097098dd126c305f43b1d1fa31d681",
+        "1.0.162": "cff69ce5338edd62da76318e072f0616fa35d4638eb4f035b02f6e85e71af760",
+        "1.0.163": "92a859ff6f9213ec149ca7e8854bdda125c80b3c2f604476463303a4464f3f13",
+        "1.0.164": "72b013904f62e650c8157ac7d1575d7bae8732d4c976ae27a1bc69be42525dc8",
+        "1.0.165": "5844cc1597e354375547a2fe876af070f9bb94851ecf06c13b56e6520e53aaff",
+        "1.0.166": "47ff60f24d9c9f0f8470644c7c07f27147dbc4f4ccfd3cc0dad27ad92ca5945a",
+        "1.0.167": "1faa57c4e65ab789c7143d7ea98f807d44516e90db1cace8e838df0c63a28e70",
+        "1.0.168": "422f39ebc791fd093abef05bb82a44d85f35f13cf507546dc216fab4ceba674f",
+        "1.0.169": "83147254d4bd274240919fc1f349a1343d1b38c4011bde34ce717066ddadcceb",
+        "1.0.170": "1352bcb27885f0174e0289fdb8b63c5fa3406145b6d3d15688fb6176d08a9f23",
+        "1.0.171": "64ef7471c877d7da419c119da7fd2a27d37a12179ce4aa3fc9ba320930f10dcf",
+        "1.0.172": "8e7d0162edca58672db880207c132f7a361e796d988eff3cfbcee344ce8ae81c",
+        "1.0.173": "86c76c74d575067e25d7c9734712f7a39a2e50456f0025fc14647eb652ad52d5",
+        "1.0.174": "8e97e247e0d8de47691fac105618089498acbf0f5f2f5dd77e50e3fcff7b5838",
+        "1.0.175": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e"
       },
       "category": "Core"
     },
@@ -1316,11 +1455,11 @@
       "id": "mobsearch",
       "package_name": "mobsearch",
       "filename": "mobsearch.mpackage",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "description": "Searches mobs and rooms in S&D's SnDdb.db; a campaign window lists mobs in and next to your cp target's room.",
       "help": "msearch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobsearch.mpackage",
-      "sha256": "6ae8214234348ca1e63a67bd86cc7d92d60586636ad9230b59532fd3aa58671c",
+      "sha256": "8f81e1e5188c74bb745b7c288a990597a97b6325cbbd797379383f1d91c4b09c",
       "known_hashes": {
         "1.0.1": "4f2bb6f18d0c725571d5526eb407bdec665b218dfb1e581cad8f893996b58e78",
         "1.0.2": "6ae1520515f9f109fb40b38c85691f433a2a16752b38c4bccf5ad1dc5b1b94af",
@@ -1330,7 +1469,8 @@
         "1.2.1": "849010003801be6cb837095d27140d11569a2c413d7d4ead8e7632eb6944576b",
         "1.2.2": "a19bf105c16eac18bf40c5db929a85bef769febb8be0937070f7d99665a003ba",
         "1.2.3": "116263d556a6db32aec5652b4c8edc7e654894df587a95335ab81221615166ad",
-        "1.2.4": "6ae8214234348ca1e63a67bd86cc7d92d60586636ad9230b59532fd3aa58671c"
+        "1.2.4": "6ae8214234348ca1e63a67bd86cc7d92d60586636ad9230b59532fd3aa58671c",
+        "1.2.5": "8f81e1e5188c74bb745b7c288a990597a97b6325cbbd797379383f1d91c4b09c"
       },
       "artifact_type": "mpackage",
       "source_xml": "mobsearch.xml",
@@ -1383,11 +1523,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.161",
-      "description": "CP, quest and GQ tracking, SmartHunt by CP number or name, Smart NX, ConWin, stats and recordings. Uses mmapper.",
-      "help": "snd help, snd help search, sh help, sh 1, sh on, sh off, sh full, snd smarthunt, snd conwin help, snd stats mode, snd record",
+      "version": "7.1.168",
+      "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
+      "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "e649e32aa78b9b78c28ccf2daab89ef39ad6ccb388ef6f0eb50d2b91caf7ea44",
+      "sha256": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1503,7 +1643,14 @@
         "7.1.158": "ee9e6930726ad781007c9459fadeead26ce66c3bd59507cecbad62d433f89ab9",
         "7.1.159": "41e8ab85cc819ab72210d684b171a8fb3b4f50fc67c18f4b526f836a2ced5ba4",
         "7.1.160": "cff99d3d6df2439b26a676ad4e8c4bcf1dc24d7579bb46460055ed958fa5cdce",
-        "7.1.161": "e649e32aa78b9b78c28ccf2daab89ef39ad6ccb388ef6f0eb50d2b91caf7ea44"
+        "7.1.161": "e649e32aa78b9b78c28ccf2daab89ef39ad6ccb388ef6f0eb50d2b91caf7ea44",
+        "7.1.162": "222b8d36624cf1644337f5a5e57634a5ce1bb17b9aa9f351892b341c770fb31e",
+        "7.1.163": "364e660247a42571fef822b1459cf2e6fde7870ac135871483feb869e2fdcabb",
+        "7.1.164": "0c897405d31e8524cfa7096ae356d445ca7ab2409769d430b4f8435cd5e16d1b",
+        "7.1.165": "aa55f0180b712353a05c326b15c2b27ee678d30066508ab5c375bccf63a4ae80",
+        "7.1.166": "599e74549aeb1ef16c8112302b0a343a5b6b437dd9ca5b8b32d6e4cff01010ae",
+        "7.1.167": "082fb5f8e61e1e5e5333db5b847ea475704355c67079715e12c529f2e52cc70e",
+        "7.1.168": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c"
       },
       "category": "Core",
       "requires": [
@@ -1514,15 +1661,16 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "f33138cf563a3884178b0616ce1823a686b3d4f1fa70c051f29c277e17616847",
+      "sha256": "699c99c187161f01c3c256bd5df7257bf21d6f524226b2291bd4f6b07d2c4a28",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
-        "1.0.5": "f33138cf563a3884178b0616ce1823a686b3d4f1fa70c051f29c277e17616847"
+        "1.0.5": "f33138cf563a3884178b0616ce1823a686b3d4f1fa70c051f29c277e17616847",
+        "1.0.6": "699c99c187161f01c3c256bd5df7257bf21d6f524226b2291bd4f6b07d2c4a28"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",

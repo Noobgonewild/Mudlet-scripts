@@ -878,11 +878,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.41",
+      "version": "1.0.42",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b",
+      "sha256": "2ecdb229ac87775ea41131d1a98c3a06f1838dc7f10894fd53d36b472b79b28a",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -910,7 +910,8 @@
         "1.0.38": "eac5018c489fd8b0308a234b37f54897c695c4ac947a64802034e3226322915c",
         "1.0.39": "4fcaafc00e0ba5b16241e6af995fda5261d20290cc411d76b69bdb0f83d83ab4",
         "1.0.40": "14f60ad9135cc3c61be05414b9c6f783621a72c9263f55ec78d86ef4f300415e",
-        "1.0.41": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b"
+        "1.0.41": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b",
+        "1.0.42": "2ecdb229ac87775ea41131d1a98c3a06f1838dc7f10894fd53d36b472b79b28a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -1293,11 +1294,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.175",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset.",
+      "version": "1.0.176",
+      "description": "Aardwolf maps, routes, portals, bookmarks, route failure explanations and an optional maze solver with per-area learning and reset.",
       "help": "mapper help, mapper help maze, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e",
+      "sha256": "0a0ed3149ce7ae6cc2b54cbe214e6ea5ad9526283becbe5ded5e155b40999c53",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1447,7 +1448,8 @@
         "1.0.172": "8e7d0162edca58672db880207c132f7a361e796d988eff3cfbcee344ce8ae81c",
         "1.0.173": "86c76c74d575067e25d7c9734712f7a39a2e50456f0025fc14647eb652ad52d5",
         "1.0.174": "8e97e247e0d8de47691fac105618089498acbf0f5f2f5dd77e50e3fcff7b5838",
-        "1.0.175": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e"
+        "1.0.175": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e",
+        "1.0.176": "0a0ed3149ce7ae6cc2b54cbe214e6ea5ad9526283becbe5ded5e155b40999c53"
       },
       "category": "Core"
     },

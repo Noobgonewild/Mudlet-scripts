@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.209.0",
-      "description": "Tracks inventory, scores gear, previews upgrades and pauses identification during combat.",
+      "version": "2.210.0",
+      "description": "Tracks inventory, scores gear, previews upgrades, pauses identification during combat and preserves your prompt setting during inventory operations.",
       "help": "dinv start, dinv status, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "86bb95272839c16590a0f2ee438530da30437207f5a18353a9c2ce3120d2b0f9",
+      "sha256": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -233,7 +233,8 @@
         "2.206.0": "3b1c8b89372740a7dfeeff0ec3ef77d335e7cb1bd4d1bae1fd9127051d4b715f",
         "2.207.0": "539eae32e19c67d367caf15d2f50558e15bdb301de24ad521a5a94569fa62e47",
         "2.208.0": "afa4447af9e1860ecf602ddd05b8588431cdbdcc3f89f2d362eea3cabf703fb4",
-        "2.209.0": "86bb95272839c16590a0f2ee438530da30437207f5a18353a9c2ce3120d2b0f9"
+        "2.209.0": "86bb95272839c16590a0f2ee438530da30437207f5a18353a9c2ce3120d2b0f9",
+        "2.210.0": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094"
       },
       "category": "Core"
     },
@@ -613,11 +614,11 @@
       "id": "g_itrain",
       "package_name": "g_itrain",
       "filename": "g_itrain.mpackage",
-      "version": "1.0.7",
-      "description": "Plans instinct training: best goals for your trains and gold, a pup forecast, and buys the plan without overspending.",
+      "version": "1.2.1",
+      "description": "Progression Planner forecasts instinct gains and plans single mastery or potential purchases using deposited credit.",
       "help": "itrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_itrain.mpackage",
-      "sha256": "06bd5940c4f298fe03b2eda9db8adf1eaf4be2d8038fb1b324660c01dc7b6088",
+      "sha256": "44501453426306f3c1bc7e43b6e910361766e67e070acd026820ac0e50fb80e2",
       "known_hashes": {
         "1.0.0": "76b65d379bfd6f0cf93df9bd1489a5dfa4f1fd9cb632f119f40635229998e21a",
         "1.0.1": "8198bb52f68827c45cecefbf56a4dffa7b4e90aef5abec15c5bae5c8ae67fe57",
@@ -626,7 +627,10 @@
         "1.0.4": "5598227a09d855b6694f9040d2886a4fc23b6bc2492be13a5ecf54950a12c3ee",
         "1.0.5": "5e84c46e947be55ba02a9563814e5dae74f01c904b68ddfab540797e81ff951a",
         "1.0.6": "2761e375737b2e192490faf432552056ececdd6eaa53c7dfb1344d779ee454b5",
-        "1.0.7": "06bd5940c4f298fe03b2eda9db8adf1eaf4be2d8038fb1b324660c01dc7b6088"
+        "1.0.7": "06bd5940c4f298fe03b2eda9db8adf1eaf4be2d8038fb1b324660c01dc7b6088",
+        "1.1.0": "81d9519b158428904d065cee477fb9f3861d26a0881d391ee375f525b8b188b4",
+        "1.2.0": "781af72a68cdc03a34c87d480dd2f07801704cde3b80379d559a7eb1ec45c11f",
+        "1.2.1": "44501453426306f3c1bc7e43b6e910361766e67e070acd026820ac0e50fb80e2"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_itrain.xml",
@@ -654,11 +658,11 @@
       "id": "g_keydedup",
       "package_name": "g_keydedup",
       "filename": "g_keydedup.mpackage",
-      "version": "3.11.0",
+      "version": "3.11.1",
       "description": "Consolidates duplicate keys onto the keyring and destroys extra copies.",
       "help": "kdedup help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_keydedup.mpackage",
-      "sha256": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3",
+      "sha256": "badf1d1d812474cd378e34c2c513e151687fb354bfcb9177b9991fc757f6935f",
       "known_hashes": {
         "3.7.1": "04d938ba7eecdb911c14d15e0d6fc85b65c94b0874805bf13bf04c538435b2aa",
         "3.7.2": "2e361949979e0cf19a15d67ba0ac3dc85d1410a402d22ab37bb43dae33ec9f75",
@@ -667,7 +671,8 @@
         "3.8.1": "546a7ecf3d1685ef0f97e5330af097c23993be1b10dd934642d16a8cd0d1a0bf",
         "3.9.0": "b3ccc48ac2c1b144315f35194f5f6752dfed9c378fe6f7810fbe3f1050f58455",
         "3.10.0": "2f0a541a78b51d55d51a86bf4748305ec56f3310ab43a2c6219589dfea074b9d",
-        "3.11.0": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3"
+        "3.11.0": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3",
+        "3.11.1": "badf1d1d812474cd378e34c2c513e151687fb354bfcb9177b9991fc757f6935f"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_keydedup.xml",
@@ -1153,11 +1158,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.20.9",
+      "version": "1.20.10",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "03ea546e7dc01dd5638f69f14b061135079b7095488ffea96beb40a308c1b7bb",
+      "sha256": "456672d05d0e2746a84a7c566d4a5a8c96fcf4d30dbcf0763861acc043699f5f",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1237,7 +1242,8 @@
         "1.20.6": "28e9d7010cb788ad73ad8d99f3c0850cb07182379f09d6686ba0db1f58710d5a",
         "1.20.7": "7391268646f85c63ad52b28ec6f0d9f06c23f71119a408b929ed547fbfbd131c",
         "1.20.8": "4ca6dddb2de991e16988380408bf27a42c679330edfcc94620d21173c51fe517",
-        "1.20.9": "03ea546e7dc01dd5638f69f14b061135079b7095488ffea96beb40a308c1b7bb"
+        "1.20.9": "03ea546e7dc01dd5638f69f14b061135079b7095488ffea96beb40a308c1b7bb",
+        "1.20.10": "456672d05d0e2746a84a7c566d4a5a8c96fcf4d30dbcf0763861acc043699f5f"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1525,11 +1531,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.168",
+      "version": "7.1.169",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c",
+      "sha256": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1652,7 +1658,8 @@
         "7.1.165": "aa55f0180b712353a05c326b15c2b27ee678d30066508ab5c375bccf63a4ae80",
         "7.1.166": "599e74549aeb1ef16c8112302b0a343a5b6b437dd9ca5b8b32d6e4cff01010ae",
         "7.1.167": "082fb5f8e61e1e5e5333db5b847ea475704355c67079715e12c529f2e52cc70e",
-        "7.1.168": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c"
+        "7.1.168": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c",
+        "7.1.169": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb"
       },
       "category": "Core",
       "requires": [

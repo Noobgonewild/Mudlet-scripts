@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.210.0",
+      "version": "2.211.0",
       "description": "Tracks inventory, scores gear, previews upgrades, pauses identification during combat and preserves your prompt setting during inventory operations.",
       "help": "dinv start, dinv status, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094",
+      "sha256": "8a7d965b40b6f90923ece26f2708b40497a5c9347bd9bc84f8474a414679a602",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -234,7 +234,8 @@
         "2.207.0": "539eae32e19c67d367caf15d2f50558e15bdb301de24ad521a5a94569fa62e47",
         "2.208.0": "afa4447af9e1860ecf602ddd05b8588431cdbdcc3f89f2d362eea3cabf703fb4",
         "2.209.0": "86bb95272839c16590a0f2ee438530da30437207f5a18353a9c2ce3120d2b0f9",
-        "2.210.0": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094"
+        "2.210.0": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094",
+        "2.211.0": "8a7d965b40b6f90923ece26f2708b40497a5c9347bd9bc84f8474a414679a602"
       },
       "category": "Core"
     },
@@ -640,15 +641,16 @@
       "id": "g_jokes",
       "package_name": "g_jokes",
       "filename": "g_jokes.mpackage",
-      "version": "1.0.6",
+      "version": "1.1.0",
       "description": "Shows a joke on the idle Search and Destroy q/cp/gq page after each level or 15 idle minutes, kept until you click haha.",
-      "help": "snd joke on|off",
+      "help": "snd joke",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_jokes.mpackage",
-      "sha256": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a",
+      "sha256": "e582f32f54b0689b52055bfd0deb7a0c569e54e9b803b1ee03bb815483230783",
       "known_hashes": {
         "1.0.4": "bdbc77c90c966e60360daa414b188c2a4f9acaa61aa1f9c34ae15e4ae1e7a7d0",
         "1.0.5": "c76e7ae264dab0ddd8468046a2f6fe3ba5d541edc50b9ac5b4397f9d01367206",
-        "1.0.6": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a"
+        "1.0.6": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a",
+        "1.1.0": "e582f32f54b0689b52055bfd0deb7a0c569e54e9b803b1ee03bb815483230783"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_jokes.xml",
@@ -1158,11 +1160,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.20.10",
+      "version": "1.21.3",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "456672d05d0e2746a84a7c566d4a5a8c96fcf4d30dbcf0763861acc043699f5f",
+      "sha256": "2fbab36ef7dd84594fdba84754d85f548762b1caa257468daed39c717b6b6b91",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1243,7 +1245,11 @@
         "1.20.7": "7391268646f85c63ad52b28ec6f0d9f06c23f71119a408b929ed547fbfbd131c",
         "1.20.8": "4ca6dddb2de991e16988380408bf27a42c679330edfcc94620d21173c51fe517",
         "1.20.9": "03ea546e7dc01dd5638f69f14b061135079b7095488ffea96beb40a308c1b7bb",
-        "1.20.10": "456672d05d0e2746a84a7c566d4a5a8c96fcf4d30dbcf0763861acc043699f5f"
+        "1.20.10": "456672d05d0e2746a84a7c566d4a5a8c96fcf4d30dbcf0763861acc043699f5f",
+        "1.21.0": "2ef11d97070f441b133d4488876593e23486c599789409ad321f6a87fba73450",
+        "1.21.1": "5055e4f0c5c31a5dfca4504eb2c5cacf374ded963c8042b5facfc8c8d45bb21f",
+        "1.21.2": "7b99425d35e6a063060dab97cd5a9f5aeb56acc50e5ca207910d8803daf7fbe5",
+        "1.21.3": "2fbab36ef7dd84594fdba84754d85f548762b1caa257468daed39c717b6b6b91"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1531,11 +1537,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.169",
+      "version": "7.1.171",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb",
+      "sha256": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1659,7 +1665,9 @@
         "7.1.166": "599e74549aeb1ef16c8112302b0a343a5b6b437dd9ca5b8b32d6e4cff01010ae",
         "7.1.167": "082fb5f8e61e1e5e5333db5b847ea475704355c67079715e12c529f2e52cc70e",
         "7.1.168": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c",
-        "7.1.169": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb"
+        "7.1.169": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb",
+        "7.1.170": "eb2dd956cb69824f7c857f496a01a47fce1782506e5f3e3a3fc0e026d9c68221",
+        "7.1.171": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986"
       },
       "category": "Core",
       "requires": [

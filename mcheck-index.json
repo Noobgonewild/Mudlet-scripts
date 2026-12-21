@@ -109,7 +109,7 @@
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
       "version": "2.218.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Analyzes every imported priority in the background and scores new gear against them.",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them.",
       "help": "dinv start, dinv status, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
       "sha256": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2",
@@ -1323,11 +1323,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.178",
-      "description": "Aardwolf maps, routes, portals, bookmarks, route failure explanations and an optional maze solver with per-area learning and reset.",
-      "help": "mapper help, mapper help maze, mapper portalmanager",
+      "version": "1.0.179",
+      "description": "Aardwolf maps, routes, bookmarks and portals; adds known portals you carry by itself, with undo. Route failure explanations and an optional maze solver with per-area learning and reset.",
+      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8",
+      "sha256": "bed96bbe0bfb9b3fabe47050c4be8c3f0bbc63712e0cc8e6a3b047d14e6fe4b6",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1480,7 +1480,8 @@
         "1.0.175": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e",
         "1.0.176": "0a0ed3149ce7ae6cc2b54cbe214e6ea5ad9526283becbe5ded5e155b40999c53",
         "1.0.177": "163b5af37a81a04b73c3e9a0a83c17b37a0965eb95a5db36a809b78fb7fe2600",
-        "1.0.178": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8"
+        "1.0.178": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8",
+        "1.0.179": "bed96bbe0bfb9b3fabe47050c4be8c3f0bbc63712e0cc8e6a3b047d14e6fe4b6"
       },
       "category": "Core"
     },

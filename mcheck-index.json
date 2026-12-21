@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.212.0",
-      "description": "Tracks inventory, scores gear, previews upgrades and includes the portal slot in equipment sets only with the portal wish. Pauses identification during combat and preserves your prompt setting during inventory operations.",
+      "version": "2.218.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Analyzes every imported priority in the background and scores new gear against them.",
       "help": "dinv start, dinv status, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "1bcabb67c8f00042b8c7e56e9c816e56ee720b296fcdcddbef2616c3e2b3e72a",
+      "sha256": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -236,7 +236,12 @@
         "2.209.0": "86bb95272839c16590a0f2ee438530da30437207f5a18353a9c2ce3120d2b0f9",
         "2.210.0": "2e4a1b215387159a78a7b1ead9ffc41c5550b195af1061906579af08f952e094",
         "2.211.0": "8a7d965b40b6f90923ece26f2708b40497a5c9347bd9bc84f8474a414679a602",
-        "2.212.0": "1bcabb67c8f00042b8c7e56e9c816e56ee720b296fcdcddbef2616c3e2b3e72a"
+        "2.212.0": "1bcabb67c8f00042b8c7e56e9c816e56ee720b296fcdcddbef2616c3e2b3e72a",
+        "2.213.0": "1c8fbdc95ac02fe5e2baebbc4a2b1b0737770bb2b06608c85fe5f998ab517e53",
+        "2.214.0": "5bcc2a439d24943bde2f820f958847b1ec7f5ee359f0e8f24b1eefffbdd517af",
+        "2.215.0": "4c6f1b60c985361e29a682a5ab66dbc7beea8899040f69ca24440c74ced7c6dd",
+        "2.217.0": "8ca3b13d4211b995e6382b26015787f9a1e8e4c051b472df75fee560a95588e1",
+        "2.218.0": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2"
       },
       "category": "Core"
     },
@@ -1318,11 +1323,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.177",
+      "version": "1.0.178",
       "description": "Aardwolf maps, routes, portals, bookmarks, route failure explanations and an optional maze solver with per-area learning and reset.",
       "help": "mapper help, mapper help maze, mapper portalmanager",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "163b5af37a81a04b73c3e9a0a83c17b37a0965eb95a5db36a809b78fb7fe2600",
+      "sha256": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1474,7 +1479,8 @@
         "1.0.174": "8e97e247e0d8de47691fac105618089498acbf0f5f2f5dd77e50e3fcff7b5838",
         "1.0.175": "cb33bcbed9a17ba0f6ee908bf08b758c6b3a123f76fbddc8b189ce78c3adb29e",
         "1.0.176": "0a0ed3149ce7ae6cc2b54cbe214e6ea5ad9526283becbe5ded5e155b40999c53",
-        "1.0.177": "163b5af37a81a04b73c3e9a0a83c17b37a0965eb95a5db36a809b78fb7fe2600"
+        "1.0.177": "163b5af37a81a04b73c3e9a0a83c17b37a0965eb95a5db36a809b78fb7fe2600",
+        "1.0.178": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8"
       },
       "category": "Core"
     },

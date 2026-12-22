@@ -1037,11 +1037,11 @@
       "id": "m_dulltracker",
       "package_name": "m_dulltracker",
       "filename": "m_dulltracker.mpackage",
-      "version": "1.8.0",
+      "version": "1.8.2",
       "description": "Tracks sessions, timers, XP, gold, areas, levels and combat, including Backstab hits and kills. Feeds SnD run stats.",
       "help": "dull help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_dulltracker.mpackage",
-      "sha256": "6c2d2ca4d470202769b3f1e887df226375e027cb0a84e015598e6e624fb487b5",
+      "sha256": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405",
       "known_hashes": {
         "1.3.4": "4f9dd8e9797aaad38947d778ce2bba9ef2a8904ae80f27599ea1f932bee94455",
         "1.3.5": "36b8e12cb591d0ff0ec174a7bab0b66d40aa8a9992c7fce37d4ba4c8f261499f",
@@ -1069,7 +1069,9 @@
         "1.7.1": "039995a4f493e75ebe29e894453fe0ddba357aa0f0e06061fe39f3a9cb46672b",
         "1.7.2": "d4393215e6015b24f09d7c3e60397294230c343f21c0e6dec12af19aeb465710",
         "1.7.3": "2b5dba1f7a90c61d6454fd685c791fb599abc075a6b359d5917bc9312aaab0a8",
-        "1.8.0": "6c2d2ca4d470202769b3f1e887df226375e027cb0a84e015598e6e624fb487b5"
+        "1.8.0": "6c2d2ca4d470202769b3f1e887df226375e027cb0a84e015598e6e624fb487b5",
+        "1.8.1": "a588c0d94a434cdb803c4d52429c3fd6c3651f40cc05cfde67b375645e41ea01",
+        "1.8.2": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_dulltracker.xml",
@@ -1176,11 +1178,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.4",
+      "version": "1.21.5",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af",
+      "sha256": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1266,7 +1268,8 @@
         "1.21.1": "5055e4f0c5c31a5dfca4504eb2c5cacf374ded963c8042b5facfc8c8d45bb21f",
         "1.21.2": "7b99425d35e6a063060dab97cd5a9f5aeb56acc50e5ca207910d8803daf7fbe5",
         "1.21.3": "2fbab36ef7dd84594fdba84754d85f548762b1caa257468daed39c717b6b6b91",
-        "1.21.4": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af"
+        "1.21.4": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af",
+        "1.21.5": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1323,11 +1326,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.179",
-      "description": "Aardwolf maps, routes, bookmarks and portals; adds known portals you carry by itself, with undo. Route failure explanations and an optional maze solver with per-area learning and reset.",
-      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals",
+      "version": "1.0.190",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset.",
+      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "bed96bbe0bfb9b3fabe47050c4be8c3f0bbc63712e0cc8e6a3b047d14e6fe4b6",
+      "sha256": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1481,7 +1484,18 @@
         "1.0.176": "0a0ed3149ce7ae6cc2b54cbe214e6ea5ad9526283becbe5ded5e155b40999c53",
         "1.0.177": "163b5af37a81a04b73c3e9a0a83c17b37a0965eb95a5db36a809b78fb7fe2600",
         "1.0.178": "1a754e561513cd472999f2af650d2b31913baa27931dc5d799fc4c771aa61fe8",
-        "1.0.179": "bed96bbe0bfb9b3fabe47050c4be8c3f0bbc63712e0cc8e6a3b047d14e6fe4b6"
+        "1.0.179": "bed96bbe0bfb9b3fabe47050c4be8c3f0bbc63712e0cc8e6a3b047d14e6fe4b6",
+        "1.0.180": "acd653468ceae20c7012470bc12578f7eac7d21e316ceb470c7e0707a20d3384",
+        "1.0.181": "613416b163514e6ad0ba5cd2adc8a6c2d5b7c53f60336a8c82013722af8ce219",
+        "1.0.182": "5bee7fbe1853fd4a82a4ec8676a5f512ab733bb3daa0755dfd846caa78a3120a",
+        "1.0.183": "a2f036121c1acf945f7b842b8c28a4f50a070dc129a6fb6cdc069f093e8a110a",
+        "1.0.184": "9dc34f61fc2e5e271a105b03aebdd6701814b5cd20fb2f2b7a74db43e6463b96",
+        "1.0.185": "b50ad604851c455afe72f76f639de1599ffe106b5808098895be2955e884de8a",
+        "1.0.186": "4cb6787681b4c5779650c0f3fda728a0402a12eb601c191d8682dc86ddd43e20",
+        "1.0.187": "8ff482957a9930881d4e4b465a685b05de0c4b4de7502157a7d4709805aec634",
+        "1.0.188": "6b387c8b632c35a5b61fb5ab4b63c9e8a0e4aa41d3e3c0181c4805df30b9b152",
+        "1.0.189": "939939edf58c2dd846a09f561a250e23fa47c77accf6f79bcca85ae3ea1c5bb3",
+        "1.0.190": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0"
       },
       "category": "Core"
     },
@@ -1557,11 +1571,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.171",
+      "version": "7.1.172",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986",
+      "sha256": "428f8514143903e7ef25b0da17f705335719c4c3d215d27c3bf35af2216dfae6",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1687,7 +1701,8 @@
         "7.1.168": "818cd84530a8ff67369d37e2eb572030d117721ecdada6e72f3987fbd818ec6c",
         "7.1.169": "e54137e48b80e72fbc40099a1611b46821e1ba84db17423f1d341893f7c50fdb",
         "7.1.170": "eb2dd956cb69824f7c857f496a01a47fce1782506e5f3e3a3fc0e026d9c68221",
-        "7.1.171": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986"
+        "7.1.171": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986",
+        "7.1.172": "428f8514143903e7ef25b0da17f705335719c4c3d215d27c3bf35af2216dfae6"
       },
       "category": "Core",
       "requires": [

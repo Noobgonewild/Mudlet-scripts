@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.218.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them.",
-      "help": "dinv start, dinv status, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
+      "version": "2.227.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first.",
+      "help": "dinv start, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2",
+      "sha256": "08a58c307fedc6fde6b9fa9e729533a7db72a24a498a1311a14d55f168d7018c",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -241,7 +241,13 @@
         "2.214.0": "5bcc2a439d24943bde2f820f958847b1ec7f5ee359f0e8f24b1eefffbdd517af",
         "2.215.0": "4c6f1b60c985361e29a682a5ab66dbc7beea8899040f69ca24440c74ced7c6dd",
         "2.217.0": "8ca3b13d4211b995e6382b26015787f9a1e8e4c051b472df75fee560a95588e1",
-        "2.218.0": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2"
+        "2.218.0": "3754ea2d12369728ff62c9e41a44bf437f7270ed5a8a1a9c6b45d8a7d176cbd2",
+        "2.222.0": "4637eb9d741aa6bee5ed92ecbf6e5a06adf830772adf773b97dd6d03309757cb",
+        "2.223.0": "5c2b569c76614ce76a1204fa2e1695f560f0e650e8cb389b6b7a69b37ba00cd6",
+        "2.224.0": "45ca50086c8b996163ad44a458c567b63246730f3e941834e337ddb5bbb96e52",
+        "2.225.0": "9eaf83b032d64803781f6fb2d7edbadacb10bfcbfdee6fb4dd44af52b0ebb825",
+        "2.226.0": "673c6e5588be4d4ecaff043cea0375a82794b49aac829330e3f7ff398d7a4dc1",
+        "2.227.0": "08a58c307fedc6fde6b9fa9e729533a7db72a24a498a1311a14d55f168d7018c"
       },
       "category": "Core"
     },
@@ -395,18 +401,20 @@
       "id": "g_bis",
       "package_name": "g_bis",
       "filename": "g_bis.mpackage",
-      "version": "1.1.2",
+      "version": "1.2.1",
       "description": "Finds farmable gear upgrades per slot and level from the Farmable EQ list, compared with DINV's set for that level.",
       "help": "bis help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_bis.mpackage",
-      "sha256": "f35733a24a47c268ef7313f5c3e50b1bce156940eea5d0f125ad7d2b085246ab",
+      "sha256": "2971b62af5af73618f749c8a5ddb26cbf50ccf257a0c1eca4e6f56c8d4b6ddbe",
       "known_hashes": {
         "1.0.0": "1885e83c197d611c30056b6a6e47d64a19f986b2655d707b39d1995f1e09d824",
         "1.0.1": "5e19d7dde978422af77834fe52e006f8562764acdb8354133c9afd3284884234",
         "1.0.2": "96a18149bd495c33a0e66b2ed4f01a2ef3382eee7d813be75ca4474208ae8613",
         "1.1.0": "499e2dffd20c9edf92eb6795f6349b9f45ab44c29d41bda83daf0cd1de0b2e78",
         "1.1.1": "cc9a79392e48ac2d3e645069c6e14d3d99031f0224304a9b5b1a706690a6ccb3",
-        "1.1.2": "f35733a24a47c268ef7313f5c3e50b1bce156940eea5d0f125ad7d2b085246ab"
+        "1.1.2": "f35733a24a47c268ef7313f5c3e50b1bce156940eea5d0f125ad7d2b085246ab",
+        "1.2.0": "795436348b2eedf915966130cb9f5489126509d3e92e3814bce246f947793baa",
+        "1.2.1": "2971b62af5af73618f749c8a5ddb26cbf50ccf257a0c1eca4e6f56c8d4b6ddbe"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_bis.xml",
@@ -1178,11 +1186,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.5",
+      "version": "1.21.6",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d",
+      "sha256": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1269,7 +1277,8 @@
         "1.21.2": "7b99425d35e6a063060dab97cd5a9f5aeb56acc50e5ca207910d8803daf7fbe5",
         "1.21.3": "2fbab36ef7dd84594fdba84754d85f548762b1caa257468daed39c717b6b6b91",
         "1.21.4": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af",
-        "1.21.5": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d"
+        "1.21.5": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d",
+        "1.21.6": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1326,11 +1335,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.190",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset.",
+      "version": "1.0.191",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0",
+      "sha256": "17b8d34f967dbe7dcfb70d2c73b8acb0abf75798c9a62c00b5aed493a297236a",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1495,7 +1504,8 @@
         "1.0.187": "8ff482957a9930881d4e4b465a685b05de0c4b4de7502157a7d4709805aec634",
         "1.0.188": "6b387c8b632c35a5b61fb5ab4b63c9e8a0e4aa41d3e3c0181c4805df30b9b152",
         "1.0.189": "939939edf58c2dd846a09f561a250e23fa47c77accf6f79bcca85ae3ea1c5bb3",
-        "1.0.190": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0"
+        "1.0.190": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0",
+        "1.0.191": "17b8d34f967dbe7dcfb70d2c73b8acb0abf75798c9a62c00b5aed493a297236a"
       },
       "category": "Core"
     },

@@ -108,11 +108,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.227.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first.",
+      "version": "2.232.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
       "help": "dinv start, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "08a58c307fedc6fde6b9fa9e729533a7db72a24a498a1311a14d55f168d7018c",
+      "sha256": "41f7d4c070ec7da430990caa3bf05651e0703ad76ee3db697429daf02935d4ad",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -247,7 +247,12 @@
         "2.224.0": "45ca50086c8b996163ad44a458c567b63246730f3e941834e337ddb5bbb96e52",
         "2.225.0": "9eaf83b032d64803781f6fb2d7edbadacb10bfcbfdee6fb4dd44af52b0ebb825",
         "2.226.0": "673c6e5588be4d4ecaff043cea0375a82794b49aac829330e3f7ff398d7a4dc1",
-        "2.227.0": "08a58c307fedc6fde6b9fa9e729533a7db72a24a498a1311a14d55f168d7018c"
+        "2.227.0": "08a58c307fedc6fde6b9fa9e729533a7db72a24a498a1311a14d55f168d7018c",
+        "2.228.0": "a0c28b79aec8b5ae32a145fb7e15e6d7c2c28947845eadbbee416fc5327d2936",
+        "2.229.0": "6d24214b0d88465366b74bb4de05070b60cdf7835531e3fc7be2ea22b134db0d",
+        "2.230.0": "83041f43f67033fc73c75474b125317fa21014a2931aa2ff922ef64761023f83",
+        "2.231.0": "b236ded1f1ab8b2ebf419e1eebc01c3f4d7e3c8d9d3a5ae31d0596fbfca9716a",
+        "2.232.0": "41f7d4c070ec7da430990caa3bf05651e0703ad76ee3db697429daf02935d4ad"
       },
       "category": "Core"
     },
@@ -1759,6 +1764,23 @@
       "artifact_type": "mpackage",
       "source_xml": "g_perfmon.xml",
       "category": "Utility"
+    },
+    {
+      "id": "g_help",
+      "package_name": "g_help",
+      "filename": "g_help.mpackage",
+      "version": "1.0.1",
+      "description": "Help window for the scripts you have installed: guides, every command, and one search.",
+      "help": "ghelp",
+      "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_help.mpackage",
+      "sha256": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af",
+      "known_hashes": {
+        "1.0.0": "b9d95833aff71f7e595d77cdbfb6f1eda64f558afe1777422af6a52dbc44a9f5",
+        "1.0.1": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af"
+      },
+      "artifact_type": "mpackage",
+      "source_xml": "g_help.xml",
+      "category": "Interface"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "repository_id": "aardwolf-apk-mobile",
   "engine_api": 1,
   "public_key": "1ee213308a4efc697ab4e8d8aca7fc55af356635520e30dc19c9a2ec7d3f016c",
-  "signature": "969127f22ffe782b142781b85f22e8345ff4ccbf32dca4e395084bd75259a1212f3ea7291b04a6c8aa10f392068aa8a7d10cc622f21f4a2f45da49e13bbb4607",
+  "signature": "5ffa8d43b5933fa8a72ba3dcaf0c8cd365a3880896369e8e97b33dd5b3583640ccbbe7447b68717c875468f3757a764de521fecc5c62643481b3a451683c850a",
   "addons": [
     {
       "id": "aard_sounds",
@@ -33,12 +33,12 @@
       "id": "dinv",
       "package_name": "DINV",
       "filename": "DINV.mpackage",
-      "version": "2.227.0.5",
+      "version": "2.232.0.5",
       "min_engine": 1,
-      "sha256": "70f2797b8bbacb48f5a42946f56120f65806735ae06629d40b6906c8626ff4dd",
-      "size": 493210,
+      "sha256": "c83cf8da3a76ad13f45a97c431b3cc3bca5c4c400d81f5057b504d88416f2fc7",
+      "size": 500945,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/DINV.mpackage",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first.",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
       "help": "dinv start, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long"
     },
     {

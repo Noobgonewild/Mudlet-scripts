@@ -3,7 +3,7 @@
   "repository_id": "aardwolf-apk-mobile",
   "engine_api": 1,
   "public_key": "1ee213308a4efc697ab4e8d8aca7fc55af356635520e30dc19c9a2ec7d3f016c",
-  "signature": "6e4e1b6ae19ce4589587388c3618d89a2f7b67028bcb367794466461bcc09c0227c0ad25aee9d57b45e55936a466c3b88077f585fec694cc1e09ac7cb7677a00",
+  "signature": "a078c8c96b71313e049fdf1653d8b2cb62bd564cf51dc70f16d35983c589d8361595ccf2d5564921953ed66fe4cb93ecb5d94be6362c21874a73bd5081ae5f02",
   "addons": [
     {
       "id": "aard_sounds",
@@ -57,10 +57,10 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.0.6.2",
+      "version": "1.0.7.3",
       "min_engine": 1,
-      "sha256": "ed90d66e0ac484360fb3d8e19f10a17e9da0361a1b1e00d4ad0276753e6ccf7c",
-      "size": 1009847,
+      "sha256": "b843239d9340d78bd83aac998c67df754deb102fd813d20c7e80f5edbae18931",
+      "size": 1010339,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/g_atlas.mpackage",
       "description": "Gaardian area maps with your position, on the Shelf tab.",
       "help": "atlas help"

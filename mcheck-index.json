@@ -1340,11 +1340,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.191",
+      "version": "1.0.192",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "17b8d34f967dbe7dcfb70d2c73b8acb0abf75798c9a62c00b5aed493a297236a",
+      "sha256": "85b10d2f23747676c136c1f53d7451f91c7b7510c25de66d8ec32e3a2f64a5e1",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1510,7 +1510,8 @@
         "1.0.188": "6b387c8b632c35a5b61fb5ab4b63c9e8a0e4aa41d3e3c0181c4805df30b9b152",
         "1.0.189": "939939edf58c2dd846a09f561a250e23fa47c77accf6f79bcca85ae3ea1c5bb3",
         "1.0.190": "186a4ba8b1f519aef29db8177c8590e3f9cfeda7dd2516cef7248c3852b7b6e0",
-        "1.0.191": "17b8d34f967dbe7dcfb70d2c73b8acb0abf75798c9a62c00b5aed493a297236a"
+        "1.0.191": "17b8d34f967dbe7dcfb70d2c73b8acb0abf75798c9a62c00b5aed493a297236a",
+        "1.0.192": "85b10d2f23747676c136c1f53d7451f91c7b7510c25de66d8ec32e3a2f64a5e1"
       },
       "category": "Core"
     },
@@ -1546,15 +1547,16 @@
       "id": "msleep",
       "package_name": "msleep",
       "filename": "msleep.mpackage",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Sleeps shortly before a tick when vitals are low, then wakes; optional camp, fire, and PK-room behavior.",
       "help": "ts help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/msleep.mpackage",
-      "sha256": "9897f2181af8037cb192d26c9f01805b7926e7e3b3b1b46531577b634893081f",
+      "sha256": "4b2c4c9293c0766d64121cd51d6e09b8b00ac290d750e93a8f96178b339c8652",
       "known_hashes": {
         "1.0.1": "5a75b7952c333fda278952836273c5496d008009febd6d7f4e4ce7bfe8029d8c",
         "1.0.2": "50053c1418afbeb9d08de2259b26dfe061b5f04327c2dfb3bb47d492590882d3",
-        "1.0.3": "9897f2181af8037cb192d26c9f01805b7926e7e3b3b1b46531577b634893081f"
+        "1.0.3": "9897f2181af8037cb192d26c9f01805b7926e7e3b3b1b46531577b634893081f",
+        "1.0.4": "4b2c4c9293c0766d64121cd51d6e09b8b00ac290d750e93a8f96178b339c8652"
       },
       "artifact_type": "mpackage",
       "source_xml": "msleep.xml",

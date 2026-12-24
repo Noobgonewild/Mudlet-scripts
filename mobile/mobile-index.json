@@ -3,7 +3,7 @@
   "repository_id": "aardwolf-apk-mobile",
   "engine_api": 1,
   "public_key": "1ee213308a4efc697ab4e8d8aca7fc55af356635520e30dc19c9a2ec7d3f016c",
-  "signature": "1a1980f8e35e49cd2bb92dfb2ffd66aa5d1ab133f4a91e4776412e1796abc0b04580e994b9cacbb51d2842ba1764504cb9fb723499203b2ea773ff81b744d40b",
+  "signature": "6e4e1b6ae19ce4589587388c3618d89a2f7b67028bcb367794466461bcc09c0227c0ad25aee9d57b45e55936a466c3b88077f585fec694cc1e09ac7cb7677a00",
   "addons": [
     {
       "id": "aard_sounds",
@@ -213,10 +213,10 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.42.2",
+      "version": "1.0.43.2",
       "min_engine": 1,
-      "sha256": "9c0df8a991d916cd3bc531552793b8d6b5c04e3246e7163c2e7055db88e2a5db",
-      "size": 55433,
+      "sha256": "12533c61b433ef7e050bcbfb87cdae9887e530285ffdbabc5ab2d72e2548f766",
+      "size": 55447,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/g_spellup.mpackage",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help"
@@ -321,13 +321,13 @@
       "id": "mmapper",
       "package_name": "mmapper",
       "filename": "mmapper.mpackage",
-      "version": "1.0.192.7",
+      "version": "1.0.196.7",
       "min_engine": 1,
-      "sha256": "d5245c9ca41bb4acf164b386a85bac15d656f3eaac9a996def5422ee806b0c93",
-      "size": 346768,
+      "sha256": "6653875fceda6ee01a8cb0f481fa9fcf3e877456231c7968b11282b6f49a6f67",
+      "size": 346179,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/mmapper.mpackage",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
-      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper autostop"
+      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop"
     },
     {
       "id": "mobsearch",
@@ -357,10 +357,10 @@
       "id": "search_and_destroy",
       "package_name": "SearchAndDestroy",
       "filename": "SearchAndDestroy.mpackage",
-      "version": "7.1.172.9",
+      "version": "7.1.174.9",
       "min_engine": 1,
-      "sha256": "676fcb708b036fa84ea0f657743ddb875d1e5b25407c001d945526f697fbcea5",
-      "size": 662051,
+      "sha256": "85bc5d08118b0290b75cd22911cf63848879590bf185b57a179b5f1582c0c3df",
+      "size": 661018,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/SearchAndDestroy.mpackage",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record"

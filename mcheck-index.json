@@ -109,11 +109,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.234.0",
+      "version": "2.235.0",
       "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
       "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c",
+      "sha256": "8962100be4186731beec1f3812df8af53f09533f9ac377aee1f1a44c9786ba3e",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -255,7 +255,8 @@
         "2.231.0": "b236ded1f1ab8b2ebf419e1eebc01c3f4d7e3c8d9d3a5ae31d0596fbfca9716a",
         "2.232.0": "41f7d4c070ec7da430990caa3bf05651e0703ad76ee3db697429daf02935d4ad",
         "2.233.0": "ccd85cf9c68d8ad24eb2a3c444437eed3a75360aca8b52854b94a7571651864c",
-        "2.234.0": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c"
+        "2.234.0": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c",
+        "2.235.0": "8962100be4186731beec1f3812df8af53f09533f9ac377aee1f1a44c9786ba3e"
       },
       "category": "Core"
     },
@@ -458,11 +459,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.27",
+      "version": "1.1.29",
       "description": "Tabbed channel history with bubbles, Stream cards, Lanes with pinned tells, and an Info tab.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "6eaeabf54ca60ea9488599f429efd54601aa54d7ff7482867c19cfaa4222309b",
+      "sha256": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -511,7 +512,8 @@
         "1.1.24": "92468e96fd6f21c1383b1efb26a2f34ca38d68d897cb6768afcfbf6e412dacf7",
         "1.1.25": "66056951c738b592aae06d758cfc2e661c211ca7a0e9006640f3b7a260a37dea",
         "1.1.26": "8e6a3fdb4252c2f47ad71702b08d4f75d3b4d0a4234743e67c853eae542c0b35",
-        "1.1.27": "6eaeabf54ca60ea9488599f429efd54601aa54d7ff7482867c19cfaa4222309b"
+        "1.1.27": "6eaeabf54ca60ea9488599f429efd54601aa54d7ff7482867c19cfaa4222309b",
+        "1.1.29": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -612,11 +614,11 @@
       "id": "g_group_monitor",
       "package_name": "g_group_monitor",
       "filename": "g_group_monitor.mpackage",
-      "version": "1.3.13",
+      "version": "1.4.0",
       "description": "Draggable GMCP group monitor with invites, filters, and health alerts.",
       "help": "gmon help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_group_monitor.mpackage",
-      "sha256": "9f6cb3c8479b7a5f51df9218ccf5fbee36f70efad3656a956fb73744e43d1b04",
+      "sha256": "204f44fa5e6a179c26a3313483bef0bef58fc32d39d7745abc383e9d31720cd1",
       "known_hashes": {
         "1.3.1": "7590d4ae9646cd9baa4dda955d12b8da4565153434e3a695be422fdacb0ebe8d",
         "1.3.2": "60d25d3eecd504ef064aabab7e1407adfb56e7439ba14ef90fadda9b8f407f1e",
@@ -628,7 +630,8 @@
         "1.3.9": "e1aeff4ccb3c9043dc3ef4a74427bd8fee7278d193576ab216ce6cf4c406c6b8",
         "1.3.10": "e4334a226a14154769cf1b661af371639f9826d0127d74b534a8eec079849c19",
         "1.3.12": "e50aa4d87a47bc4421ae30ad07f2221b4af2141c74847856133a8b48b3602d26",
-        "1.3.13": "9f6cb3c8479b7a5f51df9218ccf5fbee36f70efad3656a956fb73744e43d1b04"
+        "1.3.13": "9f6cb3c8479b7a5f51df9218ccf5fbee36f70efad3656a956fb73744e43d1b04",
+        "1.4.0": "204f44fa5e6a179c26a3313483bef0bef58fc32d39d7745abc383e9d31720cd1"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_group_monitor.xml",
@@ -638,11 +641,11 @@
       "id": "g_itrain",
       "package_name": "g_itrain",
       "filename": "g_itrain.mpackage",
-      "version": "1.2.8",
+      "version": "1.3.0",
       "description": "Progression Planner forecasts instinct gains and plans single mastery or potential purchases using deposited credit.",
       "help": "itrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_itrain.mpackage",
-      "sha256": "3562fb58b5b46b2ade4b3a1582a9a3d43b4008e3c858c039fe4fe4961208e51d",
+      "sha256": "94c9a97def19f5202a89e4f6ffc8dccfe736bf829fa1bcf9b271c9fc22dea251",
       "known_hashes": {
         "1.0.0": "76b65d379bfd6f0cf93df9bd1489a5dfa4f1fd9cb632f119f40635229998e21a",
         "1.0.1": "8198bb52f68827c45cecefbf56a4dffa7b4e90aef5abec15c5bae5c8ae67fe57",
@@ -661,7 +664,8 @@
         "1.2.5": "40650a8d3ef13875943dfd3808b94de2035d417aec1c214edb8f3544e7c8b59e",
         "1.2.6": "c052f9f1b1aa6a89a0d971c37d102777eeb7b2cbcfe1c92d7f885fcbcf84fb70",
         "1.2.7": "a138f960d2f74d89d039c0b8d15e9d03c392c9f572ee091cf7e6f69b752f00a0",
-        "1.2.8": "3562fb58b5b46b2ade4b3a1582a9a3d43b4008e3c858c039fe4fe4961208e51d"
+        "1.2.8": "3562fb58b5b46b2ade4b3a1582a9a3d43b4008e3c858c039fe4fe4961208e51d",
+        "1.3.0": "94c9a97def19f5202a89e4f6ffc8dccfe736bf829fa1bcf9b271c9fc22dea251"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_itrain.xml",
@@ -1054,11 +1058,11 @@
       "id": "m_dulltracker",
       "package_name": "m_dulltracker",
       "filename": "m_dulltracker.mpackage",
-      "version": "1.8.2",
+      "version": "1.9.0",
       "description": "Tracks sessions, timers, XP, gold, areas, levels and combat, including Backstab hits and kills. Feeds SnD run stats.",
       "help": "dull help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_dulltracker.mpackage",
-      "sha256": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405",
+      "sha256": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7",
       "known_hashes": {
         "1.3.4": "4f9dd8e9797aaad38947d778ce2bba9ef2a8904ae80f27599ea1f932bee94455",
         "1.3.5": "36b8e12cb591d0ff0ec174a7bab0b66d40aa8a9992c7fce37d4ba4c8f261499f",
@@ -1088,7 +1092,8 @@
         "1.7.3": "2b5dba1f7a90c61d6454fd685c791fb599abc075a6b359d5917bc9312aaab0a8",
         "1.8.0": "6c2d2ca4d470202769b3f1e887df226375e027cb0a84e015598e6e624fb487b5",
         "1.8.1": "a588c0d94a434cdb803c4d52429c3fd6c3651f40cc05cfde67b375645e41ea01",
-        "1.8.2": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405"
+        "1.8.2": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405",
+        "1.9.0": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_dulltracker.xml",
@@ -1198,11 +1203,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.6",
+      "version": "1.21.7",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2",
+      "sha256": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1290,7 +1295,8 @@
         "1.21.3": "2fbab36ef7dd84594fdba84754d85f548762b1caa257468daed39c717b6b6b91",
         "1.21.4": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af",
         "1.21.5": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d",
-        "1.21.6": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2"
+        "1.21.6": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2",
+        "1.21.7": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1746,17 +1752,18 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.0.7",
+      "version": "1.0.9",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "0d21d4cd03661714b4dcf7eb253f1f228b2c01c38596aac6aed387614f9be5e2",
+      "sha256": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
         "1.0.5": "f33138cf563a3884178b0616ce1823a686b3d4f1fa70c051f29c277e17616847",
         "1.0.6": "699c99c187161f01c3c256bd5df7257bf21d6f524226b2291bd4f6b07d2c4a28",
-        "1.0.7": "0d21d4cd03661714b4dcf7eb253f1f228b2c01c38596aac6aed387614f9be5e2"
+        "1.0.7": "0d21d4cd03661714b4dcf7eb253f1f228b2c01c38596aac6aed387614f9be5e2",
+        "1.0.9": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",

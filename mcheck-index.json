@@ -109,11 +109,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.233.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
+      "version": "2.234.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
       "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "ccd85cf9c68d8ad24eb2a3c444437eed3a75360aca8b52854b94a7571651864c",
+      "sha256": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -254,7 +254,8 @@
         "2.230.0": "83041f43f67033fc73c75474b125317fa21014a2931aa2ff922ef64761023f83",
         "2.231.0": "b236ded1f1ab8b2ebf419e1eebc01c3f4d7e3c8d9d3a5ae31d0596fbfca9716a",
         "2.232.0": "41f7d4c070ec7da430990caa3bf05651e0703ad76ee3db697429daf02935d4ad",
-        "2.233.0": "ccd85cf9c68d8ad24eb2a3c444437eed3a75360aca8b52854b94a7571651864c"
+        "2.233.0": "ccd85cf9c68d8ad24eb2a3c444437eed3a75360aca8b52854b94a7571651864c",
+        "2.234.0": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c"
       },
       "category": "Core"
     },
@@ -1346,11 +1347,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.196",
+      "version": "1.0.197",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "bdb042d135c6308e7f12fd1a5c9f7638f470ff9ed8f3bf2e8eafe254562e68ac",
+      "sha256": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1521,7 +1522,8 @@
         "1.0.193": "6f64369e47aa82f1b27f24a40dcd2aa24b6b9466800e4811e0dfcc49ab29dbab",
         "1.0.194": "4491079ca81ee30117a1871cfaa2ad262326ca5bcff03a533186dd224ffbad8a",
         "1.0.195": "1cfa9d7b4381e67e63fc3a1a05bb09b25f73ef67fecd09e21489b31a3c730e2b",
-        "1.0.196": "bdb042d135c6308e7f12fd1a5c9f7638f470ff9ed8f3bf2e8eafe254562e68ac"
+        "1.0.196": "bdb042d135c6308e7f12fd1a5c9f7638f470ff9ed8f3bf2e8eafe254562e68ac",
+        "1.0.197": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1"
       },
       "category": "Core"
     },
@@ -1598,11 +1600,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.174",
+      "version": "7.1.176",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "e4184a9367b5184af5cf30fdb2eda3d2a39e4296c7edce0c4fac6c748203c830",
+      "sha256": "434f0afe7d71d8c5d83831ce3b786542c39813f47217a1d586410fc01b848ae8",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1731,7 +1733,9 @@
         "7.1.171": "23ea7851027ac8a02557a1fa6800d6a71131a4e3bfaf139ca0aff5ed58a99986",
         "7.1.172": "428f8514143903e7ef25b0da17f705335719c4c3d215d27c3bf35af2216dfae6",
         "7.1.173": "d0e00da4f0127ef82c28a1bdaf465134d77eb23f9b2b606a4d184b4f55f88df7",
-        "7.1.174": "e4184a9367b5184af5cf30fdb2eda3d2a39e4296c7edce0c4fac6c748203c830"
+        "7.1.174": "e4184a9367b5184af5cf30fdb2eda3d2a39e4296c7edce0c4fac6c748203c830",
+        "7.1.175": "d49ef2806ed24c07cbb89c2fcf3144db941394c0f7d61ec9fb77331c363784b0",
+        "7.1.176": "434f0afe7d71d8c5d83831ce3b786542c39813f47217a1d586410fc01b848ae8"
       },
       "category": "Core",
       "requires": [

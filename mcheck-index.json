@@ -109,11 +109,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.235.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
-      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long",
+      "version": "2.236.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid.",
+      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "8962100be4186731beec1f3812df8af53f09533f9ac377aee1f1a44c9786ba3e",
+      "sha256": "0bb35861fc397e7489958ce852ecd225bfb4ae9e0bae655bd5a3cd5aa7ef1687",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -256,7 +256,8 @@
         "2.232.0": "41f7d4c070ec7da430990caa3bf05651e0703ad76ee3db697429daf02935d4ad",
         "2.233.0": "ccd85cf9c68d8ad24eb2a3c444437eed3a75360aca8b52854b94a7571651864c",
         "2.234.0": "5224c69944f44884b3812c42929478b5b3aaf9cf945a2273d3f7c3b4459eb05c",
-        "2.235.0": "8962100be4186731beec1f3812df8af53f09533f9ac377aee1f1a44c9786ba3e"
+        "2.235.0": "8962100be4186731beec1f3812df8af53f09533f9ac377aee1f1a44c9786ba3e",
+        "2.236.0": "0bb35861fc397e7489958ce852ecd225bfb4ae9e0bae655bd5a3cd5aa7ef1687"
       },
       "category": "Core"
     },
@@ -1353,11 +1354,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.197",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
+      "version": "1.0.198",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1",
+      "sha256": "5ccfd0cfcaea73ca5f4534f691207767de6989920cf6159f48251d371c2b5ef7",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1529,7 +1530,8 @@
         "1.0.194": "4491079ca81ee30117a1871cfaa2ad262326ca5bcff03a533186dd224ffbad8a",
         "1.0.195": "1cfa9d7b4381e67e63fc3a1a05bb09b25f73ef67fecd09e21489b31a3c730e2b",
         "1.0.196": "bdb042d135c6308e7f12fd1a5c9f7638f470ff9ed8f3bf2e8eafe254562e68ac",
-        "1.0.197": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1"
+        "1.0.197": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1",
+        "1.0.198": "5ccfd0cfcaea73ca5f4534f691207767de6989920cf6159f48251d371c2b5ef7"
       },
       "category": "Core"
     },
@@ -1752,18 +1754,20 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.0.9",
+      "version": "1.2.3",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8",
+      "sha256": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
         "1.0.5": "f33138cf563a3884178b0616ce1823a686b3d4f1fa70c051f29c277e17616847",
         "1.0.6": "699c99c187161f01c3c256bd5df7257bf21d6f524226b2291bd4f6b07d2c4a28",
         "1.0.7": "0d21d4cd03661714b4dcf7eb253f1f228b2c01c38596aac6aed387614f9be5e2",
-        "1.0.9": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8"
+        "1.0.9": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8",
+        "1.0.10": "1077888b70054a6664fb816b8f9d212c19ec3c18d308e8426949827edb702cd5",
+        "1.2.3": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",

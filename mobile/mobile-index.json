@@ -3,7 +3,7 @@
   "repository_id": "aardwolf-apk-mobile",
   "engine_api": 1,
   "public_key": "1ee213308a4efc697ab4e8d8aca7fc55af356635520e30dc19c9a2ec7d3f016c",
-  "signature": "f8a2bf4660dea8b996d534385a894ef168aec41f3388aff223c786e2697b35c815bd47ba7753f0f0b44c0418575a410fcdbd5f8268c0bcea35d7c64a52b98803",
+  "signature": "8266274e11d34349268c854dc5e5a022e063d67cb7fbf00876876795cef7dd6fc54443685eb4815de82cadd40e6e448ec32fcbc92a3a6afd9ea9c5468014ae04",
   "addons": [
     {
       "id": "aard_sounds",
@@ -33,13 +33,13 @@
       "id": "dinv",
       "package_name": "DINV",
       "filename": "DINV.mpackage",
-      "version": "2.235.0.5",
+      "version": "2.236.0.5",
       "min_engine": 1,
-      "sha256": "645c67accf1e327560eef3163c7af98e44dac86fd53999043e6594b79a33b2fa",
-      "size": 510123,
+      "sha256": "8acab09a1ea0a4a7ab137c17738845264af5d48f9af98f86255a1b6dd8828fe0",
+      "size": 511544,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/DINV.mpackage",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default).",
-      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long"
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid.",
+      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]"
     },
     {
       "id": "g_areapicker",
@@ -57,10 +57,10 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.0.9.3",
+      "version": "1.0.10.3",
       "min_engine": 1,
-      "sha256": "d4ddd8c2c2d55a4c436b8ac8794a2a5a46e565ae5c3025fbe5d57f01b98411c7",
-      "size": 1013580,
+      "sha256": "25d6a6bd042fc0f6ad8ccff430be39dcdc3eb27dc1ad70692dd19946ebf42ed7",
+      "size": 1013582,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/g_atlas.mpackage",
       "description": "Gaardian area maps with your position, on the Shelf tab.",
       "help": "atlas help"
@@ -263,8 +263,8 @@
       "filename": "m_dulltracker.mpackage",
       "version": "1.9.0.2",
       "min_engine": 1,
-      "sha256": "dae42c17769b7e77a9fdcd63360256938f0a3a5e2401cbe87c7439c21c3297e0",
-      "size": 74369,
+      "sha256": "2dc05ce630b41d25a887688264881030e8e3613a901b7aed5b00fe50d2459616",
+      "size": 74805,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/m_dulltracker.mpackage",
       "description": "Tracks sessions, timers, XP, gold, areas, levels and combat, including Backstab hits and kills. Feeds SnD run stats.",
       "help": "dull help"
@@ -321,12 +321,12 @@
       "id": "mmapper",
       "package_name": "mmapper",
       "filename": "mmapper.mpackage",
-      "version": "1.0.197.7",
+      "version": "1.0.198.7",
       "min_engine": 1,
-      "sha256": "56474894306890a32bbbeec6aa284600ac34a33ea36182decb3f82620340ef5a",
-      "size": 346683,
+      "sha256": "8e4043e186c3a1d4196b8586bb1e909e405b03263a914d4cf4db5b4c21ee6f50",
+      "size": 348559,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/mmapper.mpackage",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. Falling asleep cancels travel. Routes stay stopped after waking.",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop"
     },
     {

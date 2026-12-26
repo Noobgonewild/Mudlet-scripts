@@ -387,11 +387,11 @@
       "id": "g_autotrain",
       "package_name": "g_autotrain",
       "filename": "g_autotrain.mpackage",
-      "version": "6.9.6",
+      "version": "6.9.8",
       "description": "Weighted stat training (max 395), template caps from level 1, tier/wish checks, and a desktop template creator.",
       "help": "autotrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_autotrain.mpackage",
-      "sha256": "855fa42032f1db19a3e6d1240dbf8f37c0ced4b67ee5d8acbbd9a9147a58b51d",
+      "sha256": "e9952b2cf527fa3d609269c3eeafd4e2003ef2055d3858f52cdce294fc95c818",
       "known_hashes": {
         "6.8.1": "43bf032933f3133cb9cb655b02598ef8f258a587d79cd08c833ca39ddd4d482c",
         "6.8.2": "9295e7f84fd0e5f4c670f9c4db62ee98d72b1ab75d3f07d665008cd61f2b4783",
@@ -403,7 +403,9 @@
         "6.9.3": "4bc4a5a1b0ab7257f2d063be747175d190a8e0c29f7818c423b23754c536dac2",
         "6.9.4": "4a6fbd728eb5db3153f21b8b32a64f807df0dfad6e365d454c485ad7238576d6",
         "6.9.5": "1a530cefef483a33b632bb2dbec4e0e306cd92a1699f48318172cabfa00af797",
-        "6.9.6": "855fa42032f1db19a3e6d1240dbf8f37c0ced4b67ee5d8acbbd9a9147a58b51d"
+        "6.9.6": "855fa42032f1db19a3e6d1240dbf8f37c0ced4b67ee5d8acbbd9a9147a58b51d",
+        "6.9.7": "205ff2919c77d9b60ca4789138a98a504dcd9c3a192a46aa69c382ea67cf258c",
+        "6.9.8": "e9952b2cf527fa3d609269c3eeafd4e2003ef2055d3858f52cdce294fc95c818"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_autotrain.xml",
@@ -1062,11 +1064,11 @@
       "id": "m_dulltracker",
       "package_name": "m_dulltracker",
       "filename": "m_dulltracker.mpackage",
-      "version": "1.9.0",
+      "version": "1.9.2",
       "description": "Tracks sessions, timers, XP, gold, areas, levels and combat, including Backstab hits and kills. Feeds SnD run stats.",
       "help": "dull help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_dulltracker.mpackage",
-      "sha256": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7",
+      "sha256": "689bdfb38df0788cbb4785aaf822f42c1b5b4eb900166ba1e14fb2391c5d8abc",
       "known_hashes": {
         "1.3.4": "4f9dd8e9797aaad38947d778ce2bba9ef2a8904ae80f27599ea1f932bee94455",
         "1.3.5": "36b8e12cb591d0ff0ec174a7bab0b66d40aa8a9992c7fce37d4ba4c8f261499f",
@@ -1097,7 +1099,8 @@
         "1.8.0": "6c2d2ca4d470202769b3f1e887df226375e027cb0a84e015598e6e624fb487b5",
         "1.8.1": "a588c0d94a434cdb803c4d52429c3fd6c3651f40cc05cfde67b375645e41ea01",
         "1.8.2": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405",
-        "1.9.0": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7"
+        "1.9.0": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7",
+        "1.9.2": "689bdfb38df0788cbb4785aaf822f42c1b5b4eb900166ba1e14fb2391c5d8abc"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_dulltracker.xml",
@@ -1805,15 +1808,16 @@
       "id": "g_help",
       "package_name": "g_help",
       "filename": "g_help.mpackage",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Help window for the scripts you have installed: guides, every command, and one search.",
       "help": "ghelp",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_help.mpackage",
-      "sha256": "a99e4189a3cd4b707c59c572b6eec63744d9b4242f6e39ac73e85c5a436d0a03",
+      "sha256": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859",
       "known_hashes": {
         "1.0.0": "b9d95833aff71f7e595d77cdbfb6f1eda64f558afe1777422af6a52dbc44a9f5",
         "1.0.1": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af",
-        "1.0.2": "a99e4189a3cd4b707c59c572b6eec63744d9b4242f6e39ac73e85c5a436d0a03"
+        "1.0.2": "a99e4189a3cd4b707c59c572b6eec63744d9b4242f6e39ac73e85c5a436d0a03",
+        "1.0.3": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_help.xml",

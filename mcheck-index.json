@@ -464,11 +464,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "description": "Tabbed channel history with bubbles, Stream cards, Lanes with pinned tells, and an Info tab.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55",
+      "sha256": "918918d0f558d764841b4de4da9298fe48fcc49f495810ea1ef198b29af05458",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -518,7 +518,8 @@
         "1.1.25": "66056951c738b592aae06d758cfc2e661c211ca7a0e9006640f3b7a260a37dea",
         "1.1.26": "8e6a3fdb4252c2f47ad71702b08d4f75d3b4d0a4234743e67c853eae542c0b35",
         "1.1.27": "6eaeabf54ca60ea9488599f429efd54601aa54d7ff7482867c19cfaa4222309b",
-        "1.1.29": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55"
+        "1.1.29": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55",
+        "1.1.30": "918918d0f558d764841b4de4da9298fe48fcc49f495810ea1ef198b29af05458"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -723,11 +724,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.6.5",
+      "version": "1.6.7",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "a06ad22316311eab4a0c1ccd6f732d172312acfb7505d79f705d6b6ae4621ead",
+      "sha256": "eaf1cd781d21f58fc59193a057c6c5572c05cde8be697a85eb719ee4c8464fff",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -781,7 +782,9 @@
         "1.6.2": "733a3d14ac95e2f218a76dcb1435d604ab35370452e91dc7e7dbf4161211da38",
         "1.6.3": "9842adf069fc537e3bd9ca991ac60498f352c0730e2386918e37c48fb153b27b",
         "1.6.4": "1ba79f182410ce7d415222809cf7490c7b4325bd725e50749c14219f80e1fcf9",
-        "1.6.5": "a06ad22316311eab4a0c1ccd6f732d172312acfb7505d79f705d6b6ae4621ead"
+        "1.6.5": "a06ad22316311eab4a0c1ccd6f732d172312acfb7505d79f705d6b6ae4621ead",
+        "1.6.6": "4e2432dd29fbaabeeddca6acb8db8f0d3ae1e026296dc5044710e9ef39a97e13",
+        "1.6.7": "eaf1cd781d21f58fc59193a057c6c5572c05cde8be697a85eb719ee4c8464fff"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",
@@ -1616,11 +1619,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.177",
+      "version": "7.1.179",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "fbad9f512deb7ffe63f5b231f431e36e472d273df9287e0845478d1c8a726b50",
+      "sha256": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1752,7 +1755,9 @@
         "7.1.174": "e4184a9367b5184af5cf30fdb2eda3d2a39e4296c7edce0c4fac6c748203c830",
         "7.1.175": "d49ef2806ed24c07cbb89c2fcf3144db941394c0f7d61ec9fb77331c363784b0",
         "7.1.176": "434f0afe7d71d8c5d83831ce3b786542c39813f47217a1d586410fc01b848ae8",
-        "7.1.177": "fbad9f512deb7ffe63f5b231f431e36e472d273df9287e0845478d1c8a726b50"
+        "7.1.177": "fbad9f512deb7ffe63f5b231f431e36e472d273df9287e0845478d1c8a726b50",
+        "7.1.178": "c14b03a47abc2a78c3c68e911b061432e0ec4baf87141fbc42376df5b215adac",
+        "7.1.179": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b"
       },
       "category": "Core",
       "requires": [
@@ -1763,11 +1768,11 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b",
+      "sha256": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
@@ -1776,7 +1781,8 @@
         "1.0.7": "0d21d4cd03661714b4dcf7eb253f1f228b2c01c38596aac6aed387614f9be5e2",
         "1.0.9": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8",
         "1.0.10": "1077888b70054a6664fb816b8f9d212c19ec3c18d308e8426949827edb702cd5",
-        "1.2.3": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b"
+        "1.2.3": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b",
+        "1.3.0": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",
@@ -1808,16 +1814,17 @@
       "id": "g_help",
       "package_name": "g_help",
       "filename": "g_help.mpackage",
-      "version": "1.0.3",
-      "description": "Help window for the scripts you have installed: guides, every command, and one search.",
+      "version": "1.1.0",
+      "description": "Help window for the scripts you have installed: guides, every command, one search, and a tip a day.",
       "help": "ghelp",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_help.mpackage",
-      "sha256": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859",
+      "sha256": "a08068051255ac97e57b3d56d84e437b761ddfe7d348768a6e7f8dd8f8069377",
       "known_hashes": {
         "1.0.0": "b9d95833aff71f7e595d77cdbfb6f1eda64f558afe1777422af6a52dbc44a9f5",
         "1.0.1": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af",
         "1.0.2": "a99e4189a3cd4b707c59c572b6eec63744d9b4242f6e39ac73e85c5a436d0a03",
-        "1.0.3": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859"
+        "1.0.3": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859",
+        "1.1.0": "a08068051255ac97e57b3d56d84e437b761ddfe7d348768a6e7f8dd8f8069377"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_help.xml",

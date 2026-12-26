@@ -3,7 +3,7 @@
   "repository_id": "aardwolf-apk-mobile",
   "engine_api": 1,
   "public_key": "1ee213308a4efc697ab4e8d8aca7fc55af356635520e30dc19c9a2ec7d3f016c",
-  "signature": "f3471e39159d7cdcf186c70b8f81e0fa4131c8cd6fac1102b896764ae14586f20a4408467a60444436dc383bf5e1b4f1687d4cc58372163acd7d3b9569b60c02",
+  "signature": "ef3477d7e94e9af1fcdd7b07c813ed5be7e0435d6477ab0b9c4ef9aa482f2c693fc57c323102979eb1b73b8e2bb7e7c2c84dd86eb88dc9f9f7f73e33a077320c",
   "addons": [
     {
       "id": "aard_sounds",
@@ -57,10 +57,10 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.2.3.4",
+      "version": "1.2.3.5",
       "min_engine": 1,
-      "sha256": "04e06ec55fa88f707f9e6e003594f956a301112dc7954f25bdbc2dc5e577ea73",
-      "size": 1024994,
+      "sha256": "85a2a4c27976e5ee278628556a727682ec08e80e2c9daabf3a4744730fc8e37c",
+      "size": 1025298,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/g_atlas.mpackage",
       "description": "Gaardian area maps with your position, on the Shelf tab.",
       "help": "atlas help"
@@ -321,10 +321,10 @@
       "id": "mmapper",
       "package_name": "mmapper",
       "filename": "mmapper.mpackage",
-      "version": "1.0.199.7",
+      "version": "1.0.200.7",
       "min_engine": 1,
-      "sha256": "d7521ecb178bb4965429e237d49946c112dd861c00b95b23e594c3967be19727",
-      "size": 348898,
+      "sha256": "8bc7ef8a7baa36f3552262ae6f92f8fbb439b548b7fc110a047eb11938f4433c",
+      "size": 349163,
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobile/mmapper.mpackage",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop"

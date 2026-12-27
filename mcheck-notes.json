@@ -3,6 +3,7 @@
   "repository_id": "noobgonewild-mudlet-scripts",
   "addons": {
     "aard_sounds": [
+      {"version": "1.0.11", "date": "2026-12-27", "notes": [["new", "Added 12 spoken alerts in sounds/voices (double XP, global quest, professor, quest ready). They are not used until you pick one."], ["new", "Added Walnut.wav, an extra chat sound. Use Open next to a sound in msounds config to pick any of the new files."], ["change", "Bundled MP3 files and subfolders are now copied to your sounds folder too. Your own files are never overwritten."]]},
       {"version": "1.0.10", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.9", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.0.8", "date": "2026-12-03", "notes": [["files", "Restored the previous desktop download. The plugin code is unchanged."]]},
@@ -35,6 +36,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Set bypasses automatically as you level."]]}
     ],
     "dinv": [
+      {"version": "2.241.0", "date": "2026-12-27", "notes": [["fix", "Put your weapon back after the king of the dark elves makes you lose your grip on it, as after other disarms."]]},
       {"version": "2.240.0", "date": "2026-12-27", "notes": [["change", "Refresh weapon effects on a timer and clear pending timers on shutdown."]]},
       {"version": "2.239.0", "date": "2026-12-27", "notes": [["help", "Updated the help heading and port credit."]]},
       {"version": "2.238.0", "date": "2026-12-26", "notes": [["change", "Color temporary weapon bonuses separately from permanent stats."]]},
@@ -667,6 +669,7 @@
       {"version": "1.0.9", "date": "2026-11-30", "notes": [["change", "Combine repeated game messages into summaries."]]}
     ],
     "mcheck": [
+      {"version": "0.9.0", "date": "2026-12-27", "notes": [["new", "MCheck can update itself: click update in the Updates tab or type mcheck update mcheck."], ["new", "If a new MCheck does not load, the old one is put back. An update cut short by closing Mudlet is finished the next time you open the profile."], ["change", "mcheck update all also updates MCheck, after the add-ons."], ["fix", "MCheck keeps its settings, read news and kept packages when it is uninstalled or updated. They are now in the mcheck_data folder."], ["change", "The update notice every 6 hours also tells you about a new MCheck."]]},
       {"version": "0.8.0", "date": "2026-12-27", "notes": [["new", "See what an update changes before you install it: the Updates tab shows its newest note, and notes (2) opens the rest."], ["new", "News tab with the update history of every add-on. A dot marks notes you have not read."], ["new", "After an update, the last page lists what changed in each add-on."], ["new", "Read the notes in the console with mcheck notes <addon> and mcheck news."], ["fix", "The step names no longer run under the tabs in a small window."]]},
       {"version": "0.7.12", "date": "2026-12-27", "notes": [["change", "Show progress through the download, file check and installation of each add-on. File checks are much faster, and mcheck update all prints one line per add-on."]]},
       {"version": "0.7.10", "date": "2026-12-27", "notes": [["change", "Cleared leftover scrolling space when a long setup list shrinks."]]},

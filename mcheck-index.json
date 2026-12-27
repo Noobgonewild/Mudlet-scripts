@@ -102,11 +102,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.239.0",
+      "version": "2.240.0",
       "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon.",
       "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "b000058e99495566638ff603527240014cbbe1b14ef762d1af8b1fd3fe879a82",
+      "sha256": "14aba51d38785408f9c14a97ee5720bfc34c5397f715f616e135815cd3f36a16",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -253,7 +253,8 @@
         "2.236.0": "0bb35861fc397e7489958ce852ecd225bfb4ae9e0bae655bd5a3cd5aa7ef1687",
         "2.237.0": "9f6e815bb974163991513b622515c6bedcb877200d9e7a154c7bbf5cb8fbf56d",
         "2.238.0": "a780690080ed4087958f009bd797196f7857919d50f2f5fef72385d1fe2791b8",
-        "2.239.0": "b000058e99495566638ff603527240014cbbe1b14ef762d1af8b1fd3fe879a82"
+        "2.239.0": "b000058e99495566638ff603527240014cbbe1b14ef762d1af8b1fd3fe879a82",
+        "2.240.0": "14aba51d38785408f9c14a97ee5720bfc34c5397f715f616e135815cd3f36a16"
       },
       "category": "Core"
     },

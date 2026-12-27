@@ -695,6 +695,7 @@
       {"version": "0.1.0", "date": "2026-09-11", "notes": [["new", "Added a checker for installed plugin versions."]]}
     ],
     "mmapper": [
+      {"version": "1.0.203", "date": "2026-12-27", "notes": [["fix", "The maze solver now leaves the Deadlights surface maze through its stone portal instead of searching for a way back to the entrance."], ["new", "Adds missing Deadlights portals to your map, so routes can continue after the maze. Portals you mapped or deleted yourself are left alone."]]},
       {"version": "1.0.202", "date": "2026-12-27", "notes": [["help", "Moved the author credit into the help heading."]]},
       {"version": "1.0.201", "date": "2026-12-27", "notes": [["help", "Added the mapper author credit to help."]]},
       {"version": "1.0.200", "date": "2026-12-26", "notes": [["change", "Check for closed doors missing from GMCP and wait for actual movement before advancing."]]},

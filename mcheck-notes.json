@@ -364,6 +364,8 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Put keys on the keyring and remove duplicate copies."]]}
     ],
     "g_layout": [
+      {"version": "1.6.13", "date": "2026-12-27", "notes": [["fix", "A plugin window you close with its X, such as Script help, stays closed after a layout update, a layout switch or a restart."]]},
+      {"version": "1.6.12", "date": "2026-12-27", "notes": [["fix", "Mudlet's Search box is easy to see again in Lumina, Vanguard and Meridian: it wears the look's colours and is about 300 pixels wide."], ["change", "The input line ends a little earlier in some looks to make room for the Search box. Small windows get a narrower box."]]},
       {"version": "1.6.11", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.6.10", "date": "2026-12-27", "notes": [["fix", "Fixed the gray background showing through scroll boxes."]]},
       {"version": "1.6.7", "date": "2026-12-27", "notes": [["change", "Updated command line spacing and text fade hooks."]]},
@@ -695,6 +697,7 @@
       {"version": "0.1.0", "date": "2026-09-11", "notes": [["new", "Added a checker for installed plugin versions."]]}
     ],
     "mmapper": [
+      {"version": "1.0.204", "date": "2026-12-27", "notes": [["new", "The maze solver now covers the Partroxis maze (rooms 5764-5803): it reads exits to find the next room and uses the gates. Off by default: mapper mazesolver."], ["new", "Adds the way into the Partroxis maze and its gates to your map once you have mapped the rooms. Exits you made or deleted yourself are left alone."], ["new", "When no route leads out of the Partroxis maze, the mapper explains how to leave it. It never buys the rock for you."], ["help", "mapper help maze now describes the Partroxis maze."]]},
       {"version": "1.0.203", "date": "2026-12-27", "notes": [["fix", "The maze solver now leaves the Deadlights surface maze through its stone portal instead of searching for a way back to the entrance."], ["new", "Adds missing Deadlights portals to your map, so routes can continue after the maze. Portals you mapped or deleted yourself are left alone."]]},
       {"version": "1.0.202", "date": "2026-12-27", "notes": [["help", "Moved the author credit into the help heading."]]},
       {"version": "1.0.201", "date": "2026-12-27", "notes": [["help", "Added the mapper author credit to help."]]},
@@ -844,6 +847,7 @@
       {"version": "1.2.2", "date": "2026-10-08", "notes": [["change", "Share colored game text through Mudbin."]]}
     ],
     "search_and_destroy": [
+      {"version": "7.1.182", "date": "2026-12-27", "notes": [["change", "Inside the Partroxis maze, ht uses quick where instead, because hunting there sends you back to the first room."], ["change", "Auto-hunt (ah) and automatic SmartHunt suggestions are turned off inside the Partroxis maze. Typing hunt yourself still works."]]},
       {"version": "7.1.181", "date": "2026-12-27", "notes": [["help", "Moved the author and original plugin credit into the help header."]]},
       {"version": "7.1.180", "date": "2026-12-27", "notes": [["help", "Added the original plugin credit to help."]]},
       {"version": "7.1.179", "date": "2026-12-27", "notes": [["change", "Ignore late ConWin results for a quest mob you've already killed."]]},

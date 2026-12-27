@@ -758,11 +758,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.6.11",
+      "version": "1.6.13",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "b69b3edf540af0de778e8f040553a24b65007a36308aa0ed4eb74d39ff2e6171",
+      "sha256": "2bf59ea3dceaa1b413fae16c363907f79bfb73421fbaab68835ed87d55b8ffb5",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -822,7 +822,9 @@
         "1.6.8": "385b7651e96acd8d1252f868ae85e498fc572f1ea0d0b240f525005f0184cae5",
         "1.6.9": "b9cf6fc39045873b8789ab1dcef6e9ecc45ffa116d90b662626dc0fc85391160",
         "1.6.10": "c9d9b62419b18fdf68f56caaa4335de5a2053d077a34fb4525331fa3fc574e15",
-        "1.6.11": "b69b3edf540af0de778e8f040553a24b65007a36308aa0ed4eb74d39ff2e6171"
+        "1.6.11": "b69b3edf540af0de778e8f040553a24b65007a36308aa0ed4eb74d39ff2e6171",
+        "1.6.12": "7caed5d0b13e1397fec758c8105e1600809c6e6be1a40c9a6c9bae2684bdd1cb",
+        "1.6.13": "2bf59ea3dceaa1b413fae16c363907f79bfb73421fbaab68835ed87d55b8ffb5"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",
@@ -1436,11 +1438,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.203",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
+      "version": "1.0.204",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "b63fd22ba9c170fa318b4547461dccf7f3154c27222b99b71fa13a32e5d743de",
+      "sha256": "38939046d70b2f72470046bd2da0436b29665034e892d64f3d02fdd6cc30dd4e",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1618,7 +1620,8 @@
         "1.0.200": "7911f2bbbb31c009a4c1a991b0b004240ed325c11a1d95bb8d9f67e0464ec860",
         "1.0.201": "5be38ca60c082169898e3bad8e993e51e1288df4cc104b7d3677e999f00ca329",
         "1.0.202": "f52242560ff5f91591a8642aaf06db5f6a4b2305ece8041b84bf70482a75a4b1",
-        "1.0.203": "b63fd22ba9c170fa318b4547461dccf7f3154c27222b99b71fa13a32e5d743de"
+        "1.0.203": "b63fd22ba9c170fa318b4547461dccf7f3154c27222b99b71fa13a32e5d743de",
+        "1.0.204": "38939046d70b2f72470046bd2da0436b29665034e892d64f3d02fdd6cc30dd4e"
       },
       "category": "Core"
     },
@@ -1701,11 +1704,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.181",
+      "version": "7.1.182",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "a0041c9c73cebaa3100c56dd7e1453646e9e62b7451b920aaa96013610352737",
+      "sha256": "f16002d180ffd9c43266e7b83b7a979090b76b4b85118ff9f99dfcb5396c1c70",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1841,7 +1844,8 @@
         "7.1.178": "c14b03a47abc2a78c3c68e911b061432e0ec4baf87141fbc42376df5b215adac",
         "7.1.179": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b",
         "7.1.180": "6147f40cbc3ffcadebced20c03cb4de9188ba4ff080dc96cb1197460abb6bb78",
-        "7.1.181": "a0041c9c73cebaa3100c56dd7e1453646e9e62b7451b920aaa96013610352737"
+        "7.1.181": "a0041c9c73cebaa3100c56dd7e1453646e9e62b7451b920aaa96013610352737",
+        "7.1.182": "f16002d180ffd9c43266e7b83b7a979090b76b4b85118ff9f99dfcb5396c1c70"
       },
       "category": "Core",
       "requires": [

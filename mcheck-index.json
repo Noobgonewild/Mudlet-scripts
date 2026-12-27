@@ -2,7 +2,7 @@
   "schema": 2,
   "repository_id": "noobgonewild-mudlet-scripts",
   "mcheck": {
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "bundles": [
     {
@@ -38,18 +38,6 @@
         "m_potionsearch",
         "mudbin"
       ]
-    },
-    {
-      "id": "full",
-      "name": "Full",
-      "description": "Every add-on in the repository except Hadar Spellup Caster.",
-      "extends": "startup",
-      "addons": [
-        "*"
-      ],
-      "exclude": [
-        "hadar_spellup_caster"
-      ]
     }
   ],
   "addons": [
@@ -57,11 +45,11 @@
       "id": "aard_sounds",
       "package_name": "aard_sounds",
       "filename": "aard_sounds.mpackage",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "Shared sounds for SnD, g_channels, m_dulltracker, m_aarchaeology and m_marketwatch, plus a window to switch each one.",
       "help": "msounds help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/aard_sounds.mpackage",
-      "sha256": "da1328918e2b4c42bb2e6a44c6e4eb28b8101ee3f5e6e4ba5dcf062d65b8e084",
+      "sha256": "1bda29f2cb0937fa4ce0f7978cc02d877770cd4ae41e3b235ffd4e8aaae30642",
       "known_hashes": {
         "1.0.0": "a83166d330f723cfd9de2241ed593dc6f7a62f9ea6fc16d7d5caeca090f61d20",
         "1.0.1": "df77ef3da841ee779019246f9d2d3bafcdb349005d498b94c4ecaa8f215103af",
@@ -70,7 +58,8 @@
         "1.0.4": "9b559f45e72b4e29c5ca313356efc9d9cb0267bcfc942fc577517e8d7500beae",
         "1.0.5": "09089f4d0a387c25aebc053821720606e2a026e88b03deaafec7355b6233d8b3",
         "1.0.6": "a49632fa1a81c1038fa5833f4435d9ce8a93c878e0b8708b4e01e9e24324c2ca",
-        "1.0.8": "da1328918e2b4c42bb2e6a44c6e4eb28b8101ee3f5e6e4ba5dcf062d65b8e084"
+        "1.0.8": "da1328918e2b4c42bb2e6a44c6e4eb28b8101ee3f5e6e4ba5dcf062d65b8e084",
+        "1.0.9": "1bda29f2cb0937fa4ce0f7978cc02d877770cd4ae41e3b235ffd4e8aaae30642"
       },
       "artifact_type": "mpackage",
       "source_xml": "aard_sounds.xml",
@@ -81,11 +70,11 @@
       "id": "bypass_mudlet",
       "package_name": "Bypass_Mudlet",
       "filename": "Bypass_Mudlet.mpackage",
-      "version": "1.3.16",
+      "version": "1.3.17",
       "description": "Bypasses areas per ten-level band; settings window to pick areas, with level reach, maze hints and wish detection.",
       "help": "bypass help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/Bypass_Mudlet.mpackage",
-      "sha256": "dd74e98b5980417cbb9d95fada521ee8487c095575f67fae5f738d408548a5a6",
+      "sha256": "f174c2fbd06d3d4c7b17680fe8ad1f95e3ae58d53f57e3ac39da6490325b1a9f",
       "known_hashes": {
         "1.1.3": "6d3283c21f22004e0d18636b1272ae1cd67cbf8eff7afd1b6f7f816ffc9c0829",
         "1.1.4": "398a8da9e3a9b8a7430012e7aa6465090e801b395e4924f0b963e89734845daf",
@@ -97,7 +86,8 @@
         "1.3.13": "a7171a2a1b482e9e8bcd96bc7d73a0b5baf761f4683d5d1a93f8b8ba7c1a51d5",
         "1.3.14": "2d1e04d115c98f4c9debf69d60a46ad996b8eb4a17aa8c3aaf7ef113644cbd87",
         "1.3.15": "7884897aa5a2a7d7ed50a8f9e3007140a54de29b1611bef198d2d9d78477cd59",
-        "1.3.16": "dd74e98b5980417cbb9d95fada521ee8487c095575f67fae5f738d408548a5a6"
+        "1.3.16": "dd74e98b5980417cbb9d95fada521ee8487c095575f67fae5f738d408548a5a6",
+        "1.3.17": "f174c2fbd06d3d4c7b17680fe8ad1f95e3ae58d53f57e3ac39da6490325b1a9f"
       },
       "artifact_type": "mpackage",
       "source_xml": "Bypass_Mudlet.xml",
@@ -267,14 +257,15 @@
       "id": "e_genie",
       "package_name": "e_genie",
       "filename": "e_genie.mpackage",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "A Genie's Last Wish private maze board, Golden Sand reminders, aura counts, wave warnings and recovery guide.",
       "help": "genie help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_genie.mpackage",
-      "sha256": "8d02557f65fea5657f67840bec15c144dea6a6e9c611f5583c88a1735f53b369",
+      "sha256": "fb30130e29cf77df6f71d992e73c3bd970a05f96b07b7742f30008d724ff2f01",
       "known_hashes": {
         "1.0.0": "611d1addf9ca91429d159743668d394d70552746cb4892a05ae062499aa39931",
-        "1.0.1": "8d02557f65fea5657f67840bec15c144dea6a6e9c611f5583c88a1735f53b369"
+        "1.0.1": "8d02557f65fea5657f67840bec15c144dea6a6e9c611f5583c88a1735f53b369",
+        "1.0.2": "fb30130e29cf77df6f71d992e73c3bd970a05f96b07b7742f30008d724ff2f01"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_genie.xml",
@@ -284,14 +275,15 @@
       "id": "e_icefall",
       "package_name": "e_icefall",
       "filename": "e_icefall.mpackage",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Icefall private rat maze and fragment boards with guarded steps, wing reminders and Talon wave cues.",
       "help": "icefall help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_icefall.mpackage",
-      "sha256": "cabe71a50358cbf083df4f3fe22ea4cd5ae0dbe3515775090bc31a51590bd687",
+      "sha256": "60df9c6e48009854bf5f70908b76024ee05acd01b20378865d8637ac1178cc56",
       "known_hashes": {
         "1.0.0": "3d14fca0cfa98ac4dbb25898f6cb76bb8fe726574f7a4808e15d2d4671b93461",
-        "1.0.1": "cabe71a50358cbf083df4f3fe22ea4cd5ae0dbe3515775090bc31a51590bd687"
+        "1.0.1": "cabe71a50358cbf083df4f3fe22ea4cd5ae0dbe3515775090bc31a51590bd687",
+        "1.0.2": "60df9c6e48009854bf5f70908b76024ee05acd01b20378865d8637ac1178cc56"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_icefall.xml",
@@ -301,14 +293,15 @@
       "id": "e_oc",
       "package_name": "e_OC",
       "filename": "e_OC.mpackage",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Oradrin's Chosen private gate and gem board, warhorse hunt clues, finish reference and storyteller checklist.",
       "help": "oc help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_OC.mpackage",
-      "sha256": "4896420ade0eb891db33624671efa0a80cd1937ae56f73c877f83044b391fdf5",
+      "sha256": "a53447007978428e3db00be1c57d74e3193c27d7a90baf6be94646fa9f89494e",
       "known_hashes": {
         "1.0.0": "87e5f16a834533b6b6eec8891989d5085b10652e23dfb6ecb2721f47f1b6156e",
-        "1.0.1": "4896420ade0eb891db33624671efa0a80cd1937ae56f73c877f83044b391fdf5"
+        "1.0.1": "4896420ade0eb891db33624671efa0a80cd1937ae56f73c877f83044b391fdf5",
+        "1.0.2": "a53447007978428e3db00be1c57d74e3193c27d7a90baf6be94646fa9f89494e"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_OC.xml",
@@ -318,13 +311,14 @@
       "id": "e_titan",
       "package_name": "e_titan",
       "filename": "e_titan.mpackage",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "The Titans' Keep private Morgak rune warnings, Grakkr immunity display, boss cards and manual hand-in tracker.",
       "help": "titan help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_titan.mpackage",
-      "sha256": "5e3e1e350a3f5f8a166627151cf0e96478ddad98263db1ce66168b2fd4e11524",
+      "sha256": "7c3edd0cd6fb31405eb2ceaa7a1ddda44d7074adc90a1dc3dafe597c500c3f32",
       "known_hashes": {
-        "1.0.0": "5e3e1e350a3f5f8a166627151cf0e96478ddad98263db1ce66168b2fd4e11524"
+        "1.0.0": "5e3e1e350a3f5f8a166627151cf0e96478ddad98263db1ce66168b2fd4e11524",
+        "1.0.1": "7c3edd0cd6fb31405eb2ceaa7a1ddda44d7074adc90a1dc3dafe597c500c3f32"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_titan.xml",
@@ -334,13 +328,14 @@
       "id": "e_wcc",
       "package_name": "e_WCC",
       "filename": "e_WCC.mpackage",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "White Claw Cavern private hazard alerts, breath protection, yeti search, fissure travel and cooldown.",
       "help": "wcc help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_WCC.mpackage",
-      "sha256": "5d1355dc61e2134c081ab486b36afe95b606811a3f5a3ddde7fdcf5b53ea6172",
+      "sha256": "3354ea377813c217649a077507980bc460fc17ad332e6004c453f37bc07ec846",
       "known_hashes": {
-        "1.0.0": "5d1355dc61e2134c081ab486b36afe95b606811a3f5a3ddde7fdcf5b53ea6172"
+        "1.0.0": "5d1355dc61e2134c081ab486b36afe95b606811a3f5a3ddde7fdcf5b53ea6172",
+        "1.0.1": "3354ea377813c217649a077507980bc460fc17ad332e6004c453f37bc07ec846"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_WCC.xml",
@@ -350,14 +345,15 @@
       "id": "e_transcendence",
       "package_name": "e_transcendence",
       "filename": "e_transcendence.mpackage",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Private Transcendence alerts for Aion, minigames, conduits, Guardians and siege lanes.",
       "help": "etrans help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/e_transcendence.mpackage",
-      "sha256": "06ed4002b556a62b49742d9b28bc6d13ad6dd278405ec0de1a8994e2408d13f2",
+      "sha256": "4a63ac836c246a8b0f620b00758c6dc37dd4a05c9d4844c4b0cb55c406296487",
       "known_hashes": {
         "1.0.0": "2b4a9d6cf87509dfa128bd1fcc407cbbac9a8d1275164473be49cc0ecc65ae8e",
-        "1.0.1": "06ed4002b556a62b49742d9b28bc6d13ad6dd278405ec0de1a8994e2408d13f2"
+        "1.0.1": "06ed4002b556a62b49742d9b28bc6d13ad6dd278405ec0de1a8994e2408d13f2",
+        "1.0.2": "4a63ac836c246a8b0f620b00758c6dc37dd4a05c9d4844c4b0cb55c406296487"
       },
       "artifact_type": "mpackage",
       "source_xml": "e_transcendence.xml",
@@ -367,17 +363,18 @@
       "id": "g_areapicker",
       "package_name": "g_areapicker",
       "filename": "g_areapicker.mpackage",
-      "version": "4.6.1",
+      "version": "4.6.2",
       "description": "Lists areas appropriate for your current level, with alignment and offset controls.",
       "help": "lvl help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_areapicker.mpackage",
-      "sha256": "e08de1653fcae8e6b05d98021eea9600f54ab3bce84ba696ab6d6f609d6155dd",
+      "sha256": "e56854ce08859b2fd1eef5ad72dac3a74c68faf9db01b47a9396bd52fc0255f0",
       "known_hashes": {
         "4.5.1": "4cb4590259ac3369f785ff3eddfb4cf4b5ffe1c3e9506e1703e7fd563407fd45",
         "4.5.2": "9056aab2ad6afe3618efdfd57124838880b95f5daafdb125a1b4bf367379cfb7",
         "4.5.3": "9d712b1f82cf1366a9d40d087850dd51370c271a2523a9745039c1c66091aa7b",
         "4.6.0": "9f800947d3d030c72be94f684a90754e09e6c7c69ec7367af18a988901f8b04d",
-        "4.6.1": "e08de1653fcae8e6b05d98021eea9600f54ab3bce84ba696ab6d6f609d6155dd"
+        "4.6.1": "e08de1653fcae8e6b05d98021eea9600f54ab3bce84ba696ab6d6f609d6155dd",
+        "4.6.2": "e56854ce08859b2fd1eef5ad72dac3a74c68faf9db01b47a9396bd52fc0255f0"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_areapicker.xml",
@@ -387,11 +384,11 @@
       "id": "g_autotrain",
       "package_name": "g_autotrain",
       "filename": "g_autotrain.mpackage",
-      "version": "6.9.8",
+      "version": "6.9.9",
       "description": "Weighted stat training (max 395), template caps from level 1, tier/wish checks, and a desktop template creator.",
       "help": "autotrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_autotrain.mpackage",
-      "sha256": "e9952b2cf527fa3d609269c3eeafd4e2003ef2055d3858f52cdce294fc95c818",
+      "sha256": "7efb34d96b84e9fef4eefcb76b148c9d6ea423c465b6eaa672330aa7760c1b51",
       "known_hashes": {
         "6.8.1": "43bf032933f3133cb9cb655b02598ef8f258a587d79cd08c833ca39ddd4d482c",
         "6.8.2": "9295e7f84fd0e5f4c670f9c4db62ee98d72b1ab75d3f07d665008cd61f2b4783",
@@ -405,7 +402,8 @@
         "6.9.5": "1a530cefef483a33b632bb2dbec4e0e306cd92a1699f48318172cabfa00af797",
         "6.9.6": "855fa42032f1db19a3e6d1240dbf8f37c0ced4b67ee5d8acbbd9a9147a58b51d",
         "6.9.7": "205ff2919c77d9b60ca4789138a98a504dcd9c3a192a46aa69c382ea67cf258c",
-        "6.9.8": "e9952b2cf527fa3d609269c3eeafd4e2003ef2055d3858f52cdce294fc95c818"
+        "6.9.8": "e9952b2cf527fa3d609269c3eeafd4e2003ef2055d3858f52cdce294fc95c818",
+        "6.9.9": "7efb34d96b84e9fef4eefcb76b148c9d6ea423c465b6eaa672330aa7760c1b51"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_autotrain.xml",
@@ -415,11 +413,11 @@
       "id": "g_bis",
       "package_name": "g_bis",
       "filename": "g_bis.mpackage",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "description": "Finds farmable gear upgrades per slot and level from the Farmable EQ list, compared with DINV's set for that level.",
       "help": "bis help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_bis.mpackage",
-      "sha256": "2971b62af5af73618f749c8a5ddb26cbf50ccf257a0c1eca4e6f56c8d4b6ddbe",
+      "sha256": "ae9aa614fa3476a3c0d36c8df62bbb66d0ee20ac38484974edcda83fd3413fa9",
       "known_hashes": {
         "1.0.0": "1885e83c197d611c30056b6a6e47d64a19f986b2655d707b39d1995f1e09d824",
         "1.0.1": "5e19d7dde978422af77834fe52e006f8562764acdb8354133c9afd3284884234",
@@ -428,7 +426,8 @@
         "1.1.1": "cc9a79392e48ac2d3e645069c6e14d3d99031f0224304a9b5b1a706690a6ccb3",
         "1.1.2": "f35733a24a47c268ef7313f5c3e50b1bce156940eea5d0f125ad7d2b085246ab",
         "1.2.0": "795436348b2eedf915966130cb9f5489126509d3e92e3814bce246f947793baa",
-        "1.2.1": "2971b62af5af73618f749c8a5ddb26cbf50ccf257a0c1eca4e6f56c8d4b6ddbe"
+        "1.2.1": "2971b62af5af73618f749c8a5ddb26cbf50ccf257a0c1eca4e6f56c8d4b6ddbe",
+        "1.2.2": "ae9aa614fa3476a3c0d36c8df62bbb66d0ee20ac38484974edcda83fd3413fa9"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_bis.xml",
@@ -441,17 +440,18 @@
       "id": "g_brandish",
       "package_name": "g_Brandish",
       "filename": "g_Brandish.mpackage",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "description": "Uses DINV to manage and brandish charge-safe staves automatically. Disabled until configured.",
       "help": "gbr help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_Brandish.mpackage",
-      "sha256": "6b191618d001f782e673d7d2cdb66a074a20e6957471a84f8c74f0c9f78443fc",
+      "sha256": "52a15bbba533d0ab5236dd7a38fd78f81e34ea3218ba43db1b2b8a177c901a86",
       "known_hashes": {
         "1.0.3": "4745e7e63b6ed175e6134ce81927d317df9a4419c0b7025769d1567ffcf76398",
         "1.0.4": "a86d44f1980f1c30737598a6c6ae022e15eb3b791ce76c28c03d934baf4139c8",
         "1.0.5": "ad0738f6d520093ffd02315f6d3fea132918ddd260464f4c32132c13801c03b1",
         "1.0.6": "745dc52cd07db03239b60683340ac2f0aab4f0d9f32621779404562e48e94f20",
-        "1.0.7": "6b191618d001f782e673d7d2cdb66a074a20e6957471a84f8c74f0c9f78443fc"
+        "1.0.7": "6b191618d001f782e673d7d2cdb66a074a20e6957471a84f8c74f0c9f78443fc",
+        "1.0.8": "52a15bbba533d0ab5236dd7a38fd78f81e34ea3218ba43db1b2b8a177c901a86"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_Brandish.xml",
@@ -464,11 +464,11 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "description": "Tabbed channel history with bubbles, Stream cards, Lanes with pinned tells, and an Info tab.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "918918d0f558d764841b4de4da9298fe48fcc49f495810ea1ef198b29af05458",
+      "sha256": "b416614da5cf3996f899edf2a19d927b2cc3afa7fed207b7c7108afba44e4a58",
       "known_hashes": {
         "1.0.1": "d1c5d31d7046594ea7cb448f0b3805b5ad67324be795864ecba8ed46c29b4b12",
         "1.0.2": "9f93856812a45c733e9e646a871e61a0798ea199cbcccf94e097a1b7de3132df",
@@ -519,7 +519,8 @@
         "1.1.26": "8e6a3fdb4252c2f47ad71702b08d4f75d3b4d0a4234743e67c853eae542c0b35",
         "1.1.27": "6eaeabf54ca60ea9488599f429efd54601aa54d7ff7482867c19cfaa4222309b",
         "1.1.29": "d08a264e01b936e1ee332d638c7f99c1f0aead7ee89da8d54913a83f015c6a55",
-        "1.1.30": "918918d0f558d764841b4de4da9298fe48fcc49f495810ea1ef198b29af05458"
+        "1.1.30": "918918d0f558d764841b4de4da9298fe48fcc49f495810ea1ef198b29af05458",
+        "1.1.31": "b416614da5cf3996f899edf2a19d927b2cc3afa7fed207b7c7108afba44e4a58"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_channels.xml",
@@ -529,11 +530,11 @@
       "id": "g_character",
       "package_name": "g_character",
       "filename": "g_character.mpackage",
-      "version": "1.0.48",
+      "version": "1.0.49",
       "description": "Stats window in three styles (xstats) with right-click reports, status bars, stats pill and ribbon, instinct reports.",
       "help": "gstats help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_character.mpackage",
-      "sha256": "cec875ff7555b14a1753ed34010c2d897f042fa08e724e3892ecfedf949ac57d",
+      "sha256": "1a68eb27eb58619660ac20c4d2fff3c669e9fe58389f0259c8aaf15f6b689842",
       "known_hashes": {
         "1.0.1": "6db7ff0022adc78dc7e9b62478e4233a7df62bfe5f1c375040af7b6b8c609c61",
         "1.0.2": "ab19e35feb9da7c85544f339dae7fc03a1b9dd9f62e3935c450ff29dca764edf",
@@ -567,7 +568,8 @@
         "1.0.45": "bca573b07bb2acab6ef25152da516d22e943c966d75c7301b7e831450aa22620",
         "1.0.46": "dbbc5fc7ae7c742bf98a2669378f2e0f81a16b6a8184e11fa26756aa07f760c8",
         "1.0.47": "024312b8d5fd4d3c8124bc25c311272e862af99461ae168480b61a0ad874f110",
-        "1.0.48": "cec875ff7555b14a1753ed34010c2d897f042fa08e724e3892ecfedf949ac57d"
+        "1.0.48": "cec875ff7555b14a1753ed34010c2d897f042fa08e724e3892ecfedf949ac57d",
+        "1.0.49": "1a68eb27eb58619660ac20c4d2fff3c669e9fe58389f0259c8aaf15f6b689842"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_character.xml",
@@ -577,16 +579,17 @@
       "id": "g_envenom",
       "package_name": "g_envenom",
       "filename": "g_envenom.mpackage",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "description": "Uses DINV to maintain venom on owned or borrowed weapons and restore equipment safely.",
       "help": "genv help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_envenom.mpackage",
-      "sha256": "7941917ff9947fce86100753e6595bbd71a06a358b3ce63a7a064e329f1f70f9",
+      "sha256": "d6996c5f4355375547ae42fb6afc15ac3d3cdb9a844242c6b3f340d428f86fa8",
       "known_hashes": {
         "1.0.13": "23dbe77c1b5d1a4c9b03b14efe07f183a726f87fed80633e11878e500c05eaf1",
         "1.0.14": "dba47b06bf50f5563bd95935961993a8cf65f94c0c8cc6c0ed1036bb057c18c2",
         "1.0.15": "0b69fde2ed096e11917ccbde55ad3cfab977aa2613d3428027f59bfae9710809",
-        "1.0.16": "7941917ff9947fce86100753e6595bbd71a06a358b3ce63a7a064e329f1f70f9"
+        "1.0.16": "7941917ff9947fce86100753e6595bbd71a06a358b3ce63a7a064e329f1f70f9",
+        "1.0.17": "d6996c5f4355375547ae42fb6afc15ac3d3cdb9a844242c6b3f340d428f86fa8"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_envenom.xml",
@@ -599,18 +602,19 @@
       "id": "g_fantasy_cards_mudlet",
       "package_name": "g_Fantasy_Cards_Mudlet",
       "filename": "g_Fantasy_Cards_Mudlet.mpackage",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "Tracks Fantasy Card sets, owned and missing cards, scans, summaries, and optional market costs.",
       "help": "lft help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_Fantasy_Cards_Mudlet.mpackage",
-      "sha256": "4849559478061b6c947b0ef559ef2203bf99e4defc11d73c78721bc489bbb983",
+      "sha256": "49001c8b8ff4c8121f9edbb2eba7478f21524631ddad000aa0353b66decca9e1",
       "known_hashes": {
         "1.0.1": "1a6f995543f98eb003f809254260b5ee109b6e1ddc54a60074f363299f41477a",
         "1.0.2": "0508409e488ce49ed173b8d48ea48ee04cd71cb40ff74d7dd4712ba22d3857d2",
         "1.0.3": "5e6a628c2f0ab1c28bec874b02a566fa7d02eafafc2c4660065f31cd4a55b96c",
         "1.0.4": "970598ae9a6093550a56a664136ecc6fde4958b6d9b093360ff9f0cb76e96912",
         "1.0.5": "1f04a65e3f41a72419930604aca60546055a17fcf635b0b65ca8150e79b59162",
-        "1.0.6": "4849559478061b6c947b0ef559ef2203bf99e4defc11d73c78721bc489bbb983"
+        "1.0.6": "4849559478061b6c947b0ef559ef2203bf99e4defc11d73c78721bc489bbb983",
+        "1.0.7": "49001c8b8ff4c8121f9edbb2eba7478f21524631ddad000aa0353b66decca9e1"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_Fantasy_Cards_Mudlet.xml",
@@ -620,11 +624,11 @@
       "id": "g_group_monitor",
       "package_name": "g_group_monitor",
       "filename": "g_group_monitor.mpackage",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "description": "Draggable GMCP group monitor with invites, filters, and health alerts.",
       "help": "gmon help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_group_monitor.mpackage",
-      "sha256": "204f44fa5e6a179c26a3313483bef0bef58fc32d39d7745abc383e9d31720cd1",
+      "sha256": "7b094e90f7bdd149c847e6079d5c5d4d1d485ef8623d2dcb37fcfa12f5e07be0",
       "known_hashes": {
         "1.3.1": "7590d4ae9646cd9baa4dda955d12b8da4565153434e3a695be422fdacb0ebe8d",
         "1.3.2": "60d25d3eecd504ef064aabab7e1407adfb56e7439ba14ef90fadda9b8f407f1e",
@@ -637,7 +641,8 @@
         "1.3.10": "e4334a226a14154769cf1b661af371639f9826d0127d74b534a8eec079849c19",
         "1.3.12": "e50aa4d87a47bc4421ae30ad07f2221b4af2141c74847856133a8b48b3602d26",
         "1.3.13": "9f6cb3c8479b7a5f51df9218ccf5fbee36f70efad3656a956fb73744e43d1b04",
-        "1.4.0": "204f44fa5e6a179c26a3313483bef0bef58fc32d39d7745abc383e9d31720cd1"
+        "1.4.0": "204f44fa5e6a179c26a3313483bef0bef58fc32d39d7745abc383e9d31720cd1",
+        "1.4.1": "7b094e90f7bdd149c847e6079d5c5d4d1d485ef8623d2dcb37fcfa12f5e07be0"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_group_monitor.xml",
@@ -647,11 +652,11 @@
       "id": "g_itrain",
       "package_name": "g_itrain",
       "filename": "g_itrain.mpackage",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Progression Planner forecasts instinct gains and plans single mastery or potential purchases using deposited credit.",
       "help": "itrain help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_itrain.mpackage",
-      "sha256": "94c9a97def19f5202a89e4f6ffc8dccfe736bf829fa1bcf9b271c9fc22dea251",
+      "sha256": "88ec2e56ae28c1006925205bbb0c4a868990599aa6ebbc0304cc9a389779b8d3",
       "known_hashes": {
         "1.0.0": "76b65d379bfd6f0cf93df9bd1489a5dfa4f1fd9cb632f119f40635229998e21a",
         "1.0.1": "8198bb52f68827c45cecefbf56a4dffa7b4e90aef5abec15c5bae5c8ae67fe57",
@@ -671,7 +676,8 @@
         "1.2.6": "c052f9f1b1aa6a89a0d971c37d102777eeb7b2cbcfe1c92d7f885fcbcf84fb70",
         "1.2.7": "a138f960d2f74d89d039c0b8d15e9d03c392c9f572ee091cf7e6f69b752f00a0",
         "1.2.8": "3562fb58b5b46b2ade4b3a1582a9a3d43b4008e3c858c039fe4fe4961208e51d",
-        "1.3.0": "94c9a97def19f5202a89e4f6ffc8dccfe736bf829fa1bcf9b271c9fc22dea251"
+        "1.3.0": "94c9a97def19f5202a89e4f6ffc8dccfe736bf829fa1bcf9b271c9fc22dea251",
+        "1.3.1": "88ec2e56ae28c1006925205bbb0c4a868990599aa6ebbc0304cc9a389779b8d3"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_itrain.xml",
@@ -681,16 +687,17 @@
       "id": "g_jokes",
       "package_name": "g_jokes",
       "filename": "g_jokes.mpackage",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Shows a joke on the idle Search and Destroy q/cp/gq page after each level or 15 idle minutes, kept until you click haha.",
       "help": "snd joke",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_jokes.mpackage",
-      "sha256": "e582f32f54b0689b52055bfd0deb7a0c569e54e9b803b1ee03bb815483230783",
+      "sha256": "dd69013eee422bd169b008a7ab76dc624c4825f56ff066d511e4db3cee614624",
       "known_hashes": {
         "1.0.4": "bdbc77c90c966e60360daa414b188c2a4f9acaa61aa1f9c34ae15e4ae1e7a7d0",
         "1.0.5": "c76e7ae264dab0ddd8468046a2f6fe3ba5d541edc50b9ac5b4397f9d01367206",
         "1.0.6": "4170c52cf4a35cbfca8d0d84802d1fa4a7797165da46ecc67398481e8b4f343a",
-        "1.1.0": "e582f32f54b0689b52055bfd0deb7a0c569e54e9b803b1ee03bb815483230783"
+        "1.1.0": "e582f32f54b0689b52055bfd0deb7a0c569e54e9b803b1ee03bb815483230783",
+        "1.1.1": "dd69013eee422bd169b008a7ab76dc624c4825f56ff066d511e4db3cee614624"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_jokes.xml",
@@ -700,11 +707,11 @@
       "id": "g_keydedup",
       "package_name": "g_keydedup",
       "filename": "g_keydedup.mpackage",
-      "version": "3.11.1",
+      "version": "3.11.2",
       "description": "Consolidates duplicate keys onto the keyring and destroys extra copies.",
       "help": "kdedup help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_keydedup.mpackage",
-      "sha256": "badf1d1d812474cd378e34c2c513e151687fb354bfcb9177b9991fc757f6935f",
+      "sha256": "1a14f89c9f05d7bd33bb545001675b289b59f081bfa3d4758b288cabb1c4886a",
       "known_hashes": {
         "3.7.1": "04d938ba7eecdb911c14d15e0d6fc85b65c94b0874805bf13bf04c538435b2aa",
         "3.7.2": "2e361949979e0cf19a15d67ba0ac3dc85d1410a402d22ab37bb43dae33ec9f75",
@@ -714,7 +721,8 @@
         "3.9.0": "b3ccc48ac2c1b144315f35194f5f6752dfed9c378fe6f7810fbe3f1050f58455",
         "3.10.0": "2f0a541a78b51d55d51a86bf4748305ec56f3310ab43a2c6219589dfea074b9d",
         "3.11.0": "b278d478135c39725e7ff095af93a70730bcaeeb038875db0f23f966949d1fb3",
-        "3.11.1": "badf1d1d812474cd378e34c2c513e151687fb354bfcb9177b9991fc757f6935f"
+        "3.11.1": "badf1d1d812474cd378e34c2c513e151687fb354bfcb9177b9991fc757f6935f",
+        "3.11.2": "1a14f89c9f05d7bd33bb545001675b289b59f081bfa3d4758b288cabb1c4886a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_keydedup.xml",
@@ -724,11 +732,11 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.6.7",
+      "version": "1.6.10",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "eaf1cd781d21f58fc59193a057c6c5572c05cde8be697a85eb719ee4c8464fff",
+      "sha256": "c9d9b62419b18fdf68f56caaa4335de5a2053d077a34fb4525331fa3fc574e15",
       "known_hashes": {
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
         "1.0.19": "c138b2a71ad142253910a6d9940a08db5b140c7866638523432c4ed59fb1cd00",
@@ -784,7 +792,10 @@
         "1.6.4": "1ba79f182410ce7d415222809cf7490c7b4325bd725e50749c14219f80e1fcf9",
         "1.6.5": "a06ad22316311eab4a0c1ccd6f732d172312acfb7505d79f705d6b6ae4621ead",
         "1.6.6": "4e2432dd29fbaabeeddca6acb8db8f0d3ae1e026296dc5044710e9ef39a97e13",
-        "1.6.7": "eaf1cd781d21f58fc59193a057c6c5572c05cde8be697a85eb719ee4c8464fff"
+        "1.6.7": "eaf1cd781d21f58fc59193a057c6c5572c05cde8be697a85eb719ee4c8464fff",
+        "1.6.8": "385b7651e96acd8d1252f868ae85e498fc572f1ea0d0b240f525005f0184cae5",
+        "1.6.9": "b9cf6fc39045873b8789ab1dcef6e9ecc45ffa116d90b662626dc0fc85391160",
+        "1.6.10": "c9d9b62419b18fdf68f56caaa4335de5a2053d077a34fb4525331fa3fc574e15"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_layout.xml",
@@ -794,11 +805,11 @@
       "id": "g_maze_solver",
       "package_name": "g_maze solver",
       "filename": "g_maze solver.mpackage",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "description": "Maze helper driven by room GMCP: finds mobs and rooms, plus Deathtrap master chains (mm dt).",
       "help": "#maze_help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_maze%20solver.mpackage",
-      "sha256": "2b0ef08f560e4224f0d55a22a125b7b59224e2ed623850aeac0f345bc114b1e6",
+      "sha256": "1a37d651b6e2306b5f601263bb9263a84291485508cfafd4dd4b4a99490169f2",
       "known_hashes": {
         "2.0.50": "811b26371f718c95fd724a208a454a961626ae6a2b19835b7ceed04cc0e27082",
         "2.0.49": "66b4e1d47f2330786b5660b14af357614f07809ce31908bf7502a731e54756c3",
@@ -825,7 +836,8 @@
         "2.0.51": "64460c5c9d30b7057d0ca5954c15c76533151638ebe93ecbec83442120f70ba1",
         "2.1.0": "aac49df70512b7159218f07925eb9e47fba0bf04371ea142106029ef1333261c",
         "2.2.0": "bb7b9fc7cab0c00e608d5979bac3277899cff56624bee270daf4a85214edcc66",
-        "2.2.1": "2b0ef08f560e4224f0d55a22a125b7b59224e2ed623850aeac0f345bc114b1e6"
+        "2.2.1": "2b0ef08f560e4224f0d55a22a125b7b59224e2ed623850aeac0f345bc114b1e6",
+        "2.2.2": "1a37d651b6e2306b5f601263bb9263a84291485508cfafd4dd4b4a99490169f2"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_maze_solver/g_maze solver.xml",
@@ -835,17 +847,18 @@
       "id": "g_rainbow_chat",
       "package_name": "g_rainbow_chat",
       "filename": "g_rainbow_chat.mpackage",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Adds configurable color gradients to outgoing Aardwolf tells and channels.",
       "help": "rainbow help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_rainbow_chat.mpackage",
-      "sha256": "9f12d481a5bfe3207796ae82d041e2179fc3d8da9712194ad2a919a2e41b35f8",
+      "sha256": "2478f877ac9ed4824c92cd8a8754430cd013a2dcce06db2ed7c3887de2ea2959",
       "known_hashes": {
         "1.0.1": "85cce0537743a313b02b22f426ac937899454c3f23ece075881b6d5deda1bdc6",
         "1.0.2": "654fede20b7936f3993aa78b0c00c9dab2023e06de73997592d76f11dbe76a5d",
         "1.0.3": "27a4ee4495e5bea3433436d9f36e51c6049ba99b24055c3eca333143b30b1fcb",
         "1.0.4": "d9e98138619eb458f45749072ba180fe7ed4850b0d68e4f881f1d4583fe4403c",
-        "1.1.0": "9f12d481a5bfe3207796ae82d041e2179fc3d8da9712194ad2a919a2e41b35f8"
+        "1.1.0": "9f12d481a5bfe3207796ae82d041e2179fc3d8da9712194ad2a919a2e41b35f8",
+        "1.1.1": "2478f877ac9ed4824c92cd8a8754430cd013a2dcce06db2ed7c3887de2ea2959"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_rainbow_chat.xml",
@@ -855,15 +868,16 @@
       "id": "g_remindme",
       "package_name": "g_RemindMe",
       "filename": "g_RemindMe.mpackage",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "description": "Threshold reminders for level, remort, tier, quest points, trivia points, trains, practices, and gold.",
       "help": "remindme help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_RemindMe.mpackage",
-      "sha256": "995150aa614a1058be74d978e4599826090ab53dd024d88a9b7e4862d33f71ba",
+      "sha256": "916e9c2198097e74ac9a732d5dfdb30cc5ea919bba2154f4a94f54145de64b96",
       "known_hashes": {
         "1.1.1": "d389a112a3dd961511e2e4c45eee3181faece456840cb995dad488225ce272ea",
         "1.1.2": "20997ae2f1f4a08175cc476f59da2cb62bf6279449961759ecb0cbaa49a14578",
-        "1.1.3": "995150aa614a1058be74d978e4599826090ab53dd024d88a9b7e4862d33f71ba"
+        "1.1.3": "995150aa614a1058be74d978e4599826090ab53dd024d88a9b7e4862d33f71ba",
+        "1.1.4": "916e9c2198097e74ac9a732d5dfdb30cc5ea919bba2154f4a94f54145de64b96"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_RemindMe.xml",
@@ -873,11 +887,11 @@
       "id": "g_restring",
       "package_name": "g_restring",
       "filename": "g_restring.mpackage",
-      "version": "1.2.11",
+      "version": "1.2.12",
       "description": "Restring editor window: live counters that skip color codes, color preview and help restring checks.",
       "help": "restring help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_restring.mpackage",
-      "sha256": "30682ed3fe169c1c5195402136b65d96aca74f488ed720373a30cdb0c3a35adc",
+      "sha256": "3ba9a7eb805c2fb414a3e0fa1880a8a6dbc1cee9a0fabd11f991edf143acf817",
       "known_hashes": {
         "1.0.0": "ef69a8cc51ed1c9492bf63ca548f1738f00e7bdbb77429bc683ccb8fe025261a",
         "1.0.1": "59826b38a5671e23c92a441702d84c4ab9c4bc727583d02714d535ac799fa279",
@@ -894,7 +908,8 @@
         "1.2.8": "bb8209f199fa3d266bf11f897a40cf2304540f0f30914d955d50a20d32082933",
         "1.2.9": "c86bc22ef07c2b14004650ec84910c4ec80cbc72d74dd84215ef143da3052b8c",
         "1.2.10": "5a10c1debc1c23dbe04c19884955e1ca9500fe39889ab09fd0bc0c99739a0fde",
-        "1.2.11": "30682ed3fe169c1c5195402136b65d96aca74f488ed720373a30cdb0c3a35adc"
+        "1.2.11": "30682ed3fe169c1c5195402136b65d96aca74f488ed720373a30cdb0c3a35adc",
+        "1.2.12": "3ba9a7eb805c2fb414a3e0fa1880a8a6dbc1cee9a0fabd11f991edf143acf817"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_restring.xml",
@@ -904,17 +919,18 @@
       "id": "g_shinykeep",
       "package_name": "g_shinykeep",
       "filename": "g_shinykeep.mpackage",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "description": "Picks up shiny items of selected tiers from the ground and keeps them via DINV.",
       "help": "shinykeep help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_shinykeep.mpackage",
-      "sha256": "e2002596e06a1adbcd871b7155d0727688dd72005560fd4218f6866dac9d8f01",
+      "sha256": "28b0e9b14d779082a817aacac4f8183152d7373d54e493f5a32c28986853f417",
       "known_hashes": {
         "1.0.1": "589629b0a97881ac7475c223a7d4b5daf73e1196362378eb43e67c3b407b8e33",
         "1.0.2": "38bdf925d1e8f335b7f58d5c6a83b0a9c3be3aff4e7b4f54841c9737d1def733",
         "1.1.0": "b4c95bfc708cd19af9935b4f7f0800a9bb0743e2b0b987581dcf8114645b2522",
         "1.1.1": "10f1be3787cbc4cab4bb769e50daf669c44bae0c7b3081d3bab427fe2d8ff451",
-        "1.1.2": "e2002596e06a1adbcd871b7155d0727688dd72005560fd4218f6866dac9d8f01"
+        "1.1.2": "e2002596e06a1adbcd871b7155d0727688dd72005560fd4218f6866dac9d8f01",
+        "1.1.3": "28b0e9b14d779082a817aacac4f8183152d7373d54e493f5a32c28986853f417"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_shinykeep.xml",
@@ -927,11 +943,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.44",
+      "version": "1.0.45",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "3a00c8717bee65ffa0bd9397bae774de08e5bda769eee999a86891e22faaa64d",
+      "sha256": "fce9fbc35c3aec2becae1493a5719912f20f5b23e391f493eb82bbf9b32d2aec",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -962,7 +978,8 @@
         "1.0.41": "517582c95be760d652b3e52fad81847def34f23a712159a1fabbd2e9a397ff2b",
         "1.0.42": "2ecdb229ac87775ea41131d1a98c3a06f1838dc7f10894fd53d36b472b79b28a",
         "1.0.43": "91c82e9c9f13a90d2b346e37a70b55a5dc6ad48e8abe5da6d64e8ec8f0535108",
-        "1.0.44": "3a00c8717bee65ffa0bd9397bae774de08e5bda769eee999a86891e22faaa64d"
+        "1.0.44": "3a00c8717bee65ffa0bd9397bae774de08e5bda769eee999a86891e22faaa64d",
+        "1.0.45": "fce9fbc35c3aec2becae1493a5719912f20f5b23e391f493eb82bbf9b32d2aec"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -972,16 +989,17 @@
       "id": "g_winds",
       "package_name": "g_winds",
       "filename": "g_winds.mpackage",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Winds of Fate private obelisk board, manual pedestal steps, encounter warnings, cooldown and card summaries.",
       "help": "winds help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_winds.mpackage",
-      "sha256": "0a87cc2e0a4920ec75b55e608e6faec23038418a7d2f94e08fbed2a556ce0438",
+      "sha256": "79e2257cd878ba6da36a2dd4a2b5ed82589001c1493194dea579d0f170a0725c",
       "known_hashes": {
         "1.0.0": "0dd9a2b605b25f18097b22fe3ca2349ecfffdf8a5350ee92f13a7709f49d4cd4",
         "1.0.2": "23fe9f3f8daa1f4e47e074e23bd5eda3dfa34ef2f311f4b2d1a413d7ac3c33e2",
         "1.1.0": "4f94993008fa6562b0d1f9ed4f00178624f5981a19383491719687af81972292",
-        "1.1.1": "0a87cc2e0a4920ec75b55e608e6faec23038418a7d2f94e08fbed2a556ce0438"
+        "1.1.1": "0a87cc2e0a4920ec75b55e608e6faec23038418a7d2f94e08fbed2a556ce0438",
+        "1.1.2": "79e2257cd878ba6da36a2dd4a2b5ed82589001c1493194dea579d0f170a0725c"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_winds.xml",
@@ -991,11 +1009,11 @@
       "id": "hadar_spellup_caster",
       "package_name": "Hadar_Spellup_Caster",
       "filename": "Hadar_Spellup_Caster.mpackage",
-      "version": "1.37.10",
+      "version": "1.37.11",
       "description": "Spellup caster with spellup, aura, visibility, and landing helpers.",
       "help": "had help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/Hadar_Spellup_Caster.mpackage",
-      "sha256": "a191813abb7264267eb0dbcc60aff988c1ebaeb800e8fbd6f42ef78c2e7cb696",
+      "sha256": "c376ba54399f0993a9ce5812c1452047e39e464a1d4421082dead169444354d6",
       "known_hashes": {
         "1.37.1": "741e8b6fe8a5a8baa1f7524af1da8bc219b5940deb5615362ab09221e32db815",
         "1.37.2": "fdd81046dd51e70dd700a40365be3301ccf28dbc0c429465fc0ce8e65c31e838",
@@ -1006,7 +1024,8 @@
         "1.37.7": "3056de0e37c9dc79e385d24f254ab1ea9edb9fd64abf760f81ccdfc002581448",
         "1.37.8": "fa7c849e66c054ae479c4c156c5ea5111f68f8175aa9c0288320bc5cb4c0a326",
         "1.37.9": "5091d59e6a78eff1721f30df5edc095735fc504ad86cb1d2ccd9f0e37128b4c8",
-        "1.37.10": "a191813abb7264267eb0dbcc60aff988c1ebaeb800e8fbd6f42ef78c2e7cb696"
+        "1.37.10": "a191813abb7264267eb0dbcc60aff988c1ebaeb800e8fbd6f42ef78c2e7cb696",
+        "1.37.11": "c376ba54399f0993a9ce5812c1452047e39e464a1d4421082dead169444354d6"
       },
       "artifact_type": "mpackage",
       "source_xml": "Hadar_Spellup_Caster.xml",
@@ -1016,11 +1035,11 @@
       "id": "m_aarchaeology",
       "package_name": "m_aarchaeology",
       "filename": "m_aarchaeology.mpackage",
-      "version": "1.6.13",
+      "version": "1.6.14",
       "description": "Tracks archaeology collections, bags, reports, sounds, and optional market costs.",
       "help": "arch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_aarchaeology.mpackage",
-      "sha256": "dadea0dca7e85f243764525caabb44ee59b5cb70bd7375f0db8403cda99e61f1",
+      "sha256": "d7ebd1c6d3f6fdaec526081bab5178e400e60bc269d44dde49a5ed4436d13f1f",
       "known_hashes": {
         "1.4.3": "4cc30316753f487403952be751395ad629b32cf74c8de695d99cede00f6cbfc0",
         "1.4.4": "a7debe20b85f6e9736f1fdbdb01b63e464d0f955aad14b4fac67a5002fbb88ea",
@@ -1038,7 +1057,8 @@
         "1.6.10": "27f265b66babb1d49c2d98cf119cf6289f5848dd96b050b0db231e1e1c5aee37",
         "1.6.11": "6a1d026624f3a6f2e78d8d801206aff96e00d2b7c8a8d147e6573c0d03bb4e90",
         "1.6.12": "a9a86aa284f284be3fc45a5d20c61bc2c62e7a86c447bb1728dca4315084b38a",
-        "1.6.13": "dadea0dca7e85f243764525caabb44ee59b5cb70bd7375f0db8403cda99e61f1"
+        "1.6.13": "dadea0dca7e85f243764525caabb44ee59b5cb70bd7375f0db8403cda99e61f1",
+        "1.6.14": "d7ebd1c6d3f6fdaec526081bab5178e400e60bc269d44dde49a5ed4436d13f1f"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_aarchaeology.xml",
@@ -1048,16 +1068,17 @@
       "id": "m_bcc",
       "package_name": "m_BCC",
       "filename": "m_BCC.mpackage",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Black Claw Crag solo epic with clickable breath grid, private warnings, mist search, cooldown and loot stats.",
       "help": "bcc help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_BCC.mpackage",
-      "sha256": "630ad0bb496567930230e53b81fd4352b819199af4ddbd10c56e20500a046057",
+      "sha256": "2e7da77a0254051f6938e496520b086cd1f80c8126af4e8886683379f583981c",
       "known_hashes": {
         "1.1.0": "d3b4fed246639a91d2f77e8a99331028972c0285c601970c4b16d51478e41fb0",
         "1.2.0": "4a7685198eebcae7edcbaddb941bf46b6a4f6aeaf84cfd25030ac8b92c2ca44e",
         "1.2.1": "f318363baa9b5922716143e984d81299f1280db3691da74030864233ac19b0f0",
-        "1.3.0": "630ad0bb496567930230e53b81fd4352b819199af4ddbd10c56e20500a046057"
+        "1.3.0": "630ad0bb496567930230e53b81fd4352b819199af4ddbd10c56e20500a046057",
+        "1.3.1": "2e7da77a0254051f6938e496520b086cd1f80c8126af4e8886683379f583981c"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_BCC.xml",
@@ -1067,11 +1088,11 @@
       "id": "m_dulltracker",
       "package_name": "m_dulltracker",
       "filename": "m_dulltracker.mpackage",
-      "version": "1.9.2",
+      "version": "1.9.3",
       "description": "Tracks sessions, timers, XP, gold, areas, levels and combat, including Backstab hits and kills. Feeds SnD run stats.",
       "help": "dull help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_dulltracker.mpackage",
-      "sha256": "689bdfb38df0788cbb4785aaf822f42c1b5b4eb900166ba1e14fb2391c5d8abc",
+      "sha256": "0ed7eacc2b122316da001610db2cba618daa4cbb6501504cd85314a258fd11d3",
       "known_hashes": {
         "1.3.4": "4f9dd8e9797aaad38947d778ce2bba9ef2a8904ae80f27599ea1f932bee94455",
         "1.3.5": "36b8e12cb591d0ff0ec174a7bab0b66d40aa8a9992c7fce37d4ba4c8f261499f",
@@ -1103,7 +1124,8 @@
         "1.8.1": "a588c0d94a434cdb803c4d52429c3fd6c3651f40cc05cfde67b375645e41ea01",
         "1.8.2": "70e731445a7833a03743b8e8cbe681a1db62379bcbbafe1dc89fe55203fbe405",
         "1.9.0": "d23447413dd3c24f15d45c1c8831f50f26cfbbea9b4e3a90e3bf973a399d55c7",
-        "1.9.2": "689bdfb38df0788cbb4785aaf822f42c1b5b4eb900166ba1e14fb2391c5d8abc"
+        "1.9.2": "689bdfb38df0788cbb4785aaf822f42c1b5b4eb900166ba1e14fb2391c5d8abc",
+        "1.9.3": "0ed7eacc2b122316da001610db2cba618daa4cbb6501504cd85314a258fd11d3"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_dulltracker.xml",
@@ -1113,11 +1135,11 @@
       "id": "m_enchanter",
       "package_name": "m_enchanter",
       "filename": "m_enchanter.mpackage",
-      "version": "1.4.25",
+      "version": "1.4.26",
       "description": "DINV-backed enchanting analyzer and helper: guarded batch enchanting, a shop set builder and moving finished sets.",
       "help": "eqa help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_enchanter.mpackage",
-      "sha256": "bab63ddefcc18c23ccd9089de3e31d422a62318c0ec684b507396b620436883a",
+      "sha256": "f0cdfb6f487bc39d032dd0928ed95417371dc7f3e1d08aa564a6d62f49bbb43e",
       "known_hashes": {
         "1.2.4": "16a2c93ac9a83b1cd841cf24389f94443dee49df6bb17abc3401883525f5d0fb",
         "1.2.5": "dcba4f3f4b867f4495420527c857fdd913405596a4302684be74fb90e3c5ace2",
@@ -1157,7 +1179,8 @@
         "1.4.22": "d9422c2c84cbb351b9a7af3cddcdc1087961012ba7e3accc6ccb9d77be368b6d",
         "1.4.23": "5a3cc6bbfc6a4978d991ee2ea1ca48ee6fd4f9e36f2feca0804e04390cec429c",
         "1.4.24": "087db059892dff70e46f0c914381680c49c0d2a5fb8f9475f7b5a33ed2af808f",
-        "1.4.25": "bab63ddefcc18c23ccd9089de3e31d422a62318c0ec684b507396b620436883a"
+        "1.4.25": "bab63ddefcc18c23ccd9089de3e31d422a62318c0ec684b507396b620436883a",
+        "1.4.26": "f0cdfb6f487bc39d032dd0928ed95417371dc7f3e1d08aa564a6d62f49bbb43e"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_enchanter.xml",
@@ -1170,11 +1193,11 @@
       "id": "m_fractal",
       "package_name": "m_Fractal",
       "filename": "m_Fractal.mpackage",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "description": "Fractals of the Weave next-event times, maps, hazard alerts, recovery, auto turn-in, run reports and minigame stats.",
       "help": "fractal help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_Fractal.mpackage",
-      "sha256": "bbddd37aa34de05ecd96a6d5f0d98534af4b4c4b6e871ac918f86be1d7e02dbd",
+      "sha256": "476611d5df08cb7d70a4bc785683c11f1dee9ebd0af7e56356631413261501c1",
       "known_hashes": {
         "1.0.0": "b0c51f86e3e0d410aa2aca4352688cff707af7f49c3e4c24d9b45d49ef99ad4d",
         "1.0.1": "1dcbf43ed7b1fdf264513741def7baa1f1a9c8f9eb3025fc14a0aa5f734d5b1a",
@@ -1185,7 +1208,8 @@
         "1.2.0": "7ec94d485082bb7a98abe3774302395d50e58dd97a80ec4747e38269088c6b77",
         "1.2.1": "864cb6ec584dbbba801c457bbdb928c2d77a8400949eebe4676d260b82cf27aa",
         "1.2.2": "eca1e4a1a9811c8182848fb5431736c31b12da64ad2bcafacb71855558d3c785",
-        "1.2.3": "bbddd37aa34de05ecd96a6d5f0d98534af4b4c4b6e871ac918f86be1d7e02dbd"
+        "1.2.3": "bbddd37aa34de05ecd96a6d5f0d98534af4b4c4b6e871ac918f86be1d7e02dbd",
+        "1.2.4": "476611d5df08cb7d70a4bc785683c11f1dee9ebd0af7e56356631413261501c1"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_Fractal.xml",
@@ -1195,15 +1219,16 @@
       "id": "m_loqui_practice",
       "package_name": "m_Loqui practice",
       "filename": "m_Loqui practice.mpackage",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "description": "Loqui Practice helper for selecting and practicing skills by class, priority, exclusions, and limits.",
       "help": "lph help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_Loqui%20practice.mpackage",
-      "sha256": "0836a00ef86900fc53a33823ca03d77f214940c2b0c6e66d8ea6941dad7cb2b5",
+      "sha256": "52431bfc5273bdff2f09abc6fb6d84d3e7c96cc510a7628c790b2c9734f444b2",
       "known_hashes": {
         "1.1.1": "49c5adb538aa7ce42d18546920c0728093380b701e3237d5f5d7d846babea58e",
         "1.1.2": "78cc16da67ed80f7f7f634b0c32669d9c23d272db6e6caefc37bc55644d6f73f",
-        "1.1.3": "0836a00ef86900fc53a33823ca03d77f214940c2b0c6e66d8ea6941dad7cb2b5"
+        "1.1.3": "0836a00ef86900fc53a33823ca03d77f214940c2b0c6e66d8ea6941dad7cb2b5",
+        "1.1.4": "52431bfc5273bdff2f09abc6fb6d84d3e7c96cc510a7628c790b2c9734f444b2"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_Loqui practice.xml",
@@ -1213,11 +1238,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.7",
+      "version": "1.21.9",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56",
+      "sha256": "c887eaa143722df107d70b73755016548dd2603ac6ac78e2798eb2f4cd4c2fb8",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1306,7 +1331,9 @@
         "1.21.4": "91618f8ef9115fd50cdf7ced7810770b12e8def20f2e9417b5d5a0da611542af",
         "1.21.5": "0a7a7fa5bd737a69dcf5656ee70c0300203278e441a35315673f2b4af258233d",
         "1.21.6": "a3654e0157369f28808dc2f5b0f347a0fc92994355f499517c60a26cc9a68ac2",
-        "1.21.7": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56"
+        "1.21.7": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56",
+        "1.21.8": "2b748d56a959d20442b288856625c4e08890a995b872b052aeff18fd29590ff1",
+        "1.21.9": "c887eaa143722df107d70b73755016548dd2603ac6ac78e2798eb2f4cd4c2fb8"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1334,11 +1361,11 @@
       "id": "m_spamreduce",
       "package_name": "m_spamreduce",
       "filename": "m_spamreduce.mpackage",
-      "version": "1.0.18",
+      "version": "1.0.19",
       "description": "Combines kill rewards, combat, equip, lotus, shop sales and where output into short summary lines.",
       "help": "sreduce help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_spamreduce.mpackage",
-      "sha256": "f758660836e6df4057d8d6218b34a0dd57d77479bb07d30293e94b0d203e4ad7",
+      "sha256": "203455613ad5ce5388fb4796b6aae7cf38b151dd1fd4f103afb394f2abd9434b",
       "known_hashes": {
         "1.0.7": "b9c8d8be44f54f8d1f3a67b7ec56ea9f1b0c605def656a7e833de3521260493e",
         "1.0.8": "2a47ebd87752464de61760d84b947279c84b6a2937df36b6a6133cec2399594d",
@@ -1351,7 +1378,8 @@
         "1.0.15": "6b4c53b702cafa8cb1b31d83f9bf49e86c334efe49db2d76093088acbd57fd84",
         "1.0.16": "946040d6255165b5928b3e147d32dcb336224d27a4e07ad91336db87e79312f6",
         "1.0.17": "25a92a43168f1c4b52a2f11ad4b65a9c8e7b4e56cea41416891d54e628aa8c49",
-        "1.0.18": "f758660836e6df4057d8d6218b34a0dd57d77479bb07d30293e94b0d203e4ad7"
+        "1.0.18": "f758660836e6df4057d8d6218b34a0dd57d77479bb07d30293e94b0d203e4ad7",
+        "1.0.19": "203455613ad5ce5388fb4796b6aae7cf38b151dd1fd4f103afb394f2abd9434b"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_spamreduce.xml",
@@ -1363,11 +1391,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.200",
+      "version": "1.0.201",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "7911f2bbbb31c009a4c1a991b0b004240ed325c11a1d95bb8d9f67e0464ec860",
+      "sha256": "5be38ca60c082169898e3bad8e993e51e1288df4cc104b7d3677e999f00ca329",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1542,7 +1570,8 @@
         "1.0.197": "13d3a113b36b82aa49786d5be11931fc1c67dc14a1daa151685121e65225bfa1",
         "1.0.198": "5ccfd0cfcaea73ca5f4534f691207767de6989920cf6159f48251d371c2b5ef7",
         "1.0.199": "3639eee09d201650167727ce5d51d157597825abe246b774b771a9304331da7b",
-        "1.0.200": "7911f2bbbb31c009a4c1a991b0b004240ed325c11a1d95bb8d9f67e0464ec860"
+        "1.0.200": "7911f2bbbb31c009a4c1a991b0b004240ed325c11a1d95bb8d9f67e0464ec860",
+        "1.0.201": "5be38ca60c082169898e3bad8e993e51e1288df4cc104b7d3677e999f00ca329"
       },
       "category": "Core"
     },
@@ -1550,11 +1579,11 @@
       "id": "mobsearch",
       "package_name": "mobsearch",
       "filename": "mobsearch.mpackage",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "description": "Searches mobs and rooms in S&D's SnDdb.db; a campaign window lists mobs in and next to your cp target's room.",
       "help": "msearch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mobsearch.mpackage",
-      "sha256": "8f81e1e5188c74bb745b7c288a990597a97b6325cbbd797379383f1d91c4b09c",
+      "sha256": "ef9805a9ceaeb2adcac4a2b4435966baa1ea9d7fc2090a638a747c0819006157",
       "known_hashes": {
         "1.0.1": "4f2bb6f18d0c725571d5526eb407bdec665b218dfb1e581cad8f893996b58e78",
         "1.0.2": "6ae1520515f9f109fb40b38c85691f433a2a16752b38c4bccf5ad1dc5b1b94af",
@@ -1565,7 +1594,8 @@
         "1.2.2": "a19bf105c16eac18bf40c5db929a85bef769febb8be0937070f7d99665a003ba",
         "1.2.3": "116263d556a6db32aec5652b4c8edc7e654894df587a95335ab81221615166ad",
         "1.2.4": "6ae8214234348ca1e63a67bd86cc7d92d60586636ad9230b59532fd3aa58671c",
-        "1.2.5": "8f81e1e5188c74bb745b7c288a990597a97b6325cbbd797379383f1d91c4b09c"
+        "1.2.5": "8f81e1e5188c74bb745b7c288a990597a97b6325cbbd797379383f1d91c4b09c",
+        "1.2.6": "ef9805a9ceaeb2adcac4a2b4435966baa1ea9d7fc2090a638a747c0819006157"
       },
       "artifact_type": "mpackage",
       "source_xml": "mobsearch.xml",
@@ -1578,16 +1608,17 @@
       "id": "msleep",
       "package_name": "msleep",
       "filename": "msleep.mpackage",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Sleeps shortly before a tick when vitals are low, then wakes; optional camp, fire, and PK-room behavior.",
       "help": "ts help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/msleep.mpackage",
-      "sha256": "4b2c4c9293c0766d64121cd51d6e09b8b00ac290d750e93a8f96178b339c8652",
+      "sha256": "aacf46b77f0619d8c2d66b084d133c3cfa90f5ba4ff5480da333944e4cafdb65",
       "known_hashes": {
         "1.0.1": "5a75b7952c333fda278952836273c5496d008009febd6d7f4e4ce7bfe8029d8c",
         "1.0.2": "50053c1418afbeb9d08de2259b26dfe061b5f04327c2dfb3bb47d492590882d3",
         "1.0.3": "9897f2181af8037cb192d26c9f01805b7926e7e3b3b1b46531577b634893081f",
-        "1.0.4": "4b2c4c9293c0766d64121cd51d6e09b8b00ac290d750e93a8f96178b339c8652"
+        "1.0.4": "4b2c4c9293c0766d64121cd51d6e09b8b00ac290d750e93a8f96178b339c8652",
+        "1.0.5": "aacf46b77f0619d8c2d66b084d133c3cfa90f5ba4ff5480da333944e4cafdb65"
       },
       "artifact_type": "mpackage",
       "source_xml": "msleep.xml",
@@ -1597,17 +1628,18 @@
       "id": "mudbin",
       "package_name": "mudbin",
       "filename": "mudbin.mpackage",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "description": "Uploads selected game text or the clipboard to mudbin with colors, keeps a history, and lets other add-ons upload.",
       "help": "mudbin help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/mudbin.mpackage",
-      "sha256": "5463fc97361719252cb5a55bca1c2be48262fd7d1e4e2b8e39b6bf2151ad16b6",
+      "sha256": "e2ecc0a6d45aab7f88c3a95e74d39467f66c5cc4b95ece22199e1cf5795e48f1",
       "known_hashes": {
         "1.2.2": "a5d75ad9a68e479796e5fa5dbdedba4cae7590e34daae14f2a5256d73d367ec4",
         "1.2.3": "ed04f9de16ddb3aea9d2a2ec4ff68fcfad1b557d87fb86ef4514d03df6e13ad2",
         "1.2.4": "a909ccb22e8f5e4397336b1be6cd453c73fa1b8ed931443b446d48a25bf91168",
         "1.2.5": "b7209f00aa5319d61f38a1b7d884f8eed2e06f3d1e640a1cf4bce44a43a9f3e9",
-        "1.2.6": "5463fc97361719252cb5a55bca1c2be48262fd7d1e4e2b8e39b6bf2151ad16b6"
+        "1.2.6": "5463fc97361719252cb5a55bca1c2be48262fd7d1e4e2b8e39b6bf2151ad16b6",
+        "1.2.7": "e2ecc0a6d45aab7f88c3a95e74d39467f66c5cc4b95ece22199e1cf5795e48f1"
       },
       "artifact_type": "mpackage",
       "source_xml": "mudbin.xml",
@@ -1619,11 +1651,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.179",
+      "version": "7.1.180",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b",
+      "sha256": "6147f40cbc3ffcadebced20c03cb4de9188ba4ff080dc96cb1197460abb6bb78",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1757,7 +1789,8 @@
         "7.1.176": "434f0afe7d71d8c5d83831ce3b786542c39813f47217a1d586410fc01b848ae8",
         "7.1.177": "fbad9f512deb7ffe63f5b231f431e36e472d273df9287e0845478d1c8a726b50",
         "7.1.178": "c14b03a47abc2a78c3c68e911b061432e0ec4baf87141fbc42376df5b215adac",
-        "7.1.179": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b"
+        "7.1.179": "972336bc3e8d858b4b55bd7d3db284da22a7c6334e8a366aac49b0d142961f5b",
+        "7.1.180": "6147f40cbc3ffcadebced20c03cb4de9188ba4ff080dc96cb1197460abb6bb78"
       },
       "category": "Core",
       "requires": [
@@ -1768,11 +1801,11 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26",
+      "sha256": "0872191d6dd87d801942fce64ee21b7db53a4dd78fd4e66c16e3d6e889909dd0",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
@@ -1782,7 +1815,8 @@
         "1.0.9": "7746ada1c5ca62b64da3f916d513cf7bddf2aadf7761ab4b51844aabb97bf5d8",
         "1.0.10": "1077888b70054a6664fb816b8f9d212c19ec3c18d308e8426949827edb702cd5",
         "1.2.3": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b",
-        "1.3.0": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26"
+        "1.3.0": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26",
+        "1.3.1": "0872191d6dd87d801942fce64ee21b7db53a4dd78fd4e66c16e3d6e889909dd0"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",
@@ -1793,18 +1827,19 @@
       "id": "g_perfmon",
       "package_name": "g_perfmon",
       "filename": "g_perfmon.mpackage",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "Finds what freezes Mudlet: names the script, posts to the Channels Info tab, keeps freezes and add-on debug in a db.",
       "help": "perf help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_perfmon.mpackage",
-      "sha256": "1f422a8ce6114f19fb83554e9d5180e4e22e10abda506d2e11ff3a540a68a230",
+      "sha256": "e69b32fce7622cb342bc2282cd33f7d56a83d38add6e40caa787e5a192acff57",
       "known_hashes": {
         "1.0.0": "5675d442dbf28fdf617ae31552f36e7906a652b2ba5eda6168f1eb098d1a3f89",
         "1.0.1": "96056c30a76755f5d495d7726e3f7ff27659a397d2b9a8089c69d789b6744466",
         "1.0.2": "1bc84fca208d53c471162a5e6ff15a068262838e3fd524ebaa85710a0ff1b80f",
         "1.0.3": "5afce4c8b4d03d3c046a113b4aa9d5d1e85a4e9882deedf2e05a09e656e768dd",
         "1.0.4": "95b71e2defea00ef02aa0feb4c0c769f4a8892205b39fa9b5707118b91e2e62d",
-        "1.0.5": "1f422a8ce6114f19fb83554e9d5180e4e22e10abda506d2e11ff3a540a68a230"
+        "1.0.5": "1f422a8ce6114f19fb83554e9d5180e4e22e10abda506d2e11ff3a540a68a230",
+        "1.0.6": "e69b32fce7622cb342bc2282cd33f7d56a83d38add6e40caa787e5a192acff57"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_perfmon.xml",
@@ -1814,17 +1849,18 @@
       "id": "g_help",
       "package_name": "g_help",
       "filename": "g_help.mpackage",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Help window for the scripts you have installed: guides, every command, one search, and a tip a day.",
       "help": "ghelp",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_help.mpackage",
-      "sha256": "a08068051255ac97e57b3d56d84e437b761ddfe7d348768a6e7f8dd8f8069377",
+      "sha256": "31b5cfcf83a71c4f8caf300fbc8445000e2a7d367bd921f7c2d7301cea1a4f8d",
       "known_hashes": {
         "1.0.0": "b9d95833aff71f7e595d77cdbfb6f1eda64f558afe1777422af6a52dbc44a9f5",
         "1.0.1": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af",
         "1.0.2": "a99e4189a3cd4b707c59c572b6eec63744d9b4242f6e39ac73e85c5a436d0a03",
         "1.0.3": "e778f5dff1d0fc8dbf3eb046da64f5952ade288d862d1ce14aabb0c521d17859",
-        "1.1.0": "a08068051255ac97e57b3d56d84e437b761ddfe7d348768a6e7f8dd8f8069377"
+        "1.1.0": "a08068051255ac97e57b3d56d84e437b761ddfe7d348768a6e7f8dd8f8069377",
+        "1.1.1": "31b5cfcf83a71c4f8caf300fbc8445000e2a7d367bd921f7c2d7301cea1a4f8d"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_help.xml",

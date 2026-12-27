@@ -2,7 +2,7 @@
   "schema": 2,
   "repository_id": "noobgonewild-mudlet-scripts",
   "mcheck": {
-    "version": "0.7.10"
+    "version": "0.7.12"
   },
   "bundles": [
     {

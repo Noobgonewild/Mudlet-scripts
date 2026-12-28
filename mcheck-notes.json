@@ -616,6 +616,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Select Loqui skills to practice."]]}
     ],
     "m_marketwatch": [
+      {"version": "1.21.12", "date": "2026-12-28", "notes": [["fix", "Item stats no longer show twice after MarketWatch is updated or reinstalled during a market check."], ["fix", "Saved item cards that had every line twice are repaired once, in the background, after the update."]]},
       {"version": "1.21.11", "date": "2026-12-28", "notes": [["fix", "Your ticked DINV priorities stay ticked when you switch characters or rebuild an analysis. Missing ones are listed, so you can untick them."], ["fix", "Bids you placed on another client or before MarketWatch was loaded now show as yours."]]},
       {"version": "1.21.10", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.21.9", "date": "2026-12-27", "notes": [["change", "Fit the countdown into compact rows and fixed the gray background under listings."]]},

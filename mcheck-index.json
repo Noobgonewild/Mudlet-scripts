@@ -1285,11 +1285,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.11",
+      "version": "1.21.12",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11",
+      "sha256": "cd82b49c6fceb3911dede7cbbec8178082ddfa02ca58dba55983b46e00ef81aa",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1382,7 +1382,8 @@
         "1.21.8": "2b748d56a959d20442b288856625c4e08890a995b872b052aeff18fd29590ff1",
         "1.21.9": "c887eaa143722df107d70b73755016548dd2603ac6ac78e2798eb2f4cd4c2fb8",
         "1.21.10": "a263005e534814948fcbfc17a147a903e8aa8060ed535742f920318253ddbb40",
-        "1.21.11": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11"
+        "1.21.11": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11",
+        "1.21.12": "cd82b49c6fceb3911dede7cbbec8178082ddfa02ca58dba55983b46e00ef81aa"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",

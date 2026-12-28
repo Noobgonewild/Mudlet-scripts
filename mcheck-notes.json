@@ -15,6 +15,7 @@
       {"version": "sounds", "date": "2026-05-16", "notes": [["files", "Posted separate sounds for quests, global quests, kills and chat."]]}
     ],
     "bypass_mudlet": [
+      {"version": "1.3.20", "date": "2026-12-29", "notes": [["change", "With layout retro the window has the same header and close button as the others."]]},
       {"version": "1.3.19", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.3.17", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.3.16", "date": "2026-12-25", "notes": [["change", "Sync saved picks with the game's answer to bypass, including at login."]]},
@@ -177,6 +178,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Find areas suited to your level."]]}
     ],
     "g_atlas": [
+      {"version": "1.3.4", "date": "2026-12-29", "notes": [["change", "With layout retro the buttons are in Retro's gold instead of blue."]]},
       {"version": "1.3.3", "date": "2026-12-28", "notes": [["new", "Added a tip for Faerie Tales II: how to get up the beanstalk to the giant's castle. Type atlas tips ftii."]]},
       {"version": "1.3.2", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.3.1", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
@@ -225,6 +227,7 @@
       {"version": "1.0.1", "date": "2026-08-14", "notes": [["new", "Added staff management and brandishing through DINV."], ["files", "Renamed GBrandish to g_Brandish."]]}
     ],
     "g_channels": [
+      {"version": "1.2.0", "date": "2026-12-28", "notes": [["new", "With layout retro every channel and every person who talks to you is a conversation in one list, in plain coloured text without bubbles."], ["new", "In Retro you answer on the line under the conversation, and unread messages show as a number in the list."], ["new", "In Retro, right-click a line to open a chat with that player."]]},
       {"version": "1.1.32", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.1.31", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.1.30", "date": "2026-12-27", "notes": [["new", "Added snoozing and capture for Info and whois lines."]]},
@@ -261,6 +264,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["new", "Added a tabbed chat window with channel history."]]}
     ],
     "g_character": [
+      {"version": "1.1.0", "date": "2026-12-28", "notes": [["new", "With layout retro the window is a character card: portrait, Status, Stats and Worth tabs, and health, mana, moves and enemy bars."], ["new", "22 portraits, one for each subclass. Right-click the picture for the class icon or a picture of your own; it is saved for each character."], ["new", "With g_spellup the card shows your spells, the next to end first. They flash in the last minute; right-click the picture to stop that."], ["fix", "From the next update on, the window stays open when the add-on updates."], ["files", "The download is bigger because the portraits come with it."]]},
       {"version": "1.0.50", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.49", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.0.48", "date": "2026-12-15", "notes": [["change", "Refresh weight on connection and update window commands."]]},
@@ -329,6 +333,7 @@
       {"version": "1.3.0", "date": "2026-07-26", "notes": [["change", "Track your group in a draggable GMCP window."]]}
     ],
     "g_help": [
+      {"version": "1.2.2", "date": "2026-12-29", "notes": [["change", "With layout retro the window is in Retro's gold instead of blue."]]},
       {"version": "1.2.1", "date": "2026-12-27", "notes": [["change", "Show a tip every hour instead of once a day. Click ok to hide a tip for good."]]},
       {"version": "1.1.1", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.1.0", "date": "2026-12-27", "notes": [["change", "Show one tip a day about your installed plugins. See them all with ghelp tips."]]},
@@ -337,6 +342,7 @@
       {"version": "1.0.1", "date": "2026-12-24", "notes": [["change", "Search commands and guides for the plugins you have installed."]]}
     ],
     "g_itrain": [
+      {"version": "1.3.3", "date": "2026-12-29", "notes": [["fix", "In a small window the tabs no longer overlap or run out below: rows and figures that do not fit are left out."], ["change", "With layout retro the window is in Retro's gold instead of blue."]]},
       {"version": "1.3.2", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.3.1", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.3.0", "date": "2026-12-25", "notes": [["change", "Set a goal and compare ways to spend your points."]]},
@@ -368,6 +374,8 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Put keys on the keyring and remove duplicate copies."]]}
     ],
     "g_layout": [
+      {"version": "1.7.1", "date": "2026-12-29", "notes": [["fix", "In Retro the map keeps the radius you chose when you switch between left, center and right, and when you come back from another layout."], ["change", "In Retro, Help, the Progression Planner, Atlas, Census, Market History and Bypass open at a size that fits what they show."], ["new", "In Retro, the text size and refresh buttons of Help and the Progression Planner are in the window's header."], ["fix", "Mudlet's own title buttons no longer show beside Retro's, and headers stay after an add-on updates."]]},
+      {"version": "1.7.0", "date": "2026-12-28", "notes": [["new", "New look: layout retro. The painted map, your character card, chats, ConWin and S&D sit around the game text, with a dock on the left."], ["new", "layout retro left, center or right puts the game text there. layout retro bg dusk, ember or void picks the background."], ["new", "In Retro, drag the edge of the game text to make it wider; the windows beside it follow. Closing a window leaves the others as they are."], ["new", "On a small screen Retro opens Map, Comm, ConWin and S&D. The other windows open from the dock."], ["fix", "Switching a look off (layout retro off, layout halo off and the others) now really restores your original layout and window buttons."], ["help", "layout help lists the Retro commands."]]},
       {"version": "1.6.13", "date": "2026-12-27", "notes": [["fix", "A plugin window you close with its X, such as Script help, stays closed after a layout update, a layout switch or a restart."]]},
       {"version": "1.6.12", "date": "2026-12-27", "notes": [["fix", "Mudlet's Search box is easy to see again in Lumina, Vanguard and Meridian: it wears the look's colours and is about 300 pixels wide."], ["change", "The input line ends a little earlier in some looks to make room for the Search box. Small windows get a narrower box."]]},
       {"version": "1.6.11", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
@@ -546,6 +554,7 @@
       {"version": "1.3.0", "date": "2026-08-06", "notes": [["change", "Track aarchaeology pieces and collections."]]}
     ],
     "m_bcc": [
+      {"version": "1.3.3", "date": "2026-12-29", "notes": [["change", "With layout retro the grid is in Retro's colours, and it changes colours as soon as you switch layouts."]]},
       {"version": "1.3.2", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.3.1", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.3.0", "date": "2026-12-17", "notes": [["change", "Track the entrance, mist search, cooldown and loot in the breath grid."]]},
@@ -553,6 +562,7 @@
       {"version": "1.2.0", "date": "2026-10-18", "notes": [["new", "Added a Black Claw Crag helper."]]}
     ],
     "m_dulltracker": [
+      {"version": "1.9.5", "date": "2026-12-29", "notes": [["fix", "With layout retro the bottom of the window is no longer cut off."]]},
       {"version": "1.9.4", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.9.3", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.9.2", "date": "2026-12-26", "notes": [["change", "Count kills with no XP and separate consecutive rewards."]]},
@@ -703,6 +713,8 @@
       {"version": "0.1.0", "date": "2026-09-11", "notes": [["new", "Added a checker for installed plugin versions."]]}
     ],
     "mmapper": [
+      {"version": "1.1.1", "date": "2026-12-29", "notes": [["change", "Changing the Bigmap radius no longer writes a line in the main window. The map shows the radius beside its - and + buttons."]]},
+      {"version": "1.1.0", "date": "2026-12-28", "notes": [["new", "With layout retro the Bigmap is painted: grass, forests, water, roads and rooms with walls and doors. Clicks, marks and zoom work as before."], ["new", "With layout retro the Minimap shows the game's symbols in the look's colours, with the room name and exits. Other looks keep your Raw, Picture or Symbols."], ["files", "The download is bigger because the map pictures come with it. Painting needs Mudlet 5.1 or newer."]]},
       {"version": "1.0.205", "date": "2026-12-28", "notes": [["fix", "Leaves a no-portal or no-recall room even when you set no bounce: the mapper picks a recall or portal you can use. One you set still comes first."], ["fix", "From such rooms, finds the recall or portal route even when it is longer than 10 steps."]]},
       {"version": "1.0.204", "date": "2026-12-27", "notes": [["new", "The maze solver now covers the Partroxis maze (rooms 5764-5803): it reads exits to find the next room and uses the gates. Off by default: mapper mazesolver."], ["new", "Adds the way into the Partroxis maze and its gates to your map once you have mapped the rooms. Exits you made or deleted yourself are left alone."], ["new", "When no route leads out of the Partroxis maze, the mapper explains how to leave it. It never buys the rock for you."], ["help", "mapper help maze now describes the Partroxis maze."]]},
       {"version": "1.0.203", "date": "2026-12-27", "notes": [["fix", "The maze solver now leaves the Deadlights surface maze through its stone portal instead of searching for a way back to the entrance."], ["new", "Adds missing Deadlights portals to your map, so routes can continue after the maze. Portals you mapped or deleted yourself are left alone."]]},
@@ -854,6 +866,7 @@
       {"version": "1.2.2", "date": "2026-10-08", "notes": [["change", "Share colored game text through Mudbin."]]}
     ],
     "search_and_destroy": [
+      {"version": "7.1.183", "date": "2026-12-29", "notes": [["change", "With layout retro each target takes two lines: the mob on top, its room and area below, so long names fit. Click a target to select it as before."], ["change", "In Retro, Express is written after the mob's name instead of the red E. In a narrow window it is an E."], ["new", "In Retro, a red bar marks an evil target and a gold bar a good one while that mob is in your room, from its aura."], ["new", "In Retro, use the mouse wheel when there are more targets than fit. Other looks keep their one-line list."]]},
       {"version": "7.1.182", "date": "2026-12-27", "notes": [["change", "Inside the Partroxis maze, ht uses quick where instead, because hunting there sends you back to the first room."], ["change", "Auto-hunt (ah) and automatic SmartHunt suggestions are turned off inside the Partroxis maze. Typing hunt yourself still works."]]},
       {"version": "7.1.181", "date": "2026-12-27", "notes": [["help", "Moved the author and original plugin credit into the help header."]]},
       {"version": "7.1.180", "date": "2026-12-27", "notes": [["help", "Added the original plugin credit to help."]]},

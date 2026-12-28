@@ -104,11 +104,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.241.0",
+      "version": "2.242.0",
       "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon.",
       "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "c90dc2e13d039f2885bd9d35f183e7f13bf354d42b79d25b1b16f3591926c576",
+      "sha256": "7f853d0c9221ca77e248d6c88ea52f347487fdf3f0d0a920321d5f8be515d51e",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -257,7 +257,8 @@
         "2.238.0": "a780690080ed4087958f009bd797196f7857919d50f2f5fef72385d1fe2791b8",
         "2.239.0": "b000058e99495566638ff603527240014cbbe1b14ef762d1af8b1fd3fe879a82",
         "2.240.0": "14aba51d38785408f9c14a97ee5720bfc34c5397f715f616e135815cd3f36a16",
-        "2.241.0": "c90dc2e13d039f2885bd9d35f183e7f13bf354d42b79d25b1b16f3591926c576"
+        "2.241.0": "c90dc2e13d039f2885bd9d35f183e7f13bf354d42b79d25b1b16f3591926c576",
+        "2.242.0": "7f853d0c9221ca77e248d6c88ea52f347487fdf3f0d0a920321d5f8be515d51e"
       },
       "category": "Core"
     },
@@ -377,11 +378,11 @@
       "id": "g_areapicker",
       "package_name": "g_areapicker",
       "filename": "g_areapicker.mpackage",
-      "version": "4.6.3",
+      "version": "4.6.4",
       "description": "Lists areas appropriate for your current level, with alignment and offset controls.",
       "help": "lvl help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_areapicker.mpackage",
-      "sha256": "491f4458981e7d5aa7891e8b321a85e32321a75568540caed2cec88f94d7ac06",
+      "sha256": "29686527415161247c6f8d9046beee5897f3e1ef3cb22a9774f20243aad9b132",
       "known_hashes": {
         "4.5.1": "4cb4590259ac3369f785ff3eddfb4cf4b5ffe1c3e9506e1703e7fd563407fd45",
         "4.5.2": "9056aab2ad6afe3618efdfd57124838880b95f5daafdb125a1b4bf367379cfb7",
@@ -389,7 +390,8 @@
         "4.6.0": "9f800947d3d030c72be94f684a90754e09e6c7c69ec7367af18a988901f8b04d",
         "4.6.1": "e08de1653fcae8e6b05d98021eea9600f54ab3bce84ba696ab6d6f609d6155dd",
         "4.6.2": "e56854ce08859b2fd1eef5ad72dac3a74c68faf9db01b47a9396bd52fc0255f0",
-        "4.6.3": "491f4458981e7d5aa7891e8b321a85e32321a75568540caed2cec88f94d7ac06"
+        "4.6.3": "491f4458981e7d5aa7891e8b321a85e32321a75568540caed2cec88f94d7ac06",
+        "4.6.4": "29686527415161247c6f8d9046beee5897f3e1ef3cb22a9774f20243aad9b132"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_areapicker.xml",
@@ -599,18 +601,19 @@
       "id": "g_envenom",
       "package_name": "g_envenom",
       "filename": "g_envenom.mpackage",
-      "version": "1.0.18",
+      "version": "1.0.19",
       "description": "Uses DINV to maintain venom on owned or borrowed weapons and restore equipment safely.",
       "help": "genv help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_envenom.mpackage",
-      "sha256": "f86c0d289cd726f9d0770d317fc267207a66bf3e99e7b7474586ea7eef286e39",
+      "sha256": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749",
       "known_hashes": {
         "1.0.13": "23dbe77c1b5d1a4c9b03b14efe07f183a726f87fed80633e11878e500c05eaf1",
         "1.0.14": "dba47b06bf50f5563bd95935961993a8cf65f94c0c8cc6c0ed1036bb057c18c2",
         "1.0.15": "0b69fde2ed096e11917ccbde55ad3cfab977aa2613d3428027f59bfae9710809",
         "1.0.16": "7941917ff9947fce86100753e6595bbd71a06a358b3ce63a7a064e329f1f70f9",
         "1.0.17": "d6996c5f4355375547ae42fb6afc15ac3d3cdb9a844242c6b3f340d428f86fa8",
-        "1.0.18": "f86c0d289cd726f9d0770d317fc267207a66bf3e99e7b7474586ea7eef286e39"
+        "1.0.18": "f86c0d289cd726f9d0770d317fc267207a66bf3e99e7b7474586ea7eef286e39",
+        "1.0.19": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_envenom.xml",
@@ -1282,11 +1285,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.21.10",
+      "version": "1.21.11",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "a263005e534814948fcbfc17a147a903e8aa8060ed535742f920318253ddbb40",
+      "sha256": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1378,7 +1381,8 @@
         "1.21.7": "1e38b2a24457c8d19b0504edbdf930cd031bd6dc399c1f2b31d1632880014e56",
         "1.21.8": "2b748d56a959d20442b288856625c4e08890a995b872b052aeff18fd29590ff1",
         "1.21.9": "c887eaa143722df107d70b73755016548dd2603ac6ac78e2798eb2f4cd4c2fb8",
-        "1.21.10": "a263005e534814948fcbfc17a147a903e8aa8060ed535742f920318253ddbb40"
+        "1.21.10": "a263005e534814948fcbfc17a147a903e8aa8060ed535742f920318253ddbb40",
+        "1.21.11": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1438,11 +1442,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.0.204",
+      "version": "1.0.205",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "38939046d70b2f72470046bd2da0436b29665034e892d64f3d02fdd6cc30dd4e",
+      "sha256": "22693aae2e887aa3a14ebf5fbb2d5dc308e7cb76ab2cdd7cf45fac6e39d03908",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1621,7 +1625,8 @@
         "1.0.201": "5be38ca60c082169898e3bad8e993e51e1288df4cc104b7d3677e999f00ca329",
         "1.0.202": "f52242560ff5f91591a8642aaf06db5f6a4b2305ece8041b84bf70482a75a4b1",
         "1.0.203": "b63fd22ba9c170fa318b4547461dccf7f3154c27222b99b71fa13a32e5d743de",
-        "1.0.204": "38939046d70b2f72470046bd2da0436b29665034e892d64f3d02fdd6cc30dd4e"
+        "1.0.204": "38939046d70b2f72470046bd2da0436b29665034e892d64f3d02fdd6cc30dd4e",
+        "1.0.205": "22693aae2e887aa3a14ebf5fbb2d5dc308e7cb76ab2cdd7cf45fac6e39d03908"
       },
       "category": "Core"
     },
@@ -1856,11 +1861,11 @@
       "id": "g_atlas",
       "package_name": "g_atlas",
       "filename": "g_atlas.mpackage",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "description": "Gaardian area maps redrawn in your layout's style: searchable rooms and keys, doors, aggro, and your position.",
       "help": "atlas help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_atlas.mpackage",
-      "sha256": "13fba9756a65cbb7cdca9f42d8a7bdeaef7e091cca73b2b88a8010344ba99ea0",
+      "sha256": "a678d1c390f8f3b5b4130eb7a4575cccb7a8e7c5048617512ace9cef500a8e5e",
       "known_hashes": {
         "1.0.3": "7d0278009e29679afb98aa2376599c3332bb9d08f219e993f09e983c9355015d",
         "1.0.4": "2e89f676c7192d6648a3a5cbe2a3e64126238a3b3ebe05e8c2b43d97d4eb5b05",
@@ -1872,7 +1877,8 @@
         "1.2.3": "fe57c4e170af96dff82e24296d384e823746490e49ea9b1dc250e8584bbfac0b",
         "1.3.0": "c91dda4d92e9881072c20fb35c353ebc626fff411accf7a3fd5423653196ff26",
         "1.3.1": "0872191d6dd87d801942fce64ee21b7db53a4dd78fd4e66c16e3d6e889909dd0",
-        "1.3.2": "13fba9756a65cbb7cdca9f42d8a7bdeaef7e091cca73b2b88a8010344ba99ea0"
+        "1.3.2": "13fba9756a65cbb7cdca9f42d8a7bdeaef7e091cca73b2b88a8010344ba99ea0",
+        "1.3.3": "a678d1c390f8f3b5b4130eb7a4575cccb7a8e7c5048617512ace9cef500a8e5e"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_atlas.xml",

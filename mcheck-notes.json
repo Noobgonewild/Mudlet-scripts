@@ -36,6 +36,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Set bypasses automatically as you level."]]}
     ],
     "dinv": [
+      {"version": "2.242.0", "date": "2026-12-28", "notes": [["fix", "A wielded weapon is no longer listed as carried after its Envenom runs out."], ["fix", "rid and other reports of a carried weapon read its card first when it is out of date, so Tempering and Envenom show. Not during combat."]]},
       {"version": "2.241.0", "date": "2026-12-27", "notes": [["fix", "Put your weapon back after the king of the dark elves makes you lose your grip on it, as after other disarms."]]},
       {"version": "2.240.0", "date": "2026-12-27", "notes": [["change", "Refresh weapon effects on a timer and clear pending timers on shutdown."]]},
       {"version": "2.239.0", "date": "2026-12-27", "notes": [["help", "Updated the help heading and port credit."]]},
@@ -163,6 +164,7 @@
       {"version": "1.0.0", "date": "2026-12-19", "notes": [["new", "Added White Claw Cavern hazard alerts, breath protection and a yeti search."]]}
     ],
     "g_areapicker": [
+      {"version": "4.6.4", "date": "2026-12-28", "notes": [["change", "The area list uses one column in a narrow window, so levels stay in order. Areas with the same lowest level are sorted by highest level."]]},
       {"version": "4.6.3", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "4.6.2", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "4.6.1", "date": "2026-12-03", "notes": [["files", "Restored the previous desktop download. The plugin code is unchanged."]]},
@@ -175,6 +177,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Find areas suited to your level."]]}
     ],
     "g_atlas": [
+      {"version": "1.3.3", "date": "2026-12-28", "notes": [["new", "Added a tip for Faerie Tales II: how to get up the beanstalk to the giant's castle. Type atlas tips ftii."]]},
       {"version": "1.3.2", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.3.1", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.3.0", "date": "2026-12-27", "notes": [["change", "Show how to reach rooms that have no plain way in with atlas tips. The search finds these tips too."]]},
@@ -281,6 +284,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["new", "Added a character stats window."]]}
     ],
     "g_envenom": [
+      {"version": "1.0.19", "date": "2026-12-28", "notes": [["change", "When Envenom runs out and owned mode is off, it says why the weapon was not renewed and which command does it."]]},
       {"version": "1.0.18", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.17", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.0.16", "date": "2026-12-03", "notes": [["files", "Restored the previous desktop download. The plugin code is unchanged."]]},
@@ -612,6 +616,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Select Loqui skills to practice."]]}
     ],
     "m_marketwatch": [
+      {"version": "1.21.11", "date": "2026-12-28", "notes": [["fix", "Your ticked DINV priorities stay ticked when you switch characters or rebuild an analysis. Missing ones are listed, so you can untick them."], ["fix", "Bids you placed on another client or before MarketWatch was loaded now show as yours."]]},
       {"version": "1.21.10", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.21.9", "date": "2026-12-27", "notes": [["change", "Fit the countdown into compact rows and fixed the gray background under listings."]]},
       {"version": "1.21.7", "date": "2026-12-25", "notes": [["change", "Type bids with k, m or b, such as 1.5m. The full number is sent to the game."]]},
@@ -697,6 +702,7 @@
       {"version": "0.1.0", "date": "2026-09-11", "notes": [["new", "Added a checker for installed plugin versions."]]}
     ],
     "mmapper": [
+      {"version": "1.0.205", "date": "2026-12-28", "notes": [["fix", "Leaves a no-portal or no-recall room even when you set no bounce: the mapper picks a recall or portal you can use. One you set still comes first."], ["fix", "From such rooms, finds the recall or portal route even when it is longer than 10 steps."]]},
       {"version": "1.0.204", "date": "2026-12-27", "notes": [["new", "The maze solver now covers the Partroxis maze (rooms 5764-5803): it reads exits to find the next room and uses the gates. Off by default: mapper mazesolver."], ["new", "Adds the way into the Partroxis maze and its gates to your map once you have mapped the rooms. Exits you made or deleted yourself are left alone."], ["new", "When no route leads out of the Partroxis maze, the mapper explains how to leave it. It never buys the rock for you."], ["help", "mapper help maze now describes the Partroxis maze."]]},
       {"version": "1.0.203", "date": "2026-12-27", "notes": [["fix", "The maze solver now leaves the Deadlights surface maze through its stone portal instead of searching for a way back to the entrance."], ["new", "Adds missing Deadlights portals to your map, so routes can continue after the maze. Portals you mapped or deleted yourself are left alone."]]},
       {"version": "1.0.202", "date": "2026-12-27", "notes": [["help", "Moved the author credit into the help heading."]]},

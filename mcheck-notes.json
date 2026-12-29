@@ -229,6 +229,7 @@
       {"version": "1.0.1", "date": "2026-08-14", "notes": [["new", "Added staff management and brandishing through DINV."], ["files", "Renamed GBrandish to g_Brandish."]]}
     ],
     "g_channels": [
+      {"version": "1.2.3", "date": "2026-12-30", "notes": [["fix", "A message hidden by gcom snooze no longer leaves blank lines and an extra prompt behind in the main window."], ["fix", "In Retro, the unread number on the Comm icon no longer counts channels that are snoozed or switched off, where you could not clear it."], ["fix", "In Retro, a player whose tell you have not read stays in the conversation list until you open it."]]},
       {"version": "1.2.2", "date": "2026-12-29", "notes": [["change", "In Retro the conversation list stands at the outer edge: on the left when Comm is on the left of the screen, on the right when it is on the right."], ["change", "Drag Comm across the middle of the screen and the list changes sides by itself."]]},
       {"version": "1.2.1", "date": "2026-12-29", "notes": [["fix", "In Retro you can drag the edges of the Comm window again to make it wider, narrower, taller or lower."]]},
       {"version": "1.2.0", "date": "2026-12-28", "notes": [["new", "With layout retro every channel and every person who talks to you is a conversation in one list, in plain coloured text without bubbles."], ["new", "In Retro you answer on the line under the conversation, and unread messages show as a number in the list."], ["new", "In Retro, right-click a line to open a chat with that player."]]},
@@ -491,6 +492,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Keep shiny loot through DINV."]]}
     ],
     "g_spellup": [
+      {"version": "1.0.49", "date": "2026-12-30", "notes": [["fix", "Hidden prompts, cast messages and fall-off messages no longer leave a blank line behind in the main window."]]},
       {"version": "1.0.48", "date": "2026-12-29", "notes": [["fix", "Fly or levitation is cast again when it ends, even if you typed c fly while levitation was up. It used to believe you were still flying."], ["fix", "The same mistake is fixed for sanctuary with biofeedback, and for haste with accelerate."]]},
       {"version": "1.0.47", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.45", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
@@ -520,6 +522,7 @@
       {"version": "1.0.0", "date": "2026-09-20", "notes": [["new", "Added a Winds of Fate helper."]]}
     ],
     "hadar_spellup_caster": [
+      {"version": "1.37.13", "date": "2026-12-30", "notes": [["fix", "Hidden prompts, cast messages and fall-off messages no longer leave a blank line behind in the main window."]]},
       {"version": "1.37.12", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.37.11", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.37.10", "date": "2026-12-03", "notes": [["files", "Restored the previous desktop download. The plugin code is unchanged."]]},
@@ -637,6 +640,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Select Loqui skills to practice."]]}
     ],
     "m_marketwatch": [
+      {"version": "1.22.0", "date": "2026-12-30", "notes": [["change", "A ticked DINV analysis is watched at once. The Watch with DINV switch and mwatch dinv on|off are gone; untick an analysis to stop."], ["change", "If you had analyses ticked with Watch with DINV off, they are watched now. Untick them in mwatch dinv if you do not want that."], ["new", "New installs tick your default DINV priority's analysis by themselves, once DINV has one that is not stale."], ["new", "On a new install the Scan button reads Import & scan: it picks what to watch, then scans. With nothing to watch it opens the window to choose."], ["change", "Items you bid on are always watched; their switch is gone."], ["fix", "Unticking the analysis the DINV tab was filtered to in the DINV window no longer leaves the tab empty."]]},
       {"version": "1.21.12", "date": "2026-12-28", "notes": [["fix", "Item stats no longer show twice after MarketWatch is updated or reinstalled during a market check."], ["fix", "Saved item cards that had every line twice are repaired once, in the background, after the update."]]},
       {"version": "1.21.11", "date": "2026-12-28", "notes": [["fix", "Your ticked DINV priorities stay ticked when you switch characters or rebuild an analysis. Missing ones are listed, so you can untick them."], ["fix", "Bids you placed on another client or before MarketWatch was loaded now show as yours."]]},
       {"version": "1.21.10", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},

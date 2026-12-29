@@ -295,6 +295,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["new", "Added a character stats window."]]}
     ],
     "g_envenom": [
+      {"version": "1.0.20", "date": "2026-12-29", "notes": [["new", "genv status also shows the average damage Envenom adds to each wielded weapon. Before a check it uses what DINV read; a ? means that may be old."]]},
       {"version": "1.0.19", "date": "2026-12-28", "notes": [["change", "When Envenom runs out and owned mode is off, it says why the weapon was not renewed and which command does it."]]},
       {"version": "1.0.18", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.17", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
@@ -490,6 +491,7 @@
       {"version": "early", "date": "2026-04-16", "notes": [["change", "Keep shiny loot through DINV."]]}
     ],
     "g_spellup": [
+      {"version": "1.0.48", "date": "2026-12-29", "notes": [["fix", "Fly or levitation is cast again when it ends, even if you typed c fly while levitation was up. It used to believe you were still flying."], ["fix", "The same mistake is fixed for sanctuary with biofeedback, and for haste with accelerate."]]},
       {"version": "1.0.47", "date": "2026-12-27", "notes": [["help", "Updated the help heading and author credit."]]},
       {"version": "1.0.45", "date": "2026-12-27", "notes": [["help", "Added the author credit to help."]]},
       {"version": "1.0.44", "date": "2026-12-26", "notes": [["change", "Recognize when potency wears off."]]},
@@ -722,6 +724,7 @@
       {"version": "0.1.0", "date": "2026-09-11", "notes": [["new", "Added a checker for installed plugin versions."]]}
     ],
     "mmapper": [
+      {"version": "1.1.7", "date": "2026-12-29", "notes": [["fix", "An exit such as kill guard;wait(15);op n;n goes on at once when that mob is not there. If the door is still locked, the trip stops."], ["change", "When a trip stops because you are not flying, the message now says so."]]},
       {"version": "1.1.6", "date": "2026-12-29", "notes": [["new", "Switch the Bigmap between the painted map and classic boxes with the small squares button on the map, or mapper bigmap style (auto|retro|classic)."], ["new", "With layout retro, classic boxes have the same gold edges and lines as Atlas."], ["new", "mapper bigmap style retro also shows the painted map in other looks and without g_layout. HALO keeps its round map."], ["change", "The default is auto: painted with layout retro, classic boxes everywhere else. Your choice is saved."]]},
       {"version": "1.1.5", "date": "2026-12-29", "notes": [["fix", "With layout retro the Bigmap is no longer choppy: 1.1.4 kept its pictures in the map file, which made every step slow to load. That change is undone."]]},
       {"version": "1.1.4", "date": "2026-12-29", "notes": [["change", "With layout retro the Bigmap keeps its pictures in memory, so it draws a little faster and no longer reads them from disk on every step."]]},
@@ -880,6 +883,7 @@
       {"version": "1.2.2", "date": "2026-10-08", "notes": [["change", "Share colored game text through Mudbin."]]}
     ],
     "search_and_destroy": [
+      {"version": "7.1.188", "date": "2026-12-29", "notes": [["fix", "Taking a campaign while you hunt rares leaves the rares at once. nx no longer walks to the next rare before the campaign targets arrive."], ["change", "nx and xkill pressed in the second before the campaign targets arrive now say they are still loading."], ["fix", "xkill no longer attacks when it had to pick the next target itself and that mob is not in your room. It names the target; use nx to go there."]]},
       {"version": "7.1.187", "date": "2026-12-29", "notes": [["change", "Every target now takes two lines in all looks, not only Retro: the mob on top, its room and area below. Click a target to select it as before."], ["new", "Prefer the old list? xset targetlines 1 puts each target back on one line, in Retro too. xset targetlines 2 is the default."], ["new", "A red bar marks an evil target and a gold bar a good one while that mob is in your room, now in every look with two lines."], ["new", "Use the mouse wheel on the target list when there are more targets than fit."], ["change", "The Nano skin keeps its one-line list."], ["fix", "Target rows no longer appear on screen while the Search and Destroy window is hidden or collapsed."]]},
       {"version": "7.1.186", "date": "2026-12-29", "notes": [["fix", "ConWin stays where you put it when Search and Destroy is updated or reinstalled. It used to jump back to its place from when Mudlet last closed."]]},
       {"version": "7.1.185", "date": "2026-12-29", "notes": [["fix", "In Retro, the first targets and the scroll mark no longer turn almost black after Search and Destroy is updated or reloaded."]]},

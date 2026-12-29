@@ -612,11 +612,11 @@
       "id": "g_envenom",
       "package_name": "g_envenom",
       "filename": "g_envenom.mpackage",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "description": "Uses DINV to maintain venom on owned or borrowed weapons and restore equipment safely.",
       "help": "genv help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_envenom.mpackage",
-      "sha256": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749",
+      "sha256": "887fbb6f91254dc07e85660dfd3111b5203574b6dba344508775d4ff525d5a22",
       "known_hashes": {
         "1.0.13": "23dbe77c1b5d1a4c9b03b14efe07f183a726f87fed80633e11878e500c05eaf1",
         "1.0.14": "dba47b06bf50f5563bd95935961993a8cf65f94c0c8cc6c0ed1036bb057c18c2",
@@ -624,7 +624,8 @@
         "1.0.16": "7941917ff9947fce86100753e6595bbd71a06a358b3ce63a7a064e329f1f70f9",
         "1.0.17": "d6996c5f4355375547ae42fb6afc15ac3d3cdb9a844242c6b3f340d428f86fa8",
         "1.0.18": "f86c0d289cd726f9d0770d317fc267207a66bf3e99e7b7474586ea7eef286e39",
-        "1.0.19": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749"
+        "1.0.19": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749",
+        "1.0.20": "887fbb6f91254dc07e85660dfd3111b5203574b6dba344508775d4ff525d5a22"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_envenom.xml",
@@ -996,11 +997,11 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.47",
+      "version": "1.0.48",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "65ba240e3612e1e818f834853772d3a96b1dd75a50db6882dcafdec218f4b2a6",
+      "sha256": "d62b137f0d151ff2371d0c1d230a7c51b6b2fa003028c8c73e1ef3357669c8b1",
       "known_hashes": {
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -1034,7 +1035,8 @@
         "1.0.44": "3a00c8717bee65ffa0bd9397bae774de08e5bda769eee999a86891e22faaa64d",
         "1.0.45": "fce9fbc35c3aec2becae1493a5719912f20f5b23e391f493eb82bbf9b32d2aec",
         "1.0.46": "50c4bcf6211c2f2b1c63cb8614e4c4e10c383b044510022cb12a91441fdfd19d",
-        "1.0.47": "65ba240e3612e1e818f834853772d3a96b1dd75a50db6882dcafdec218f4b2a6"
+        "1.0.47": "65ba240e3612e1e818f834853772d3a96b1dd75a50db6882dcafdec218f4b2a6",
+        "1.0.48": "d62b137f0d151ff2371d0c1d230a7c51b6b2fa003028c8c73e1ef3357669c8b1"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_spellup.xml",
@@ -1461,11 +1463,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "2fb54a0900c7dba0edb4637b3ae880b48b0bcf35daa7f457ee6af9e78eb25bb2",
+      "sha256": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1652,7 +1654,8 @@
         "1.1.3": "04db56b1cafc7199c9bfaf7f60a7e435e184960f2d7805c9b5942fb2e5ddb3b4",
         "1.1.4": "492db9066ddbc2af04a0ed6c5a68d4169a5517b18a30040a062e6c4a899b397d",
         "1.1.5": "e67dc620a7ee6404b71bea6e37810a206bd1854c35259dfe4a3a6bda6b53a300",
-        "1.1.6": "2fb54a0900c7dba0edb4637b3ae880b48b0bcf35daa7f457ee6af9e78eb25bb2"
+        "1.1.6": "2fb54a0900c7dba0edb4637b3ae880b48b0bcf35daa7f457ee6af9e78eb25bb2",
+        "1.1.7": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46"
       },
       "category": "Core"
     },
@@ -1735,11 +1738,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.187",
+      "version": "7.1.188",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, xset targetlines <1|2>, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "b97b3f31bc7c1b9c8c3dc14eb91dbc787e810a7c7ae217834fc33b8759761c42",
+      "sha256": "e05529b9de787e47aeb2fc46e7ccca0faaefec6c5fecad5c907ac8865f9c366f",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1881,7 +1884,8 @@
         "7.1.184": "409a0104f53f78d5a493daa3a79b2c90f91828e7ef924684c47c20c5c99a0461",
         "7.1.185": "ba145c06f17cc9799bf0c81e904aa115b03c00c144a35ef2fe3d87986dccd3db",
         "7.1.186": "4bdb2dcfa2d77eab20312d35327298818acad3ef68c0c612f8cb59799e71fc56",
-        "7.1.187": "b97b3f31bc7c1b9c8c3dc14eb91dbc787e810a7c7ae217834fc33b8759761c42"
+        "7.1.187": "b97b3f31bc7c1b9c8c3dc14eb91dbc787e810a7c7ae217834fc33b8759761c42",
+        "7.1.188": "e05529b9de787e47aeb2fc46e7ccca0faaefec6c5fecad5c907ac8865f9c366f"
       },
       "category": "Core",
       "requires": [

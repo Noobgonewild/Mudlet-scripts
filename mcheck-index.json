@@ -775,12 +775,13 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.7.3",
+      "version": "1.8.0",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian/Retro themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "44346d2f3c68e2dd8bf898e6c5de86ea348a00aa54ea6c847525e82cc81f8fb2",
+      "sha256": "e231c478d2dee74cd1440bf1413a35030d71293aeb6e9e9314cef3204e9e1256",
       "known_hashes": {
+        "1.8.0": "e231c478d2dee74cd1440bf1413a35030d71293aeb6e9e9314cef3204e9e1256",
         "1.7.3": "44346d2f3c68e2dd8bf898e6c5de86ea348a00aa54ea6c847525e82cc81f8fb2",
         "1.7.2": "f7898e5e047b19e7814b1af6cc052c63e59912e69e623073014ae233e5feec95",
         "1.0.17": "b1d70a4b323b61d333d62ecce0519d465d66740130515a95f6a693643ff19c9b",
@@ -1467,11 +1468,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.1.7",
+      "version": "1.1.9",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46",
+      "sha256": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1659,7 +1660,9 @@
         "1.1.4": "492db9066ddbc2af04a0ed6c5a68d4169a5517b18a30040a062e6c4a899b397d",
         "1.1.5": "e67dc620a7ee6404b71bea6e37810a206bd1854c35259dfe4a3a6bda6b53a300",
         "1.1.6": "2fb54a0900c7dba0edb4637b3ae880b48b0bcf35daa7f457ee6af9e78eb25bb2",
-        "1.1.7": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46"
+        "1.1.7": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46",
+        "1.1.8": "a18b4fd622094d635c77aa3a762cfa9aaff55afe1f6229eaf9936f493bd6633b",
+        "1.1.9": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b"
       },
       "category": "Core"
     },

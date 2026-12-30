@@ -107,11 +107,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.242.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon.",
-      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
+      "version": "2.245.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Knows the stat spells of your classes, subclass and tier at every level, learns their amounts from affects, and picks gear for the room they leave (dinv spells). Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon.",
+      "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv spells, dinv analyze 7class, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "7f853d0c9221ca77e248d6c88ea52f347487fdf3f0d0a920321d5f8be515d51e",
+      "sha256": "97659109c7ba0b4ede9f8ee1bc2a076280691a5a7cd2417e3dd5af648f89e5e9",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -261,7 +261,10 @@
         "2.239.0": "b000058e99495566638ff603527240014cbbe1b14ef762d1af8b1fd3fe879a82",
         "2.240.0": "14aba51d38785408f9c14a97ee5720bfc34c5397f715f616e135815cd3f36a16",
         "2.241.0": "c90dc2e13d039f2885bd9d35f183e7f13bf354d42b79d25b1b16f3591926c576",
-        "2.242.0": "7f853d0c9221ca77e248d6c88ea52f347487fdf3f0d0a920321d5f8be515d51e"
+        "2.242.0": "7f853d0c9221ca77e248d6c88ea52f347487fdf3f0d0a920321d5f8be515d51e",
+        "2.243.0": "1ef02f8645137bc7b1c0abdeca8e459beece3e8233d2d6e4dfaa4a905636cbe2",
+        "2.244.0": "5e20f7aa62ee614e27d8d7db9ecdc9144b4eea82b4b064a4bffd4c91ab4adee8",
+        "2.245.0": "97659109c7ba0b4ede9f8ee1bc2a076280691a5a7cd2417e3dd5af648f89e5e9"
       },
       "category": "Core"
     },
@@ -1468,11 +1471,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
       "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b",
+      "sha256": "1c40696033bf49e59d085f7e75e5b33094da0bb7bf831e8b3d081b3a538828d4",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1662,7 +1665,8 @@
         "1.1.6": "2fb54a0900c7dba0edb4637b3ae880b48b0bcf35daa7f457ee6af9e78eb25bb2",
         "1.1.7": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46",
         "1.1.8": "a18b4fd622094d635c77aa3a762cfa9aaff55afe1f6229eaf9936f493bd6633b",
-        "1.1.9": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b"
+        "1.1.9": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b",
+        "1.1.10": "1c40696033bf49e59d085f7e75e5b33094da0bb7bf831e8b3d081b3a538828d4"
       },
       "category": "Core"
     },
@@ -1955,11 +1959,11 @@
       "id": "g_help",
       "package_name": "g_help",
       "filename": "g_help.mpackage",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "Help window for the scripts you have installed: guides, every command, one search, and a tip every hour.",
       "help": "ghelp",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_help.mpackage",
-      "sha256": "bcf1c211093f322c48d8b97b8a863162df1d90b2b37bd87ec23a44578c882509",
+      "sha256": "f827340afae9bf79d34e179b04e2e591f21437c88da2b795e16ec728b9cd3a7a",
       "known_hashes": {
         "1.0.0": "b9d95833aff71f7e595d77cdbfb6f1eda64f558afe1777422af6a52dbc44a9f5",
         "1.0.1": "1e63d25bd65ec2c3823f0e1af5c954500e3d604f21c904cccf7d7806792c22af",
@@ -1969,7 +1973,8 @@
         "1.1.1": "31b5cfcf83a71c4f8caf300fbc8445000e2a7d367bd921f7c2d7301cea1a4f8d",
         "1.2.0": "7c9d119d47bcb09361b4b68c5ea3412fa4bb7d9a01f65d678aa227a01ce94917",
         "1.2.1": "62ca091c95236d1e467ce50268f277f66c99d559051c246d1dc5ec3f9eeb2379",
-        "1.2.2": "bcf1c211093f322c48d8b97b8a863162df1d90b2b37bd87ec23a44578c882509"
+        "1.2.2": "bcf1c211093f322c48d8b97b8a863162df1d90b2b37bd87ec23a44578c882509",
+        "1.2.3": "f827340afae9bf79d34e179b04e2e591f21437c88da2b795e16ec728b9cd3a7a"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_help.xml",

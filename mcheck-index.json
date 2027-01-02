@@ -2,8 +2,8 @@
   "schema": 2,
   "repository_id": "noobgonewild-mudlet-scripts",
   "mcheck": {
-    "version": "0.9.0",
-    "sha256": "c7043013471b52a08cee5c153904503f391baf52bc18a8c783d2de4ec37dd24f"
+    "version": "0.9.1",
+    "sha256": "09969253254f08fdaa407b82b262a1616091a0168be43d435be5bafe146eceea"
   },
   "bundles": [
     {
@@ -107,11 +107,11 @@
       "filename": "DINV.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mudlet-dinv",
-      "version": "2.246.0",
-      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Knows the stat spells of your classes, subclass and tier at every level, learns their amounts from affects, and picks gear for the room they leave (dinv spells). Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon.",
+      "version": "2.247.0",
+      "description": "Tracks inventory, scores gear and previews upgrades. Enables invmon on first setup and suggests how to restore missing equipment updates. Includes the portal slot only with the portal wish. Identifies portals as soon as you pick them up. Analyzes every imported priority in the background and scores new gear against them. Remembers each item's bag, tracks the time left on Envenom and Tempering, and lists search results in a table with the values you search for. Items in a displayed set open their item card. Identify updates whether an item is kept, so organize rules see quest items the game keeps by itself. Portal use hides command echoes and keeps equipment feedback. Ignores other items' identify cards while it identifies, and keeps an item's data when its own card is cut off. Search names the weapons it must identify first. Set wear counts active Envenom and Tempering; analysis ignores them. Knows the stat spells of your classes, subclass and tier at every level, learns their amounts from affects, and picks gear for the room they leave (dinv spells). Can count your weapon masteries in weapon scores (dinv weapon mastery, off by default). Reports an item to a channel by name or ID with rid, including what active Envenom and Tempering add to a weapon. dinv unused excludes wearable keys.",
       "help": "dinv start, dinv suggest, dinv status, dinv search, dinv upgrades, dinv spells, dinv analyze 7class, dinv perf, dinv window, dinv help, dinv long, rid <item name or id> [channel]",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-DINV/main/DINV.mpackage",
-      "sha256": "d9c37249a9ad32432760676f8fb6f079cc606e4e068e89e90cdd4fa04a96e34e",
+      "sha256": "0e80b5451dd7c3ecc5c7ed5c75ff1cc50277c5d63d915144ef741195d916b80d",
       "known_hashes": {
         "2.82.0": "dfb92f4f506b4bf6f9fd10378ed5aa82eb167a1436be8f11cfa09768be6973c1",
         "2.83.0": "da019ae068a6400cf8a8f7c35ebacce03e7252ff1d8926efb5887b6d4387a215",
@@ -265,7 +265,8 @@
         "2.243.0": "1ef02f8645137bc7b1c0abdeca8e459beece3e8233d2d6e4dfaa4a905636cbe2",
         "2.244.0": "5e20f7aa62ee614e27d8d7db9ecdc9144b4eea82b4b064a4bffd4c91ab4adee8",
         "2.245.0": "97659109c7ba0b4ede9f8ee1bc2a076280691a5a7cd2417e3dd5af648f89e5e9",
-        "2.246.0": "d9c37249a9ad32432760676f8fb6f079cc606e4e068e89e90cdd4fa04a96e34e"
+        "2.246.0": "d9c37249a9ad32432760676f8fb6f079cc606e4e068e89e90cdd4fa04a96e34e",
+        "2.247.0": "0e80b5451dd7c3ecc5c7ed5c75ff1cc50277c5d63d915144ef741195d916b80d"
       },
       "category": "Core"
     },
@@ -491,12 +492,13 @@
       "id": "g_channels",
       "package_name": "g_channels",
       "filename": "g_channels.mpackage",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "description": "Tabbed channel history with bubbles, Stream cards, Lanes with pinned tells, a conversation list in the Retro layout, and an Info tab.",
       "help": "gcom help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_channels.mpackage",
-      "sha256": "4792fb5a3db156cb1b8c8ced69f5193fefb854c52d96eb3ed057eba032ad6ab4",
+      "sha256": "d0ea8c7e10511d11bb7c8d83db8c0f88f3ad6ab2e27b9c7f69dff38e0d9e5b13",
       "known_hashes": {
+        "1.2.4": "d0ea8c7e10511d11bb7c8d83db8c0f88f3ad6ab2e27b9c7f69dff38e0d9e5b13",
         "1.2.3": "4792fb5a3db156cb1b8c8ced69f5193fefb854c52d96eb3ed057eba032ad6ab4",
         "1.2.2": "75a2483a6eb67f36205ff3da185c62a04ab29a4d9f70a35dd1d9a9c40c09bfec",
         "1.2.1": "1ff471d8d3a20adbabf055d76620be50d5ce64d3c24c5e08d284fd1bca6c58e0",
@@ -562,12 +564,15 @@
       "id": "g_character",
       "package_name": "g_character",
       "filename": "g_character.mpackage",
-      "version": "1.1.3",
+      "version": "1.2.2",
       "description": "Stats window in three styles (xstats) with right-click reports, a character card with portraits for the Retro layout, status bars, stats pill and ribbon, instinct reports.",
       "help": "gstats help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_character.mpackage",
-      "sha256": "97531e5c94eb1645aeec759421bfbf70935b2e3b2ac335624782f3a8e0d4a089",
+      "sha256": "418fc741f260c0b5bdbf202819f63edb26527187b05406b5d19686baa7272df1",
       "known_hashes": {
+        "1.2.2": "418fc741f260c0b5bdbf202819f63edb26527187b05406b5d19686baa7272df1",
+        "1.2.1": "abc9f8dd8035b7d742e1d388d9b295158c18a081803be21fa2bba07c723a6f5b",
+        "1.2.0": "b0c486ee9e16f0bdbfb769b40651ffe32440259304f961e18992bea18061e50f",
         "1.1.3": "97531e5c94eb1645aeec759421bfbf70935b2e3b2ac335624782f3a8e0d4a089",
         "1.1.2": "0c8ffd5b1a11e60e61d2d14d456b7c594948bc6a5732ed915d4907f2251f8441",
         "1.1.1": "123dce9e69a0abbc0155d946068047b7757cd648717b3ee9bfab86b2984f6c4c",
@@ -617,11 +622,11 @@
       "id": "g_envenom",
       "package_name": "g_envenom",
       "filename": "g_envenom.mpackage",
-      "version": "1.0.20",
+      "version": "1.0.21",
       "description": "Uses DINV to maintain venom on owned or borrowed weapons and restore equipment safely.",
       "help": "genv help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_envenom.mpackage",
-      "sha256": "887fbb6f91254dc07e85660dfd3111b5203574b6dba344508775d4ff525d5a22",
+      "sha256": "10a7a89e0d7ca620fcb431c471b30f49f96761655419739ff87786a348c4052e",
       "known_hashes": {
         "1.0.13": "23dbe77c1b5d1a4c9b03b14efe07f183a726f87fed80633e11878e500c05eaf1",
         "1.0.14": "dba47b06bf50f5563bd95935961993a8cf65f94c0c8cc6c0ed1036bb057c18c2",
@@ -630,7 +635,8 @@
         "1.0.17": "d6996c5f4355375547ae42fb6afc15ac3d3cdb9a844242c6b3f340d428f86fa8",
         "1.0.18": "f86c0d289cd726f9d0770d317fc267207a66bf3e99e7b7474586ea7eef286e39",
         "1.0.19": "cbe1c06ff8fa67ee29a8d80bbad889aa6c8b15a987835fe410a4b9a8d3f99749",
-        "1.0.20": "887fbb6f91254dc07e85660dfd3111b5203574b6dba344508775d4ff525d5a22"
+        "1.0.20": "887fbb6f91254dc07e85660dfd3111b5203574b6dba344508775d4ff525d5a22",
+        "1.0.21": "10a7a89e0d7ca620fcb431c471b30f49f96761655419739ff87786a348c4052e"
       },
       "artifact_type": "mpackage",
       "source_xml": "g_envenom.xml",
@@ -779,12 +785,13 @@
       "id": "g_layout",
       "package_name": "g_layout",
       "filename": "g_layout.mpackage",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "description": "Window layouts, tab groups, HALO/Lumina/Vanguard/Meridian/Retro themes, backgrounds, and a toggleable layout dock.",
       "help": "layout help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_layout.mpackage",
-      "sha256": "e231c478d2dee74cd1440bf1413a35030d71293aeb6e9e9314cef3204e9e1256",
+      "sha256": "85caf68ab471be925a1f7d95bb6b1729427935177bfbf768304726aaea3d6b54",
       "known_hashes": {
+        "1.8.1": "85caf68ab471be925a1f7d95bb6b1729427935177bfbf768304726aaea3d6b54",
         "1.8.0": "e231c478d2dee74cd1440bf1413a35030d71293aeb6e9e9314cef3204e9e1256",
         "1.7.3": "44346d2f3c68e2dd8bf898e6c5de86ea348a00aa54ea6c847525e82cc81f8fb2",
         "1.7.2": "f7898e5e047b19e7814b1af6cc052c63e59912e69e623073014ae233e5feec95",
@@ -1003,12 +1010,14 @@
       "id": "g_spellup",
       "package_name": "g_spellup",
       "filename": "g_spellup.mpackage",
-      "version": "1.0.49",
+      "version": "1.0.51",
       "description": "Level-aware spellup caster with tiered slots, silencing, and a hand-over that pauses Hadar while active.",
       "help": "gsp help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/g_spellup.mpackage",
-      "sha256": "abb5406fc2fcf4541b93ab5fa4e332b8e6e262c5f76ad2d4c50e661899b24014",
+      "sha256": "d8a6c15a1ab1948c388873a00ec75d62021941c62397731ee44c9f9cc510c548",
       "known_hashes": {
+        "1.0.51": "d8a6c15a1ab1948c388873a00ec75d62021941c62397731ee44c9f9cc510c548",
+        "1.0.50": "06d1bead2b0875ab00e0f136915b71b035a9f30a2baac8d901252ef933c56ef3",
         "1.0.49": "abb5406fc2fcf4541b93ab5fa4e332b8e6e262c5f76ad2d4c50e661899b24014",
         "1.0.15": "0b615f0f8457a94e7c02543b624bb219f50ccd56b25f487b637b0168591057bd",
         "1.0.16": "c4c6a40dbec82e5152358045be4dd1787b60c41d79aeb3a408e14f7f3b0701f3",
@@ -1074,12 +1083,13 @@
       "id": "hadar_spellup_caster",
       "package_name": "Hadar_Spellup_Caster",
       "filename": "Hadar_Spellup_Caster.mpackage",
-      "version": "1.37.13",
+      "version": "1.37.14",
       "description": "Spellup caster with spellup, aura, visibility, and landing helpers.",
       "help": "had help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/Hadar_Spellup_Caster.mpackage",
-      "sha256": "91fa7f670b1539fbcd351eb332ef3ea68a74a06a6ae72eea42774a06b75966f8",
+      "sha256": "d1f25042abdfcd7662901406ffbd11349fb0e94302e02f829729cf28becc4f9a",
       "known_hashes": {
+        "1.37.14": "d1f25042abdfcd7662901406ffbd11349fb0e94302e02f829729cf28becc4f9a",
         "1.37.13": "91fa7f670b1539fbcd351eb332ef3ea68a74a06a6ae72eea42774a06b75966f8",
         "1.37.1": "741e8b6fe8a5a8baa1f7524af1da8bc219b5940deb5615362ab09221e32db815",
         "1.37.2": "fdd81046dd51e70dd700a40365be3301ccf28dbc0c429465fc0ce8e65c31e838",
@@ -1313,11 +1323,11 @@
       "id": "m_marketwatch",
       "package_name": "m_marketwatch",
       "filename": "m_marketwatch.mpackage",
-      "version": "1.22.0",
+      "version": "1.22.1",
       "description": "Watches the market and live auction for items you want and alerts you. Uses mbot prices and DINV scores if installed.",
       "help": "mwatch help",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mudlet-scripts/main/m_marketwatch.mpackage",
-      "sha256": "16f9d6ad4b5835b8bb887205b0d07e39c34a9ce2d6bf067edf7e33b544ef011c",
+      "sha256": "f76f289255e7559fca22e53f55ab42311664123f831ade17f996a4033bbd5f89",
       "known_hashes": {
         "1.1.0": "c99865ecce957520733f265ef90c5daf9f4044bb769462e108b7440cdd36fcaa",
         "1.4.0": "b5c6835d04c37c403cf6fd66be6ca1e9586dbcd92ba063bd54a66878e0bbc3e0",
@@ -1412,7 +1422,8 @@
         "1.21.10": "a263005e534814948fcbfc17a147a903e8aa8060ed535742f920318253ddbb40",
         "1.21.11": "b290e90c1a792611e52d0856b678c050897c010165697afc2d6bc382e086cd11",
         "1.21.12": "cd82b49c6fceb3911dede7cbbec8178082ddfa02ca58dba55983b46e00ef81aa",
-        "1.22.0": "16f9d6ad4b5835b8bb887205b0d07e39c34a9ce2d6bf067edf7e33b544ef011c"
+        "1.22.0": "16f9d6ad4b5835b8bb887205b0d07e39c34a9ce2d6bf067edf7e33b544ef011c",
+        "1.22.1": "f76f289255e7559fca22e53f55ab42311664123f831ade17f996a4033bbd5f89"
       },
       "artifact_type": "mpackage",
       "source_xml": "m_marketwatch.xml",
@@ -1472,11 +1483,11 @@
       "filename": "mmapper.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "1.1.10",
-      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking.",
-      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop",
+      "version": "1.1.17",
+      "description": "Aardwolf maps, routes, portals, bookmarks and an optional maze solver with per-area learning and reset, including the Partroxis maze. The solver buys a whisper of Chaos (10,000 gold) for trips to the Deathtrap cells if you have none. Falling asleep cancels travel. Routes stay stopped after waking. Custom exits can use DINV passes from bags. Can share your map and S&D data with Pocketwolf through Google Drive (off until you set it up). Mapper saves consumable portal charges when it can walk within the same pocket of a recognized maze.",
+      "help": "mapper help, mapper help maze, mapper portalmanager, mapper portalask, mapper undoportals, mapper purge portals, mapper autostop, mapper cexitif, mapper help sync",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/mmapper.mpackage",
-      "sha256": "1c40696033bf49e59d085f7e75e5b33094da0bb7bf831e8b3d081b3a538828d4",
+      "sha256": "efa4ab0fa471928dc4665c7f377653507bc17dd49853a891f54e162546e151fa",
       "legacy_package_names": [
         "mm_package"
       ],
@@ -1667,7 +1678,16 @@
         "1.1.7": "670d5d889abf9054adb9229f61ae4560102750a0757ba1a9c3180b18c890ef46",
         "1.1.8": "a18b4fd622094d635c77aa3a762cfa9aaff55afe1f6229eaf9936f493bd6633b",
         "1.1.9": "577368ea3d3495fdc6440ce4391d731080bd2a52644a2af3c718b0439d3c5c0b",
-        "1.1.10": "1c40696033bf49e59d085f7e75e5b33094da0bb7bf831e8b3d081b3a538828d4"
+        "1.1.10": "1c40696033bf49e59d085f7e75e5b33094da0bb7bf831e8b3d081b3a538828d4",
+        "1.1.11": "16ae174efe401cfed304912c5ce63785fd0f8432d4e1ec2b4dee02423d87a5cf",
+        "1.1.12": "8144af7ff998c7480635f688f29a2df4ff3f129d22af26e0281bf7ac51f458e4",
+        "1.1.13": "54e409fc3e5eca12c1252c66974d43d405476ff2bab34f3e5bdb66c91ebbda1f",
+        "1.1.14": "5e525a824c07aa3b8c93b1e42d56e9f6f71cc7129331c993090dfe92c3671726",
+        "1.1.16": "63ca69bfdf0a2e13b907dd61b15ff05445c0e1d16cdb86b525b2788d0744de87",
+        "1.1.17": "efa4ab0fa471928dc4665c7f377653507bc17dd49853a891f54e162546e151fa",
+        "1.1.14": "4bd85ad6a3c312c3d860d79cba5eae7f91be02b94692f0f11f07a3ce095dd194",
+        "1.1.15": "5e525a824c07aa3b8c93b1e42d56e9f6f71cc7129331c993090dfe92c3671726",
+        "1.1.16": "63ca69bfdf0a2e13b907dd61b15ff05445c0e1d16cdb86b525b2788d0744de87"
       },
       "category": "Core"
     },
@@ -1750,11 +1770,11 @@
       "filename": "SearchAndDestroy.mpackage",
       "artifact_type": "mpackage",
       "repository_id": "noobgonewild-mapper-and-s-d",
-      "version": "7.1.188",
+      "version": "7.1.191",
       "description": "CP, quest and GQ tracking, maze resume, SmartHunt, recordings and Smart NX with exact ConWin scan hits. Uses mmapper.",
       "help": "snd help, snd help search, sh help, sh 1, sh on (skip unreachable CP rooms with nx and suggest hunt alternatives), sh off, sh full, snd smarthunt, snd nohunt, snd help messages, snd messages minimal, snd conwin help, snd stats mode, xset targetlines <1|2>, snd record",
       "url": "https://raw.githubusercontent.com/Noobgonewild/Mapper-and-S-D/main/SearchAndDestroy.mpackage",
-      "sha256": "e05529b9de787e47aeb2fc46e7ccca0faaefec6c5fecad5c907ac8865f9c366f",
+      "sha256": "309d661f01476027da50f44429cfa7ee4eb06e20f574e208de6b4df637772fa1",
       "known_hashes": {
         "7.1.7": "c1a92cfc3cc8a5a123753d8a915712de58f99efe38f94b0ced4a67046ebe5d67",
         "7.1.8": "308005d3d4d6c2e1d19946ec3ba4b83ef93a3a71799e85e94080e42da6d3444c",
@@ -1897,7 +1917,10 @@
         "7.1.185": "ba145c06f17cc9799bf0c81e904aa115b03c00c144a35ef2fe3d87986dccd3db",
         "7.1.186": "4bdb2dcfa2d77eab20312d35327298818acad3ef68c0c612f8cb59799e71fc56",
         "7.1.187": "b97b3f31bc7c1b9c8c3dc14eb91dbc787e810a7c7ae217834fc33b8759761c42",
-        "7.1.188": "e05529b9de787e47aeb2fc46e7ccca0faaefec6c5fecad5c907ac8865f9c366f"
+        "7.1.188": "e05529b9de787e47aeb2fc46e7ccca0faaefec6c5fecad5c907ac8865f9c366f",
+        "7.1.189": "213773ee8cf93dff6d5b0a2ec9131b52e885bfb231bcddef0e89d888e08af4f4",
+        "7.1.190": "3f30d932fe059236a23fc71b701309448e608ee230097c7d90c0150ba6425819",
+        "7.1.191": "309d661f01476027da50f44429cfa7ee4eb06e20f574e208de6b4df637772fa1"
       },
       "category": "Core",
       "requires": [
